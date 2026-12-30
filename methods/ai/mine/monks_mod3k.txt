@@ -1,0 +1,52 @@
+Monks (i): every T-orbit meets 2 mod 9 [proved 2013]: SCCs (size, edges, h, gmax, h+, cycle word) = [(1, 1, 0.0, 0.585, None, '1'), (1, 1, 0.0, -1.0, None, '0'), (2, 2, 0.0, -1.0, None, '00')]
+   -> no entangled SCC (h+ = 0)
+   cycle word 1 (p=1, a=1, mean growth +0.5850/step): periodic 2-adic point -1
+   cycle word 0 (p=1, a=0, mean growth -1.0000/step): periodic 2-adic point 0
+   cycle word 00 (p=2, a=0, mean growth -1.0000/step): periodic 2-adic point 0
+Monks (ii): every nontrivial cycle/divergent orbit meets 20 mod 27 [proved 2013]: SCCs (size, edges, h, gmax, h+, cycle word) = [(1, 1, 0.0, 0.585, None, '1'), (12, 19, 0.6358, -0.2075, None, None), (1, 1, 0.0, -1.0, None, '0'), (6, 6, 0.0, -1.0, None, '000000'), (2, 2, 0.0, -1.0, None, '00')]
+   -> no entangled SCC (h+ = 0)
+   cycle word 1 (p=1, a=1, mean growth +0.5850/step): periodic 2-adic point -1
+   cycle word 0 (p=1, a=0, mean growth -1.0000/step): periodic 2-adic point 0
+   cycle word 000000 (p=6, a=0, mean growth -1.0000/step): periodic 2-adic point 0
+   cycle word 00 (p=2, a=0, mean growth -1.0000/step): periodic 2-adic point 0
+# calibration: other single classes mod 27 (for comparison)
+   avoid 2 mod 27: SCCs (size, edges, h, gmax, h+, cycle word) = [(14, 25, 0.8927, 0.585, 0.8656434198982527, None), (1, 1, 0.0, -1.0, None, '0'), (6, 6, 0.0, -1.0, None, '000000'), (2, 2, 0.0, -1.0, None, '00')]
+   -> ENTANGLED, h+ = 0.8656
+   cycle word 0 (p=1, a=0, mean growth -1.0000/step): periodic 2-adic point 0
+   cycle word 000000 (p=6, a=0, mean growth -1.0000/step): periodic 2-adic point 0
+   cycle word 00 (p=2, a=0, mean growth -1.0000/step): periodic 2-adic point 0
+   avoid 5 mod 27: SCCs (size, edges, h, gmax, h+, cycle word) = [(16, 31, 0.9446, 0.585, 0.9152063222517199, None), (1, 1, 0.0, -1.0, None, '0'), (6, 6, 0.0, -1.0, None, '000000'), (2, 2, 0.0, -1.0, None, '00')]
+   -> ENTANGLED, h+ = 0.9152
+   cycle word 0 (p=1, a=0, mean growth -1.0000/step): periodic 2-adic point 0
+   cycle word 000000 (p=6, a=0, mean growth -1.0000/step): periodic 2-adic point 0
+   cycle word 00 (p=2, a=0, mean growth -1.0000/step): periodic 2-adic point 0
+   avoid 8 mod 27: SCCs (size, edges, h, gmax, h+, cycle word) = [(16, 28, 0.9316, 0.585, 0.9089633007078237, None), (1, 1, 0.0, -1.0, None, '0'), (6, 6, 0.0, -1.0, None, '000000'), (2, 2, 0.0, -1.0, None, '00')]
+   -> ENTANGLED, h+ = 0.9090
+   cycle word 0 (p=1, a=0, mean growth -1.0000/step): periodic 2-adic point 0
+   cycle word 000000 (p=6, a=0, mean growth -1.0000/step): periodic 2-adic point 0
+   cycle word 00 (p=2, a=0, mean growth -1.0000/step): periodic 2-adic point 0
+   avoid 11 mod 27: SCCs (size, edges, h, gmax, h+, cycle word) = [(14, 25, 0.926, 0.585, 0.9043732198589272, None), (1, 1, 0.0, -1.0, None, '0'), (6, 6, 0.0, -1.0, None, '000000'), (2, 2, 0.0, -1.0, None, '00')]
+   -> ENTANGLED, h+ = 0.9044
+   cycle word 0 (p=1, a=0, mean growth -1.0000/step): periodic 2-adic point 0
+   cycle word 000000 (p=6, a=0, mean growth -1.0000/step): periodic 2-adic point 0
+   cycle word 00 (p=2, a=0, mean growth -1.0000/step): periodic 2-adic point 0
+   avoid 14 mod 27: SCCs (size, edges, h, gmax, h+, cycle word) = [(1, 1, 0.0, -1.0, None, '0'), (16, 31, 0.9712, 0.585, 0.9374130403910419, None), (6, 6, 0.0, -1.0, None, '000000'), (2, 2, 0.0, -1.0, None, '00')]
+   -> ENTANGLED, h+ = 0.9374
+   cycle word 0 (p=1, a=0, mean growth -1.0000/step): periodic 2-adic point 0
+   cycle word 000000 (p=6, a=0, mean growth -1.0000/step): periodic 2-adic point 0
+   cycle word 00 (p=2, a=0, mean growth -1.0000/step): periodic 2-adic point 0
+   avoid 17 mod 27: SCCs (size, edges, h, gmax, h+, cycle word) = [(16, 28, 0.7386, 0.585, 0.6139599551648195, None), (1, 1, 0.0, -1.0, None, '0'), (6, 6, 0.0, -1.0, None, '000000'), (2, 2, 0.0, -1.0, None, '00')]
+   -> ENTANGLED, h+ = 0.6140
+   cycle word 0 (p=1, a=0, mean growth -1.0000/step): periodic 2-adic point 0
+   cycle word 000000 (p=6, a=0, mean growth -1.0000/step): periodic 2-adic point 0
+   cycle word 00 (p=2, a=0, mean growth -1.0000/step): periodic 2-adic point 0
+   avoid 23 mod 27: SCCs (size, edges, h, gmax, h+, cycle word) = [(16, 31, 0.982, 0.585, 0.9442377262009893, None), (1, 1, 0.0, -1.0, None, '0'), (6, 6, 0.0, -1.0, None, '000000'), (2, 2, 0.0, -1.0, None, '00')]
+   -> ENTANGLED, h+ = 0.9442
+   cycle word 0 (p=1, a=0, mean growth -1.0000/step): periodic 2-adic point 0
+   cycle word 000000 (p=6, a=0, mean growth -1.0000/step): periodic 2-adic point 0
+   cycle word 00 (p=2, a=0, mean growth -1.0000/step): periodic 2-adic point 0
+   avoid 26 mod 27: SCCs (size, edges, h, gmax, h+, cycle word) = [(16, 29, 0.7962, 0.0566, 0.3366125743889464, None), (1, 1, 0.0, -1.0, None, '0'), (6, 6, 0.0, -1.0, None, '000000'), (2, 2, 0.0, -1.0, None, '00')]
+   -> ENTANGLED, h+ = 0.3366
+   cycle word 0 (p=1, a=0, mean growth -1.0000/step): periodic 2-adic point 0
+   cycle word 000000 (p=6, a=0, mean growth -1.0000/step): periodic 2-adic point 0
+   cycle word 00 (p=2, a=0, mean growth -1.0000/step): periodic 2-adic point 0

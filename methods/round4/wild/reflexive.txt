@@ -1,0 +1,24 @@
+S = (1, 7, 13): 6 simple cycles; drift (bits per cycle):
+   start 000  word 1000         p= 4 b= 1 drift -2.4150
+   start 000  word 1011000      p= 7 b= 3 drift -2.2451
+   start 000  word 11000        p= 5 b= 2 drift -1.8301
+   start 000  word 0            p= 1 b= 0 drift -1.0000
+   start 011  word 011          p= 3 b= 2 drift +0.1699
+   start 111  word 1            p= 1 b= 1 drift +0.5850
+common state 011: expanding loop 011 (p=3,b=2); contracting loop 0001011 (p=7,b=3) with 0-insertions at state 000
+usable convergents (j, a, #E-loops, #detours, inserted zeros, a*log2(3)-j):
+    (65, 41, 19, 1, 1) -1.654e-02
+    (84, 53, 25, 1, 2) +3.013e-03
+    (485, 306, 150, 2, 21) -1.475e-03
+    (1054, 665, 331, 1, 54) +6.298e-05
+    (24727, 15601, 7799, 1, 1323) -2.625e-05
+    (50508, 31867, 15932, 1, 2705) +1.048e-05
+    (125743, 79335, 39666, 1, 6738) -5.287e-06
+    (176251, 111202, 55598, 2, 9443) +5.194e-06
+j = 301994 steps, a = 190537 odd steps, drift a*log2(3) - j = -9.307e-08 bits, gcd(3^a - 2^j, mu) = 1
+u has 302142 bits; segment of 301994 steps admissible (never in S mod 16): True
+T^j(u)/u - 1 = -6.451e-08;  features equal: True
+   Psi(u)      [i=0] = (302142, 33445) (1073741814, 2927927) ((0, 1), (1, 0), (1, 0))
+   Psi(T^j u)  [i=0] = (302142, 33445) (1073741814, 2927927) ((0, 1), (1, 0), (1, 0))
+   max bit length along the segment: 318330 (start 302142)
+toy target {1,7,13}: reflexive pair constructed and verified: True (118.7s)

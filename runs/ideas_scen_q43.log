@@ -1,0 +1,60 @@
+tables: exact M_2 (snapshot) + exact M_3 (cache); M_3 model N + 22 up to 3600
+m = 119: plain: sum             sum/K   0.4067 ->   0.4067 (1 rd)
+m = 120: plain: sum             sum/K   0.6446 ->   0.6446 (1 rd)
+m = 121: plain: sum             sum/K   1.0217 ->   0.9376 (2 rd)
+m = 122: plain: none(stuck)     sum/K   1.6194 ->   1.6174 (2 rd)
+m = 123: plain: none(stuck)     sum/K   2.5666 ->   2.5639 (2 rd)
+m = 124: plain: none(stuck)     sum/K   4.0680 ->   4.0648 (2 rd)
+tables: exact M_2 (snapshot) + exact M_3 (cache); M_2 model N + 22 on the 1.00625 grid up to 4000000
+m = 120: plain: sum             sum/K   0.4617 ->   0.4617 (1 rd)
+m = 121: plain: sum             sum/K   0.7319 ->   0.7319 (1 rd)
+m = 122: plain: sum             sum/K   1.1600 ->   0.6963 (2 rd)
+m = 123: plain: none(stuck)     sum/K   1.8385 ->   1.1036 (3 rd)
+m = 124: plain: none(stuck)     sum/K   2.9140 ->   1.8158 (3 rd)
+m = 125: plain: none(stuck)     sum/K   4.6185 ->   2.8780 (3 rd)
+m = 126: plain: none(stuck)     sum/K   7.3202 ->   4.5615 (3 rd)
+tables: exact M_2 (snapshot) + exact M_3 (cache); M_2 model N + 22 on the 1.00625 grid up to 20000000
+m = 120: plain: sum             sum/K   0.1162 ->   0.1162 (1 rd)
+m = 121: plain: sum             sum/K   0.1841 ->   0.1841 (1 rd)
+m = 122: plain: sum             sum/K   0.2918 ->   0.2918 (1 rd)
+m = 123: plain: sum             sum/K   0.4625 ->   0.4625 (1 rd)
+m = 124: plain: sum             sum/K   0.7330 ->   0.7330 (1 rd)
+m = 125: plain: sum             sum/K   1.1618 ->   0.6974 (2 rd)
+m = 126: plain: none(stuck)     sum/K   1.8414 ->   1.1053 (3 rd)
+tables: exact M_2 (snapshot) + exact M_3 (cache); M_3 model N + 22 up to 3600; M_2 model N + 22 on the 1.00625 grid up to 4000000
+m = 120: plain: sum             sum/K   0.1861 ->   0.1861 (1 rd)
+m = 121: plain: sum             sum/K   0.2950 ->   0.2950 (1 rd)
+m = 122: plain: sum             sum/K   0.4675 ->   0.4675 (1 rd)
+m = 123: plain: sum             sum/K   0.7410 ->   0.7410 (1 rd)
+m = 124: plain: none(stuck)     sum/K   1.1745 ->   1.1036 (2 rd)
+m = 125: plain: none(stuck)     sum/K   1.8616 ->   1.8157 (2 rd)
+m = 126: plain: none(stuck)     sum/K   2.9506 ->   2.8777 (2 rd)
+tables: exact M_2 (snapshot) + exact M_3 (cache); M_3 model N + 22 up to 5600
+m = 120: plain: sum             sum/K   0.4067 ->   0.4067 (1 rd)
+m = 121: plain: sum             sum/K   0.6446 ->   0.6446 (1 rd)
+m = 122: plain: sum             sum/K   1.0217 ->   0.9376 (2 rd)
+m = 123: plain: none(stuck)     sum/K   1.6194 ->   1.6174 (2 rd)
+m = 124: plain: none(stuck)     sum/K   2.5667 ->   2.5639 (2 rd)
+m = 125: plain: none(stuck)     sum/K   4.0681 ->   4.0648 (2 rd)
+m = 126: plain: none(stuck)     sum/K   6.4479 ->   6.4426 (2 rd)
+tables: exact M_2 (snapshot) + exact M_3 (cache); M_3 model N + 22 up to 9000
+m = 120: plain: sum             sum/K   0.2566 ->   0.2566 (1 rd)
+m = 121: plain: sum             sum/K   0.4067 ->   0.4067 (1 rd)
+m = 122: plain: sum             sum/K   0.6446 ->   0.6446 (1 rd)
+m = 123: plain: sum             sum/K   1.0217 ->   0.9376 (2 rd)
+m = 124: plain: none(stuck)     sum/K   1.6194 ->   1.6174 (2 rd)
+m = 125: plain: none(stuck)     sum/K   2.5667 ->   2.5639 (2 rd)
+m = 126: plain: none(stuck)     sum/K   4.0681 ->   4.0648 (2 rd)
+tables: exact M_2 (snapshot) + exact M_3 (cache); M_3 model N + 22 up to 14000
+m = 120: plain: sum             sum/K   0.1619 ->   0.1619 (1 rd)
+m = 121: plain: sum             sum/K   0.2566 ->   0.2566 (1 rd)
+m = 122: plain: sum             sum/K   0.4067 ->   0.4067 (1 rd)
+m = 123: plain: sum             sum/K   0.6446 ->   0.6446 (1 rd)
+m = 124: plain: sum             sum/K   1.0217 ->   0.9376 (2 rd)
+m = 125: plain: none(stuck)     sum/K   1.6194 ->   1.6173 (2 rd)
+m = 126: plain: none(stuck)     sum/K   2.5667 ->   2.5639 (2 rd)
+what-if M_3 = N + 22 on (2196, 3600]: m = 121 sum sum/K 1.0217 -> 0.9376; x0 73.265; r=3 lookups in (2196, 3600]: [3172, 3208, 3268]; all <= 3600 covered exactly? [497, 781, 810, 1244, 1267, 1292, 1989, 2016]
+what-if M_3 = N + 26 on (2196, 3600]: m = 121 sum sum/K 1.0217 -> 0.9376; x0 73.265; r=3 lookups in (2196, 3600]: [3172, 3208, 3268]; all <= 3600 covered exactly? [497, 781, 810, 1244, 1267, 1292, 1989, 2016]
+m = 121 round-0 chain (real tables): r=3 lookups in (2196, 3700]: [2197, 3400, 3432]
+what-if model N+22 on (3268, 3700] only: sum [1.6181, 1.0204, 0.9376] [80.17, 74.265, 73.265]
+  its round-0 lookups in (2196, 3700]: [2197, 3400, 3432]

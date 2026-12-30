@@ -1,0 +1,22 @@
+control P({1,7,9}) mod 16:
+   SCC size   6  h_top 0.6942  cycle-mean range [-1.0000, -0.2075] bits/step  CONTRACTING
+   SCC size   1  h_top 0.0000  cycle-mean range [+0.5850, +0.5850] bits/step  TRIVIAL (one cycle), expanding
+control P({1,7,11}) mod 16:
+   SCC size   7  h_top 0.7315  cycle-mean range [-1.0000, -0.2075] bits/step  CONTRACTING
+   SCC size   1  h_top 0.0000  cycle-mean range [+0.5850, +0.5850] bits/step  TRIVIAL (one cycle), expanding
+toy target P({1,7,13}) mod 16:
+   SCC size   7  h_top 0.6509  cycle-mean range [-1.0000, +0.0566] bits/step  MIXED
+   SCC size   1  h_top 0.0000  cycle-mean range [+0.5850, +0.5850] bits/step  TRIVIAL (one cycle), expanding
+P({1,7,5}) mod 16:
+   SCC size   6  h_top 0.4806  cycle-mean range [-0.4717, +0.0566] bits/step  MIXED
+   SCC size   1  h_top 0.0000  cycle-mean range [+0.5850, +0.5850] bits/step  TRIVIAL (one cycle), expanding
+   SCC size   1  h_top 0.0000  cycle-mean range [-1.0000, -1.0000] bits/step  TRIVIAL (one cycle), contracting
+P({1,7,15}) mod 16:
+   SCC size   7  h_top 0.7618  cycle-mean range [-1.0000, +0.0566] bits/step  MIXED
+A_3 block shift {beta(T3), beta(T3bar)}:
+   SCC size  46  h_top 0.0417  cycle-mean range [+0.0566, +0.0566] bits/step  ALL-EXPANDING
+test (b) blocks {101,100}:
+   SCC size   3  h_top 0.3333  cycle-mean range [-0.4717, +0.0566] bits/step  MIXED
+test (a): C-trajectory avoids {4,7,13} mod 16:
+   SCC size   6  h_top 0.4891  cycle-mean range [-1.0000, +0.0566] bits/step  MIXED
+   SCC size   1  h_top 0.0000  cycle-mean range [+0.5850, +0.5850] bits/step  TRIVIAL (one cycle), expanding

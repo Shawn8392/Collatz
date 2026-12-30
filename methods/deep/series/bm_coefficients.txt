@@ -1,0 +1,8 @@
+(i) max relative |filter formula - direct evaluation| over 20 random points: 7.35e-16
+(ii) exponents not divisible by 3: 0;  coefficient z^{3m} == eta_m - eta_{T(m)} failed 0 of 2000 (|m| <= 1000)
+(iii) max |L[z/(1-z)]| on |z|<1: 4.08e-15 ;  max |L[1/(z-1)]| on |z|>1: 5.55e-16
+(iv) T(-m) == -T_{-1}(m) for 1<=m<=10^5: True
+(v) m= 5: |O^-(m) cap [1,200000]| = 111659 ; nonzero coefficients of L[f] up to z^200000: [(15, 1)]
+(v) m=16: |O^-(m) cap [1,200000]| =   7529 ; nonzero coefficients of L[f] up to z^200000: [(48, 1)]
+(v) m= 3: |O^-(m) cap [1,200000]| =     17 ; nonzero coefficients of L[f] up to z^200000: [(9, 1)]
+(v) m= 7: |O^-(m) cap [1,200000]| =  23274 ; nonzero coefficients of L[f] up to z^200000: [(21, 1)]

@@ -1,0 +1,40 @@
+delta in [1.58496250072115608, 1.58496250072115608] (width 3.9e-121); 125 convergents, q up to 6.24e+59; eta(K) >= 4.5376e-31 for K < 10^30
+M(N) table: 1330 grid points, N <= 797738
+m =   1: K < 1.020e+02, no candidates
+m =  20: K < 1.808e+06, no candidates
+m =  40: K < 1.826e+10, no candidates
+m =  60: K < 1.838e+14, no candidates
+m =  80: K < 1.847e+18, no candidates
+m =  82: K < 4.641e+18,      1 candidates: 1 by the chain sum (largest sum/K 0.000), 0 by the sharper least-member bound (largest bound/2^71 0.000); 0 after lowering the bound for n_0
+m =  83: K < 7.357e+18,      1 candidates: 1 by the chain sum (largest sum/K 0.000), 0 by the sharper least-member bound (largest bound/2^71 0.000); 0 after lowering the bound for n_0
+m =  84: K < 1.166e+19,      1 candidates: 1 by the chain sum (largest sum/K 0.000), 0 by the sharper least-member bound (largest bound/2^71 0.000); 0 after lowering the bound for n_0
+m =  85: K < 1.849e+19,      1 candidates: 1 by the chain sum (largest sum/K 0.000), 0 by the sharper least-member bound (largest bound/2^71 0.000); 0 after lowering the bound for n_0
+m =  86: K < 2.930e+19,      2 candidates: 2 by the chain sum (largest sum/K 0.000), 0 by the sharper least-member bound (largest bound/2^71 0.000); 0 after lowering the bound for n_0
+m =  87: K < 4.645e+19,      2 candidates: 2 by the chain sum (largest sum/K 0.000), 0 by the sharper least-member bound (largest bound/2^71 0.000); 0 after lowering the bound for n_0
+m =  88: K < 7.364e+19,      4 candidates: 4 by the chain sum (largest sum/K 0.001), 0 by the sharper least-member bound (largest bound/2^71 0.000); 0 after lowering the bound for n_0
+m =  89: K < 1.167e+20,      7 candidates: 7 by the chain sum (largest sum/K 0.001), 0 by the sharper least-member bound (largest bound/2^71 0.000); 0 after lowering the bound for n_0
+m =  90: K < 1.850e+20,     11 candidates: 11 by the chain sum (largest sum/K 0.002), 0 by the sharper least-member bound (largest bound/2^71 0.000); 0 after lowering the bound for n_0
+m =  91: K < 2.933e+20,     18 candidates: 18 by the chain sum (largest sum/K 0.003), 0 by the sharper least-member bound (largest bound/2^71 0.000); 0 after lowering the bound for n_0
+m =  92: K < 4.650e+20,     27 candidates: 27 by the chain sum (largest sum/K 0.005), 0 by the sharper least-member bound (largest bound/2^71 0.000); 0 after lowering the bound for n_0
+m =  93: K < 7.371e+20,     43 candidates: 43 by the chain sum (largest sum/K 0.007), 0 by the sharper least-member bound (largest bound/2^71 0.000); 0 after lowering the bound for n_0
+m =  94: K < 1.168e+21,     68 candidates: 68 by the chain sum (largest sum/K 0.012), 0 by the sharper least-member bound (largest bound/2^71 0.000); 0 after lowering the bound for n_0
+m =  95: K < 1.852e+21,    108 candidates: 108 by the chain sum (largest sum/K 0.019), 0 by the sharper least-member bound (largest bound/2^71 0.000); 0 after lowering the bound for n_0
+m =  96: K < 2.936e+21,    174 candidates: 174 by the chain sum (largest sum/K 0.029), 0 by the sharper least-member bound (largest bound/2^71 0.000); 0 after lowering the bound for n_0
+m =  97: K < 4.654e+21,    278 candidates: 278 by the chain sum (largest sum/K 0.047), 0 by the sharper least-member bound (largest bound/2^71 0.000); 0 after lowering the bound for n_0
+m =  98: K < 7.378e+21,    442 candidates: 442 by the chain sum (largest sum/K 0.074), 0 by the sharper least-member bound (largest bound/2^71 0.000); 0 after lowering the bound for n_0
+m =  99: K < 1.169e+22,    716 candidates: 716 by the chain sum (largest sum/K 0.117), 0 by the sharper least-member bound (largest bound/2^71 0.000); 0 after lowering the bound for n_0
+m = 100: K < 1.854e+22,   1139 candidates: 1139 by the chain sum (largest sum/K 0.186), 0 by the sharper least-member bound (largest bound/2^71 0.000); 0 after lowering the bound for n_0
+m = 101: K < 2.939e+22,   1820 candidates: 1820 by the chain sum (largest sum/K 0.295), 0 by the sharper least-member bound (largest bound/2^71 0.000); 0 after lowering the bound for n_0
+m = 102: K < 4.658e+22,   2905 candidates: 2905 by the chain sum (largest sum/K 0.467), 0 by the sharper least-member bound (largest bound/2^71 0.000); 0 after lowering the bound for n_0
+m = 103: K < 7.384e+22,   4649 candidates: 4649 by the chain sum (largest sum/K 0.740), 0 by the sharper least-member bound (largest bound/2^71 0.000); 0 after lowering the bound for n_0
+m = 104: K < 1.171e+23,   7440 candidates: 7439 by the chain sum (largest sum/K 0.313), 1 by the sharper least-member bound (largest bound/2^71 0.016); 0 after lowering the bound for n_0
+m = 105: K < 1.855e+23,  11907 candidates: 11906 by the chain sum (largest sum/K 0.495), 1 by the sharper least-member bound (largest bound/2^71 0.048); 0 after lowering the bound for n_0
+m = 106: K < 2.941e+23,  19056 candidates: 19055 by the chain sum (largest sum/K 0.785), 1 by the sharper least-member bound (largest bound/2^71 0.079); 0 after lowering the bound for n_0
+m = 107: K < 4.662e+23,  30489 candidates: 30487 by the chain sum (largest sum/K 0.676), 2 by the sharper least-member bound (largest bound/2^71 0.111); 0 after lowering the bound for n_0
+m = 108: K < 7.391e+23,  48780 candidates: 48777 by the chain sum (largest sum/K 0.701), 3 by the sharper least-member bound (largest bound/2^71 0.143); 0 after lowering the bound for n_0
+m = 109: K < 1.172e+24,  78038 candidates: 78034 by the chain sum (largest sum/K 0.992), 4 by the sharper least-member bound (largest bound/2^71 0.174); 0 after lowering the bound for n_0
+PASS: every m in [1, 109] ruled out (208127 candidates; 119 s)
+
+real	1m59.080s
+user	1m58.675s
+sys	0m0.044s

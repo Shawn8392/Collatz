@@ -1,0 +1,9 @@
+language L                          h_top(L)  beta_L (heuristic)   beta from exact tree counts 2^20..2^26
+full Collatz                          1.0000              1.0000                        1 (every integer)
+YAH 4.14 avoid {5,7} mod 8            0.4057              0.0000                     0.069 (C = 36 -> 48)
+test (a) avoid {4,7,13} mod 16        0.4891              0.1564                   0.197 (C = 207 -> 469)
+toy avoid {1,7,13} mod 16             0.6509              0.4288                0.430 (C = 2378 -> 14215)
+test (b) blocks {101,100}             0.3333              0.0000                       0.000 (C = 3 -> 3)
+YAH avoid 1 mod 8 [open 4.11]         0.8114              0.5732                                        -
+YAH avoid 7 mod 8 [open 4.13]         0.8791              0.7180                                        -
+Inequality beta_L <= h_top(L) holds in every row; strict unless L is the full shift.

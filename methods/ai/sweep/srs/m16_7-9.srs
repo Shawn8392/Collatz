@@ -1,0 +1,16 @@
+ad ->| d
+aaabd ->| eabad
+aabbd ->| ebabd
+ababd ->| faaad
+babbd ->| gaabd
+bbabd ->| gbaad
+bbbbd ->| gbbbd
+ae ->= ea
+af ->= eb
+ag ->= fa
+be ->= fb
+bf ->= ga
+bg ->= gb
+ce ->= cb
+cf ->= caa
+cg ->= cab

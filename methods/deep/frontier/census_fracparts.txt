@@ -1,0 +1,36 @@
+=== A. FLP regime, xi(3/2)^n, Y=[s,s+l], l <= 1/p: max over a grid of 120 values of s ===
+l=0.300000: worst s=0.11769: N(n) for n=0..40 step 4: [1, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4] | upper bound log2N(n)/n = 0.0500 | growth rate last 6 steps = 0.0000 bits/step
+l=0.332333: worst s=0.54269: N(n) for n=0..40 step 4: [1, 5, 9, 11, 11, 11, 11, 11, 11, 11, 11] | upper bound log2N(n)/n = 0.0865 | growth rate last 6 steps = 0.0000 bits/step
+l=0.333333: worst s=0.00102: N(n) for n=0..40 step 4: [1, 5, 9, 13, 15, 15, 15, 15, 15, 15, 15] | upper bound log2N(n)/n = 0.0977 | growth rate last 6 steps = 0.0000 bits/step
+l=1/3, s=0.206011: N(n) for n=0..40 step 4: [1, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3] | upper bound log2N(n)/n = 0.0396 | growth rate last 6 steps = 0.0000 bits/step
+=== B. Just above FLP: s=0, Y=[0,l], l=1/3+d (positive entropy for every d>0) ===
+d=0.1000: N(n) for n=0..60 step 4: [1, 6, 25, 94, 347, 1280, 4731, 17497, 64707, 239283, 884859, 3272180, 12100415, 44746922, 165472608, 611912165] | upper bound log2N(n)/n = 0.4865 | growth rate last 6 steps = 0.4717 bits/step | lower bound from full branches k>=3: 0.4650
+d=0.0333: N(n) for n=0..60 step 4: [1, 5, 12, 34, 92, 251, 686, 1869, 5103, 13917, 37975, 103598, 282646, 771119, 2103796, 5739647] | upper bound log2N(n)/n = 0.3742 | growth rate last 6 steps = 0.3620 bits/step | lower bound from full branches k>=5: 0.3620
+d=0.0100: N(n) for n=0..60 step 4: [1, 5, 9, 19, 45, 91, 201, 440, 939, 2050, 4437, 9588, 20811, 45042, 97545, 211368] | upper bound log2N(n)/n = 0.2948 | growth rate last 6 steps = 0.2789 bits/step | lower bound from full branches k>=8: 0.2788
+d=0.0010: N(n) for n=0..90 step 4: [1, 5, 9, 13, 18, 36, 70, 120, 190, 324, 586, 1040, 1765, 2990, 5195, 9116, 15801, 27122, 46743, 81145, 140855, 243433, 420135] | upper bound log2N(n)/n = 0.2119 | growth rate last 6 steps = 0.1970 bits/step | lower bound from full branches k>=14: 0.1977
+=== C. Mahler Z-numbers: Y=[0,1/2] (exact) vs Mahler's necessary condition (parity word avoids 11) ===
+exact Z-shift: N(n) for n=0..60 step 4: [1, 8, 40, 201, 1018, 5157, 26111, 132186, 669182, 3387733, 17150425, 86824021, 439546553, 2225204449, 11265097594, 57029556495] | upper bound log2N(n)/n = 0.5955 | growth rate last 6 steps = 0.5850 bits/step ; log2(3/2) = 0.5850 (Flatto's theta)
+golden mean: words(60) = 4052739537881, rate = 0.6942 ; log2(phi) = 0.6942 (Mahler's x^0.7)
+word 10101 avoids 11 but its cylinder has f_0 >= 0.5473 > 1/2: golden mean is strictly larger
+=== D. Akiyama-Frougny-Sakarovitch: Y=[0,1/3] u [2/3,1] (existence theorem, countably infinite set) ===
+AFS union: N(n) for n=0..22 step 4: [2, 32, 512, 8192, 131072, 2097152] | upper bound log2N(n)/n = 1.0455 | growth rate last 6 steps = 1.0000 bits/step  (full shift on 2 letters after recoding => h = 1)
+=== E. Dubickas JNT 2006: limsup ||xi(3/2)^n|| >= E1(2/3)/3; Y=[-c,c] ===
+computed (1/3)E1(2/3) = 0.238118  (Psi = Thue-Morse product prod(1-X^(2^i)))
+c=0.2380 (length 0.4760): N(n) for n=0..48 step 4: [1, 23, 117, 347, 777, 1471, 2493, 3907, 5777, 8167, 11141, 14763, 19097] | upper bound log2N(n)/n = 0.2963 | growth rate last 6 steps = 0.0949 bits/step
+c=0.2382 (length 0.4764): N(n) for n=0..48 step 4: [1, 23, 119, 393, 1015, 2259, 4569, 8663, 15703, 27569, 47303, 79827, 133105] | upper bound log2N(n)/n = 0.3546 | growth rate last 6 steps = 0.1854 bits/step
+c=0.2500 (length 0.5000): N(n) for n=0..48 step 4: [1, 23, 141, 757, 3881, 19713, 99881, 505741, 2560507, 12962721, 65624265, 332223063, 1681879921] | upper bound log2N(n)/n = 0.6385 | growth rate last 6 steps = 0.5850 bits/step
+c=0.2800 (length 0.5600): N(n) for n=0..48 step 4: [1, 31, 407, 4557, 49029, 523179, 5573329, 59351713, 632008295, 6729870219, 71662092489, 763083497537, 8125584178791] | upper bound log2N(n)/n = 0.8935 | growth rate last 6 steps = 0.8531 bits/step
+c=0.3000 (length 0.6000): N(n) for n=0..45 step 4: [1, 31, 479, 6743, 93203, 1283593, 17664233, 243051007, 3344161027, 46012352519, 633083807123, 8710596083569] | upper bound log2N(n)/n = 0.9763 | growth rate last 6 steps = 0.9456 bits/step
+c=0.3333 (length 0.6667): N(n) for n=0..48 step 4: [1, 31, 511, 8191, 131071, 2097151, 33554431, 536870911, 8589934591, 137438953471, 2199023255551, 35184372088831, 562949953421311] | upper bound log2N(n)/n = 1.0208 | growth rate last 6 steps = 1.0000 bits/step
+=== F. Lu-Zheng 2026, negative base xi(-3/2)^n: no interval of length < 11/27 = 0.4074 ===
+l=0.4000: worst s=0.1177: N(n) for n=0..36 step 4: [1, 9, 21, 33, 45, 57, 69, 81, 93, 105] | upper bound log2N(n)/n = 0.1865 | growth rate last 6 steps = 0.0452 bits/step
+l=0.4070: worst s=0.0677: N(n) for n=0..36 step 4: [1, 9, 25, 48, 72, 96, 120, 144, 168, 192] | upper bound log2N(n)/n = 0.2107 | growth rate last 6 steps = 0.0499 bits/step
+l=0.4200: worst s=0.1177: N(n) for n=0..36 step 4: [1, 9, 26, 71, 182, 450, 1113, 2740, 6741, 16590] | upper bound log2N(n)/n = 0.3894 | growth rate last 6 steps = 0.3248 bits/step
+l=0.4500: worst s=0.0844: N(n) for n=0..36 step 4: [1, 10, 41, 142, 482, 1627, 5488, 18504, 62381, 210299] | upper bound log2N(n)/n = 0.4912 | growth rate last 6 steps = 0.4383 bits/step
+=== G. Sharpness: Dubickas's constant c* = (1/3)E1(2/3) is the zero-entropy threshold of Y=[-c,c] ===
+c* = 0.238117558418514
+c = c* - 1e-09: N(256) = 291632929, 16-step growth rates at n=64,128,192,256: [0.1205, 0.059, 0.0389, 0.0289]
+c = c* + 1e-09: N(256) = 18323878191, 16-step growth rates at n=64,128,192,256: [0.1266, 0.082, 0.0755, 0.0747]
+c = c* + 1e-07: N(256) = 69782041047, 16-step growth rates at n=64,128,192,256: [0.1287, 0.091, 0.0871, 0.0868]
+=== H. Mahler-type tests for g0 = 1..30: exact interval test vs the 11-avoidance (necessary) test ===
+(g0, first n where no Z-number survives, first n where M-orbit shows '11'): [(1, 4, 3), (2, 3, 2), (3, 2, 1), (4, 12, 11), (5, 6, 5), (6, 11, 10), (7, 2, 1), (8, 5, 4), (9, 10, 9), (10, 3, 2), (11, 2, 1), (12, 4, 3), (13, 11, 22), (14, 9, 8), (15, 2, 1), (16, 8, 7), (17, 4, 3), (18, 3, 2), (19, 2, 1), (20, 10, 21), (21, 8, 7), (22, 5, 4), (23, 2, 1), (24, 7, 6), (25, 5, 7), (26, 3, 2), (27, 2, 1), (28, 4, 3), (29, 5, 4), (30, 9, 20)]

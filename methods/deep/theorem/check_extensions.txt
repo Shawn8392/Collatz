@@ -1,0 +1,5 @@
+(1) Thue-Morse       p(m)/m  m=16: 2.875  m=32: 2.938  m=64: 2.969  m=128: 2.984  m=256: 2.992
+(1) period-doubling  p(m)/m  m=16: 1.500  m=32: 1.500  m=64: 1.500  m=128: 1.500  m=256: 1.500
+(1) Fibonacci        p(m)/m  m=16: 1.062  m=32: 1.031  m=64: 1.016  m=128: 1.008  m=256: 1.004
+(2) rationals: growth violations 0; pairs 19966249 with u_t1 != u_t2; v2(diff) != lam: 0; max(lam - bound) = -2.58 (must be < 0)
+(3) n = 2^k - 1: k=10: lam(0,1)=9, bound log2(n+1)+0.585=10.585; k=50: lam(0,1)=49, bound log2(n+1)+0.585=50.585; k=200: lam(0,1)=199, bound log2(n+1)+0.585=200.585

@@ -1,0 +1,22 @@
+[B] chaining with w = A^10 B (growth 0.284 bits per period of 11 blocks):
+    i  bitlen(start)  S_i  steps_i  cumulative  follows w^(S+3)  Phi(junction_i) == Phi(start_{i+1})
+    1           330     5       55          55  True             True
+    2           331     5       55         110  True             True
+    3           333     5       55         165  True             True
+    4           334     5       55         220  True             True
+    5           335     5       55         275  True             True
+   10           343     6       66         572  True             True
+   15           351     6       66         902  True             True
+   20           360     6       66        1232  True             True
+   25           368     6       66        1562  True             True
+   30           377     7       77        1914  True             True
+   35           387     7       77        2299  True             True
+   40           397     7       77        2684  True             True
+   all 40 junctions matched and all chains followed their words: True; total forced steps 2684 (grows without bound: every chain adds >= 55 steps, and S_i grows with the bit length)
+
+[C] 50 forced chains with 6 expanding segments (m in [9,14], ~70 blocks): smallest near-return |Lambda| over all pairs = 2.088e-03 at (dn, de) = (28, 53); Rhin's bound there = 2.6e-26; ratio >= 8.2e+22
+
+[D] parity-SFTs (window = k bits); a nontrivial cycle needs odd-density K/N just below log_3 2 = 0.63093:
+   toy: T avoids {1,7,13} mod 16           : SCCs (nodes, edges, period, min odd-density, max odd-density) = (7,11,1,0.0000,0.6667), (1,1,1,1.0000,1.0000)
+   YAH 4.14: T avoids {5,7} mod 8          : SCCs (nodes, edges, period, min odd-density, max odd-density) = (1,1,1,0.0000,-0.0000), (3,4,1,0.5000,0.6667)
+   (a): T avoids {1,4,7,13} mod 16         : SCCs (nodes, edges, period, min odd-density, max odd-density) = (6,8,1,0.0000,0.6667), (1,1,1,1.0000,1.0000)

@@ -1,0 +1,28 @@
+runs used: [48, 54, 60, 66, 72, 78, 84, 90]
+
+{101,100}, 3x+1: 4*s(t,k) (random model 1), pooled over depth windows; columns log2 t bins
+   depths               [2,4)         [4,6)         [6,8)        [8,10)       [10,12)       [12,14)
+   [ 48, 66)     0.667±0.250   0.726±0.110   0.991±0.054   0.940±0.026   0.985±0.013   0.996±0.006
+   [ 66, 84)     0.667±0.204   0.940±0.100   0.974±0.051   0.988±0.026   0.957±0.013   1.009±0.006
+   [ 84,102)     0.706±0.243   0.901±0.116   0.862±0.052   0.962±0.026   0.992±0.013   0.991±0.006
+   [102,120)     0.667±0.289   0.760±0.117   0.849±0.053   0.968±0.026   0.982±0.013   0.984±0.007
+   [120,140)     0.118±0.297   0.711±0.149   0.927±0.090   0.979±0.064        -             -     
+   slope of 4s per 100 depth steps (weighted LS, each depth one point):
+     log2 t in [2,4): mean 0.689, slope -0.184 ± 0.603  (depths 48-123, 12 pts)
+     log2 t in [4,6): mean 0.822, slope -0.072 ± 0.218  (depths 48-126, 27 pts)
+     log2 t in [6,8): mean 0.920, slope -0.231 ± 0.113  (depths 48-123, 26 pts)
+     log2 t in [8,10): mean 0.965, slope +0.029 ± 0.059  (depths 48-120, 25 pts)
+     log2 t in [10,12): mean 0.979, slope +0.029 ± 0.031  (depths 48-117, 24 pts)
+     log2 t in [12,14): mean 0.995, slope -0.018 ± 0.016  (depths 48-114, 23 pts)
+
+planted control p (hidden kill 1/7 per forced block start; expected 4s = 6/7 = 0.857 times the {101,100} value): 4*s(t,k) (random model 1), pooled over depth windows; columns log2 t bins
+   depths               [2,4)         [4,6)         [6,8)        [8,10)       [10,12)       [12,14)
+   [ 60, 72)          -        0.828±0.161   0.768±0.069   0.865±0.034   0.867±0.017   0.860±0.009
+   [ 72, 90)     0.370±0.236   0.898±0.124   0.825±0.064   0.811±0.031   0.816±0.015   0.862±0.008
+   [ 90,110)          -        0.655±0.234   0.681±0.126   0.797±0.076   0.858±0.051        -     
+   slope of 4s per 100 depth steps (weighted LS, each depth one point):
+     log2 t in [4,6): mean 0.842, slope -0.103 ± 0.942  (depths 60-96, 13 pts)
+     log2 t in [6,8): mean 0.785, slope -0.004 ± 0.432  (depths 60-96, 13 pts)
+     log2 t in [8,10): mean 0.832, slope -0.248 ± 0.226  (depths 60-93, 12 pts)
+     log2 t in [10,12): mean 0.839, slope -0.179 ± 0.124  (depths 60-90, 11 pts)
+     log2 t in [12,14): mean 0.861, slope -0.064 ± 0.069  (depths 60-87, 10 pts)

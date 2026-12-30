@@ -1,0 +1,6 @@
+sigma = rho_3                    = 0.0624780150820: tau-depth of tails w[180:360] over 6 random admissible words: ['3', '3', '3', '3', '3', '3']
+sigma = rho_3 + 1e-7             = 0.0624781150820: tau-depth of tails w[180:360] over 6 random admissible words: ['3', '3', '3', '3', '3', '3']
+sigma = rho_4                    = 0.0624695207640: tau-depth of tails w[180:360] over 6 random admissible words: ['4', '4', '4', '4', '4', '4']
+sigma = 0.0624693 (c*+4.6e-9)    = 0.0624693000000: tau-depth of tails w[180:360] over 6 random admissible words: ['5', '5', '4', '5', '5', '4']
+sigma = rho_4 + 1e-9             = 0.0624695217640: tau-depth of tails w[180:360] over 6 random admissible words: ['4', '4', '4', '4', '4', '4']
+sigma = 1/16                     = 0.0625000000000: tau-depth of tails w[180:360] over 6 random admissible words: ['2', '2', '2', '2', '2', '2']

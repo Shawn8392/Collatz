@@ -1,0 +1,11 @@
+verify_cycles3_fast.py (fast driver for verify_cycles3.py); extra table: two_rise_extra_m3push_base.json; M_3 table: two_rise3_table_447.json
+delta in [1.58496250072115608, 1.58496250072115608] (width 3.9e-121); 125 convergents, q up to 6.24e+59; eta(K) >= 4.5376e-31 for K < 10^30
+M(N) table: 1351 grid points, N <= 7795643
+M_3(N) table: 447 points, N = 70..3490
+m = 116: K < 2.946e+25, 2088077 candidates: 2088076 by the chain sum (largest sum/K 0.282), 1 by the sharper least-member bound (largest bound/2^71 0.016); 0 after lowering the bound for n_0
+m = 117: K < 4.670e+25, 3338427 candidates: 3338426 by the chain sum (largest sum/K 0.447), 1 by the sharper least-member bound (largest bound/2^71 0.047); 0 after lowering the bound for n_0
+m = 118: K < 7.403e+25, 5337127 candidates: 5337126 by the chain sum (largest sum/K 0.716), 1 by the sharper least-member bound (largest bound/2^71 0.079); 0 after lowering the bound for n_0
+m = 119: K < 1.173e+26, 8531745 candidates: 8531743 by the chain sum (largest sum/K 0.612), 2 by the sharper least-member bound (largest bound/2^71 0.111); 0 after lowering the bound for n_0
+m = 120: K < 1.860e+26, 13637735 candidates: 13637733 by the chain sum (largest sum/K 0.971), 2 by the sharper least-member bound (largest bound/2^71 0.142); 0 after lowering the bound for n_0
+m = 121: K < 2.948e+26, 21797784 candidates: 21797779 by the chain sum (largest sum/K 0.821), 5 by the sharper least-member bound (largest bound/2^71 0.174); 0 after lowering the bound for n_0
+PASS: every m in [116, 121] ruled out (54730895 candidates; 993 s; 0 exact H**1024 fallbacks)

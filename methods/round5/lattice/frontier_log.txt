@@ -1,0 +1,23 @@
+J= 70 ell=1422 (ell/J 20.31, ell*-ell 84) log2E= -84.8 points=11 complete=True hits=0 nodes=1.0e+05 enum 0.0s
+J= 70 ell=1433 (ell/J 20.47, ell*-ell 73) log2E= -73.8 points=11 complete=True hits=0 nodes=8.6e+05 enum 0.0s
+J= 70 ell=1444 (ell/J 20.63, ell*-ell 62) log2E= -62.8 points=11 complete=True hits=0 nodes=5.4e+06 enum 0.1s
+J= 70 ell=1455 (ell/J 20.79, ell*-ell 51) log2E= -51.8 points=11 complete=True hits=0 nodes=5.4e+07 enum 1.3s
+J= 70 ell=1466 (ell/J 20.94, ell*-ell 40) log2E= -40.8 points=11 complete=True hits=0 nodes=5.5e+08 enum 12.5s
+J=70 ell=1477: over budget
+J= 70 ell=1471 (ell/J 21.01, ell*-ell 35) log2E= -35.8 points=11 complete=True hits=0 nodes=1.8e+09 enum 42.3s
+J=70 ell=1476: over budget
+J= 70 ell=1473 (ell/J 21.04, ell*-ell 33) log2E= -33.8 points=11 complete=True hits=0 nodes=1.8e+19 enum 73.9s
+J=70 ell=1475: over budget
+==> J=70 certified: no |x| < 2^1473 follows 70 blocks (ratio 21.04)
+J= 80 ell=1625 (ell/J 20.31, ell*-ell 96) log2E= -96.7 points=12 complete=True hits=0 nodes=8.8e+06 enum 0.2s
+J= 80 ell=1638 (ell/J 20.48, ell*-ell 83) log2E= -83.7 points=12 complete=True hits=0 nodes=6.0e+07 enum 1.5s
+J= 80 ell=1651 (ell/J 20.64, ell*-ell 70) log2E= -70.7 points=12 complete=True hits=0 nodes=8.1e+08 enum 19.7s
+J=80 ell=1664: over budget
+J= 80 ell=1657 (ell/J 20.71, ell*-ell 64) log2E= -64.7 points=12 complete=True hits=0 nodes=1.8e+19 enum 64.2s
+J=80 ell=1663: over budget
+J=80 ell=1660: over budget
+J= 80 ell=1658 (ell/J 20.73, ell*-ell 63) log2E= -63.7 points=12 complete=True hits=0 nodes=1.8e+19 enum 116.4s
+J= 80 ell=1659 (ell/J 20.74, ell*-ell 62) log2E= -62.7 points=12 complete=True hits=0 nodes=3.9e+08 enum 116.1s
+J=80 ell=1660: over budget
+==> J=80 certified: no |x| < 2^1659 follows 80 blocks (ratio 20.74)
+J=100 ell=2030: over budget

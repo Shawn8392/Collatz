@@ -1,0 +1,7 @@
+== YAH Conj 4.14 = T avoid{5,7} mod 8 (h+=0.321): T mod 8 avoiding odd classes [5, 7]; 3 top rules, 9 weak rules
+    stage 1: unsat after 0.5s (d=1 win=7 wres=63); remaining top rules [('da', 'd'), ('dbaa', 'dabe'), ('dbba', 'dbaf')]
+  d=1 win=7 wres=63 -> no proof (unsat or timeout at a stage) (0 stages, 0.5s)
+    stage 1: unknown after 200.6s (d=2 win=7 wres=63); remaining top rules [('da', 'd'), ('dbaa', 'dabe'), ('dbba', 'dbaf')]
+  d=2 win=7 wres=63 -> no proof (unsat or timeout at a stage) (0 stages, 200.6s)
+    stage 1: unknown after 201.4s (d=3 win=7 wres=63); remaining top rules [('da', 'd'), ('dbaa', 'dabe'), ('dbba', 'dbaf')]
+  d=3 win=7 wres=63 -> no proof (unsat or timeout at a stage) (0 stages, 201.5s)

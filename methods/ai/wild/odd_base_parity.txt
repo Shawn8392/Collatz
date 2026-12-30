@@ -1,0 +1,19 @@
+target n mod 2 from ALL base-b digits of n in [2^28, 2^29); held-out accuracy (chance 0.5)
+  base  2 (30 digits): identity n mod 2 = last digit mod 2 holds: True;  GB acc 1.000;  MLP acc 1.000
+  base  6 (13 digits): identity n mod 2 = last digit mod 2 holds: True;  GB acc 1.000;  MLP acc 1.000
+  base 10 (10 digits): identity n mod 2 = last digit mod 2 holds: True;  GB acc 1.000;  MLP acc 1.000
+  base  3 (20 digits): identity n mod 2 = digit-sum mod 2 holds: True;  GB acc 0.506;  MLP acc 0.503
+  base  9 (11 digits): identity n mod 2 = digit-sum mod 2 holds: True;  GB acc 0.500;  MLP acc 0.500
+  base 17 (9 digits): identity n mod 2 = digit-sum mod 2 holds: True;  GB acc 0.506;  MLP acc 0.504
+  base 11 (10 digits): identity n mod 2 = digit-sum mod 2 holds: True;  GB acc 0.500;  MLP acc 0.507
+  base 3 + digit-sum-parity feature: GB acc 1.000
+time 370.8s
+test (a) survival Ya, held-out R^2 (NS = 60k; calibration curve at 150k: 8 bits .843, 10 bits .919, 12 bits .954)
+  base  4, lowest 4 digits = 8 bits: R2 0.8521
+  base  4, lowest 5 digits = 10 bits: R2 0.9236
+  base  8, lowest 4 digits = 12 bits: R2 0.9305
+  base 16, lowest 3 digits = 12 bits: R2 0.9173
+  base 32, lowest 2 digits = 10 bits: R2 0.9197
+  4 bits alone: R2 0.3535;  4 bits + lowest 10 trits of n: R2 0.3485  (known structure predicts no gain)
+  8 bits alone: R2 0.8521;  8 bits + lowest 10 trits of n: R2 0.8428  (known structure predicts no gain)
+time 374.7s

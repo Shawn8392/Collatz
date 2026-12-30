@@ -1,0 +1,32 @@
+[1] 388 random block words (p <= 40): cycle-formula mismatches 0, T-parity-word mismatches 0, (#local minima != p) 0, v3-pattern violations 0
+[2] CF routine: records == brute force (q <= 20000, two alphas): True; min_q vs brute force: [(0.001, 37, 37), (3e-05, 373, 373), (1e-06, 1567, 1567), (2e-08, 7891, 7891)]
+
+[3] calibration on Hercher's published general-cycle thresholds (trivial bound mu <= 1/X0, i.e. R = 1):
+   X0 = 704*2^60, R=1     : smallest admissible K =   72,057,431,991   [K > 7.2e10 (Hercher Table 1, last line)]
+   X0 = 3780*2^60, R=1    : smallest admissible K =   72,057,431,991   [below Remark 28's 3781*2^60: should stay ~7.2e10]
+   X0 = 3781*2^60, R=1    : smallest admissible K =  137,528,045,312   [K > 1.375e11 (Remark 28)]
+   X0 = 2836*2^60, R=3/4  : smallest admissible K =  137,528,045,312   [K > 1.375e11 (Remark 28 via Thm 27)]
+   X0 = 2835*2^60, R=3/4  : smallest admissible K =   72,057,431,991   [just below: should stay ~7.2e10]
+
+[4] X0 = 2^71 (Barina 2025):
+   general T-cycle, trivial mu <= 1/X0              : smallest admissible K = 72,057,431,991
+   general T-cycle, Hercher Thm 27, mu <= (3/4)/X0  : smallest admissible K = 72,057,431,991
+   G-cycle, trivial               : smallest admissible p = 72,658,931,539  (K = e = 137,528,045,312, m = 7,789,817,766 B-blocks, j = 64,869,113,773 A-blocks)
+   G-cycle, Hercher Thm 27        : smallest admissible p = 72,658,931,539  (K = e = 137,528,045,312, m = 7,789,817,766 B-blocks, j = 64,869,113,773 A-blocks)
+
+[5] block-specific bound: per-segment X0*sum(1/x)/#odd for k = 0..12: 0:0.375, 1:0.453, 2:0.493, 3:0.530, 4:0.568, 5:0.608, 6:0.642, 7:0.612, 8:0.583, 9:0.555, 10:0.530, 11:0.506, 12:0.484
+    worst single segment type: k = 6, R = 0.6424;  closure-constrained (two-point LP, mean run = kappa = 8.3274): R* = 0.5730 at k in (8, 9)
+   G-cycle, R = max_k (no closure)  : smallest admissible p = 72,658,931,539  (K = 137,528,045,312); margin d/thr = 0.072
+   G-cycle, R* (closure LP)         : smallest admissible p = 72,658,931,539  (K = 137,528,045,312); margin d/thr = 0.081
+
+[6] next thresholds for G-cycles (R*):
+   X0 = 2^68: smallest admissible p = 41,549,396,065
+   X0 = 2^71: smallest admissible p = 72,658,931,539
+   X0 = 2^72: smallest admissible p = 72,658,931,539
+   X0 = 2^74: smallest admissible p = 72,658,931,539
+   X0 = 2^76: smallest admissible p = 1,266,311,371,637
+   X0 = 2^80: smallest admissible p = 2,459,963,811,735
+
+[7] Rhin/Baker alone + verification: K > 22.0, i.e. p > 11.6  (vs CF: p >= 72,658,931,539)
+    Hercher Thm 23 (no m-cycles with m <= 91; here m = p): p >= 92.
+    Hercher Cor 29 + Barina 2^71 (K > 1.375e11, any cycle): p > 7.2644e+10

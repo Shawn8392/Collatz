@@ -1,0 +1,71 @@
+{
+ "13715": {
+  "A": 13739,
+  "A_sec": 293.98,
+  "A_witness": [
+   2022,
+   1,
+   4897,
+   1,
+   6820
+  ],
+  "A_witness_ok": true,
+  "B": 13739,
+  "B_sec": 333.19,
+  "B_witness": [
+   2022,
+   1,
+   4897,
+   1,
+   6820
+  ],
+  "B_witness_ok": true,
+  "agree": true
+ },
+ "13946": {
+  "A": 13974,
+  "A_sec": 269.65,
+  "A_witness": [
+   5175,
+   3,
+   8441,
+   2,
+   358
+  ],
+  "A_witness_ok": true,
+  "B": 13974,
+  "B_sec": 348.43,
+  "B_witness": [
+   5175,
+   3,
+   8441,
+   2,
+   358
+  ],
+  "B_witness_ok": true,
+  "agree": true
+ },
+ "21552": {
+  "A": 21579,
+  "A_sec": 1243.14,
+  "A_witness": [
+   7642,
+   4,
+   8116,
+   1,
+   5821
+  ],
+  "A_witness_ok": true,
+  "B": 21579,
+  "B_sec": 1345.27,
+  "B_witness": [
+   7642,
+   4,
+   8116,
+   1,
+   5821
+  ],
+  "B_witness_ok": true,
+  "agree": true
+ }
+}

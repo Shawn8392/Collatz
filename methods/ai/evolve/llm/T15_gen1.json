@@ -1,0 +1,6 @@
+[
+ {"name": "phase(odd) then log + v2(n+1)", "comps": [{"m_0_2_1": -1}, {"L0": 1, "v2_0_1_1": 1}]},
+ {"name": "log + v2(n+1)", "comps": [{"L0": 1, "v2_0_1_1": 0.7}]},
+ {"name": "phase then log", "comps": [{"m_0_2_1": -1}, {"L0": 1}]},
+ {"name": "log + odd", "comps": [{"L0": 1, "m_0_2_1": 0.8}]}
+]

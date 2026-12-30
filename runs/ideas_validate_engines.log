@@ -1,0 +1,14 @@
+A: brute_mr re-run b <= 26: 130 lines, all identical to the log (flags 0)
+B: mr_exact r = 2, N = 1..32 vs brute force: agree (M, all S <= 24); M_2(32) = 35
+B: mr_exact r = 3, N = 1..32 vs brute force: agree (M, W, all S <= 24); M_3(32) = 42
+B: mr3_fast r = 3, N = 1..32 vs brute force: agree (M, W, ); M_3(32) = 42
+B: mr_fast  r = 3, N = 1..32 vs brute force: agree (M, W, ); M_3(32) = 42
+B: mr_exact r = 4, N = 1..32 vs brute force: agree (M, all S <= 24); M_4(32) = 44
+B: mr_fast  r = 4, N = 1..32 vs brute force: agree (M, ); M_4(32) = 44
+B: mr_exact r = 5, N = 1..32 vs brute force: agree (M, all S <= 24); M_5(32) = 50
+B: mr_fast  r = 5, N = 1..32 vs brute force: agree (M, ); M_5(32) = 50
+C: mr_exact r = 2 vs two_rise_table.json at 205 grid points N = 16..400: agree (3 s)
+D: mr3_fast vs mr_exact, r = 3, every N = 33..300: agree (M, W, pairs <= exact); cpu 15 s vs 139 s; max excess 22, exact fallbacks 850071
+D: mr_fast vs mr_exact, r = 3, every N = 33..300: agree (M, W, pairs <= exact); cpu 16 s vs 139 s; max excess 22, exact fallbacks 850071
+E: mr_exact r = 3, N = 1..120: windowed vs FORCE_EXACT identical (M and all pairs)
+(killed by agent math after E r=3: r=4 parts rerun with smaller bounds, see ideas_validate_engines_r4.log)

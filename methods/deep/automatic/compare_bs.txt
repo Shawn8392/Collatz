@@ -1,0 +1,20 @@
+
+* Sturmian slope sqrt3/2 (Lemma B excludes): 4032 repetitions (margin witnesses, t2 < 4096)
+   (reduced fractions, t2 >= 64) min log2|P| - log2|Q| = +1.145;  max v3(P_reduced) = 0;  max (D_S - D_B) = 0.538 bits
+   repetitions with D_B >= 20 (Lemma B bites for |n| < 2^20): 4032;  max D_B = 4194.6; max eps = 4.413
+   'subspace-only' repetitions (eps >= 0.05 but D_B < 20): 0
+
+* Thue-Morse, 8-blocks of weight 7 (Lemma B excludes): 4032 repetitions (margin witnesses, t2 < 4096)
+   (reduced fractions, t2 >= 64) min log2|P| - log2|Q| = +0.394;  max v3(P_reduced) = 0;  max (D_S - D_B) = 0.816 bits
+   repetitions with D_B >= 20 (Lemma B bites for |n| < 2^20): 3018;  max D_B = 1877.7; max eps = 0.221
+   'subspace-only' repetitions (eps >= 0.05 but D_B < 20): 0
+
+* primitive 2-uniform morphism, 4 letters (Lemma B does NOT exclude): 4032 repetitions (margin witnesses, t2 < 4096)
+   (reduced fractions, t2 >= 64) min log2|P| - log2|Q| = +0.545;  max v3(P_reduced) = 0;  max (D_S - D_B) = 0.753 bits
+   repetitions with D_B >= 20 (Lemma B bites for |n| < 2^20): 0;  max D_B = 7.6; max eps = 0.038
+   'subspace-only' repetitions (eps >= 0.05 but D_B < 20): 0
+
+* primitive 2-uniform morphism, 64 letters (Lemma B does NOT exclude): 4032 repetitions (margin witnesses, t2 < 4096)
+   (reduced fractions, t2 >= 64) min log2|P| - log2|Q| = +1.226;  max v3(P_reduced) = 0;  max (D_S - D_B) = 0.513 bits
+   repetitions with D_B >= 20 (Lemma B bites for |n| < 2^20): 0;  max D_B = -10.3; max eps = -0.095
+   'subspace-only' repetitions (eps >= 0.05 but D_B < 20): 0

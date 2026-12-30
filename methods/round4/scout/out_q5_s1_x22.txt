@@ -1,0 +1,30 @@
+# q=5 sign=+1 X=2^22 theta=0.50 targets=28 escaped(>2^60)=3934400
+a=  1027 count=      1660 c(a)=0.4065
+a=  1031 count=       900 c(a)=0.2212
+a=  1033 count=       342 c(a)=0.0842
+a=  1037 count=      2075 c(a)=0.5130
+a=  2051 count=       307 c(a)=0.1501
+a=  2053 count=       165 c(a)=0.0808
+a=  2057 count=      2059 c(a)=1.0098
+a=  2059 count=       285 c(a)=0.1399
+a=  4097 count=       546 c(a)=0.5333
+a=  4099 count=       443 c(a)=0.4329
+a=  4103 count=       140 c(a)=0.1370
+a=  4109 count=       551 c(a)=0.5398
+a=  8197 count=       140 c(a)=0.2736
+a=  8201 count=       159 c(a)=0.3109
+a=  8203 count=       736 c(a)=1.4394
+a=  8207 count=       213 c(a)=0.4168
+a= 16387 count=       124 c(a)=0.4845
+a= 16391 count=        70 c(a)=0.2736
+a= 16393 count=        34 c(a)=0.1329
+a= 16397 count=        41 c(a)=0.1603
+a= 32771 count=        52 c(a)=0.4063
+a= 32773 count=        21 c(a)=0.1641
+a= 32777 count=        71 c(a)=0.5548
+a= 32779 count=       444 c(a)=3.4699
+a= 65537 count=        66 c(a)=1.0313
+a= 65539 count=       197 c(a)=3.0783
+a= 65543 count=        11 c(a)=0.1719
+a= 65549 count=       157 c(a)=2.4536
+# mean c=0.6811 min c=0.0808 max c=3.4699

@@ -1,0 +1,27 @@
+Rewriting system (reversed):
+  daaaa |-> daaa
+  dabaa |-> dbaa
+  dabba |-> dbba
+  daaab |-> daab
+  dabab |-> dbab
+  daabb |-> dabb
+  dabbb |-> dbbb
+  dbaaa |-> dabae
+  dbbaa |-> dbabe
+  dbaba |-> daaaf
+  dbaab |-> dabbf
+  dbbab |-> dbaag
+  dbbbb |-> dbbbg
+  ea ->= ae
+  fa ->= be
+  ga ->= af
+  eb ->= bf
+  fb ->= ag
+  gb ->= bg
+  ec ->= bc
+  fc ->= aac
+  gc ->= bac
+CNF: 7727 variables, 67425 clauses (0.148 s)
+Timeout: None
+Workers: 1
+UNSAT (0.896 s)

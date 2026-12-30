@@ -1,0 +1,7 @@
+verify_cycles3_fast.py (fast driver for verify_cycles3.py); extra table: two_rise_extra_m125.json; M_3 table: two_rise3_table_m127.json
+delta in [1.58496250072115608, 1.58496250072115608] (width 3.9e-121); 125 convergents, q up to 6.24e+59; eta(K) >= 4.5376e-31 for K < 10^30
+M(N) table: 1390 grid points, N <= 8354550
+M_3(N) table: 454 points, N = 70..13589
+m = 126: Part 1 of the ceiling with QCUT = 10^31 (no m-cycle has K >= 10^31)
+m = 126: K < 3.061e+27, 235629259 candidates: 235629250 by the chain sum (largest sum/K 0.912), 9 by the sharper least-member bound (largest bound/2^71 0.293); 1 after lowering the bound for n_0
+PASS: every m in [126, 126] ruled out (235629259 candidates; 3554 s; 0 exact H**1024 fallbacks)

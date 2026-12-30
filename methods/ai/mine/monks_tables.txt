@@ -1,0 +1,16 @@
+# Controls (expected: YAH open values 0.7029 0.6942 0.3592 0.3209; SAT toy 0.1566; Monks proved -> 0)
+YAH 4.11 avoid 1 mod 8 [open]                 entangled=True  h+=0.7029 growing single cycles=0
+YAH 4.12 avoid 5 mod 8 [open]                 entangled=True  h+=0.6942 growing single cycles=0
+YAH 4.13 avoid 7 mod 8 [open]                 entangled=True  h+=0.3592 growing single cycles=0
+YAH 4.14 avoid 5,7 mod 8 [open]               entangled=True  h+=0.3209 growing single cycles=0
+SAT toy avoid 1,7,13 mod 16 [open]            entangled=True  h+=0.1566 growing single cycles=1
+Monks Cor 5.8: 2 mod 9 [proved]               entangled=False h+=0.0000 growing single cycles=1
+Monks Thm 6.4: 20 mod 27 [proved]             entangled=False h+=0.0000 growing single cycles=1
+control avoid 2 mod 27 [not in tables]        entangled=True  h+=0.8656 growing single cycles=0
+control avoid 0 mod 7 [not in tables]         entangled=True  h+=0.7803 growing single cycles=0
+control avoid 3 mod 7                         entangled=True  h+=0.3536 growing single cycles=1
+control avoid 6 mod 7 (=-1)                   entangled=True  h+=0.8746 growing single cycles=0
+# table1_strongly_sufficient: 174 sets, h+ = 0 for 174; entangled: []
+# table2_forward_sufficient: 132 sets, h+ = 0 for 132; entangled: []
+# table1_strongly_sufficient: 157 sets have an expanding single-cycle SCC (e.g. the red loop at -1), first 12: [([0], 2), ([1, 4], 9), ([3, 4, 7], 10), ([2, 7, 8], 11), ([4, 5, 12], 14), ([0, 1, 3], 8), ([3, 6, 7], 10), ([3, 4, 5], 11), ([4, 6, 11], 14), ([1], 3), ([4, 5], 9), ([0, 1, 6], 8)]
+# table2_forward_sufficient: 99 sets have an expanding single-cycle SCC (e.g. the red loop at -1), first 12: [([0, 1, 6], 13), ([3, 9, 12], 14), ([4, 13], 18), ([0, 2, 3], 13), ([9, 11, 15], 20), ([3], 8), ([0, 2, 6], 13), ([11, 15, 18], 20), ([6], 8), ([0, 3, 9], 13), ([4], 9), ([5, 14], 21)]

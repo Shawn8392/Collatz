@@ -1,0 +1,9 @@
+toy4                         TIMEOUT                  stages this chunk=0, strict top rules left=0, 505s
+ctl4a                        QED                      stages this chunk=5, strict top rules left=1, 505s
+ctl4b                        QED                      stages this chunk=4, strict top rules left=1, 505s
+toy4                         TIMEOUT                  stages this chunk=0, strict top rules left=0, 505s
+ctl4c                        TIMEOUT                  stages this chunk=2, strict top rules left=4, 505s
+pos4a                        TIMEOUT                  stages this chunk=0, strict top rules left=0, 505s
+toy4                         TIMEOUT                  stages this chunk=0, strict top rules left=0, 505s
+ctl4c                        TIMEOUT                  stages this chunk=0, strict top rules left=4, 505s
+pos4b                        TIMEOUT                  stages this chunk=0, strict top rules left=0, 505s

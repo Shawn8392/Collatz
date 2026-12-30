@@ -1,0 +1,8 @@
+G    Lend                                          steps   625000  failing      0  min strict decrease of comp 1: 0.3955
+G    logv2_tight                                   steps   625000  failing      0  min strict decrease of comp 1: 0.001075
+G    record J=3                                    steps   625000  failing      0  min strict decrease of comp 1: 0.3955
+G    L2 + v2(P^2)                                  steps   625000  failing      0  min strict decrease of comp 1: 0.004075
+Gb   logv2_tight                                   steps   625000  failing      0  min strict decrease of comp 1: 0.001075
+Ty3  phase + log + v2(n+1) - 0.2 odd               steps  7499998  failing      0  min strict decrease of comp 1: 1
+T15  phase(odd) + log + v2(n+1)                    steps  5000000  failing      0  min strict decrease of comp 1: 1
+F    run-cancellation certificate: (end-of-block v steps  9999999  failing      0  min strict decrease of comp 1: 0.8931

@@ -1,0 +1,15 @@
+part 127 1 4 rc 0
+part 127 2 4 rc 0
+part 127 3 4 rc 0
+part 127 0 4 rc 0
+plain 121 rc 0
+part 126 0 4 rc 0
+part 125 0 2 rc 0
+part 125 1 2 rc 0
+part 126 1 4 rc 0
+part 126 2 4 rc 0
+part 126 3 4 rc 0
+part 123 0 1 rc 0
+part 124 0 2 rc 0
+part 124 1 2 rc 0
+part 122 0 1 rc 0

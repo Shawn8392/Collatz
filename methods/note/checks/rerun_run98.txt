@@ -1,0 +1,9 @@
+== 9/8 deterministic regime (sigma < 1/16): El Jaouhari's cascade 1/17, 9/145=0.0620690, 0.0624003, 0.0624562, ... -> 0.0624693
+       9/8 p/q=9/8 sigma=0.0624692000 q*sigma=0.499754  N=800 EXT=800: #words(N)=8.514e+10 (N/2: 2.659e+09)  log2(#)/N=0.0454  slope over last N/4=0.0104  states=64
+      (1.1s)
+       9/8 p/q=9/8 sigma=0.0624692500 q*sigma=0.499754  N=800 EXT=800: #words(N)=7.122e+11 (N/2: 1.126e+10)  log2(#)/N=0.0492  slope over last N/4=0.0124  states=128
+      (2.1s)
+       9/8 p/q=9/8 sigma=0.0624693000 q*sigma=0.499754  N=800 EXT=800: #words(N)=2.564e+16 (N/2: 1.517e+11)  log2(#)/N=0.0681  slope over last N/4=0.0434  states=96
+      (1.9s)
+       9/8 p/q=9/8 sigma=0.0624694000 q*sigma=0.499755  N=800 EXT=800: #words(N)=2.564e+16 (N/2: 1.517e+11)  log2(#)/N=0.0681  slope over last N/4=0.0434  states=96
+      (2.4s)

@@ -1,0 +1,22 @@
+YAH 4.14: p* = 0.709511; max growth gamma+ <= 0.056642 bits/T-step -> Theorem A: c* <= 0.0566, rep >= 18.65, p(n) >= 17.65 n - O(log n)
+
+(1)-(2) YAH 4.14 words (T-parity), all pairs t1<t2<N, N up to 16384
+  i.i.d. C/E, P(E)=0.72 (entropy 0.315 bits/T-step)          gamma+=0.0032  lambda*(N): 1024:63 2048:71 4096:85 8192:85 16384:100  lambda*/log2N at N=16384: 7.1  -> not excluded (lambda* ~ log N)
+  i.i.d. C/E, P(E)=0.8 (entropy 0.258 bits/T-step)           gamma+=0.0209  lambda*(N): 1024:85 2048:92 4096:114 8192:114 16384:135  lambda*/log2N at N=16384: 9.6  -> not excluded (lambda* ~ log N)
+  i.i.d. C/E, P(E)=0.9 (entropy 0.162 bits/T-step)           gamma+=0.0402  lambda*(N): 1024:113 2048:130 4096:186 8192:186 16384:234  lambda*/log2N at N=16384: 16.7  -> not excluded (lambda* ~ log N)
+  Sturmian C/E word, E-frequency 0.72+ (entropy 0)           gamma+=0.0041  lambda*(N): 1024:3174 2048:3174 4096:25637 8192:25637 16384:25637  lambda*/log2N at N=16384: 1831.2  -> EXCLUDED (linear repetitions)
+  Sturmian C/E word, E-frequency 0.8+ (entropy 0)            gamma+=0.0207  lambda*(N): 1024:13349 2048:13349 4096:13349 8192:13349 16384:18420  lambda*/log2N at N=16384: 1315.7  -> EXCLUDED (linear repetitions)
+  Sturmian C/E word, E-frequency 0.9+ (entropy 0)            gamma+=0.0401  lambda*(N): 1024:1268 2048:2633 4096:14342 8192:14342 16384:18424  lambda*/log2N at N=16384: 1316.0  -> EXCLUDED (linear repetitions)
+
+(3) full Collatz words
+  Bernoulli(0.66) (entropy 0.925 bits/step)                  gamma+=0.0546  lambda*(N): 1024:19 2048:21 4096:25 8192:29 16384:29  lambda*/log2N at N=16384: 2.1  -> not excluded (lambda* ~ log N)
+  Bernoulli(0.75) (entropy 0.811 bits/step)                  gamma+=0.2065  lambda*(N): 1024:27 2048:37 4096:37 8192:37 16384:37  lambda*/log2N at N=16384: 2.6  -> not excluded (lambda* ~ log N)
+  Bernoulli(0.9) (entropy 0.469 bits/step)                   gamma+=0.4411  lambda*(N): 1024:78 2048:78 4096:78 8192:82 16384:90  lambda*/log2N at N=16384: 6.4  -> not excluded (lambda* ~ log N)
+  Sturmian slope 0.66+ (entropy 0)                           gamma+=0.0559  lambda*(N): 1024:3425 2048:3425 4096:29341 8192:29341 16384:29341  lambda*/log2N at N=16384: 2095.8  -> EXCLUDED (linear repetitions)
+  Sturmian slope 0.75+ (entropy 0)                           gamma+=0.1985  lambda*(N): 1024:1172 2048:2061 4096:23865 8192:23865 16384:23865  lambda*/log2N at N=16384: 1704.6  -> EXCLUDED (linear repetitions)
+  Sturmian slope 0.9+ (entropy 0)                            gamma+=0.4363  lambda*(N): 1024:1341 2048:4934 4096:4934 8192:27832 16384:27832  lambda*/log2N at N=16384: 1988.0  -> EXCLUDED (linear repetitions)
+
+Supremum of entropies of growing i.i.d. C/E measures (all untouched by Lemma B): H(p*)/(2+p*) = 0.320852 = h+ of YAH 4.14; full Collatz: H(log_3 2) = 0.949956
+
+(4) sanity test: 5x+1, orbit of 7 (believed divergent)
+   frequency of odd steps 0.4987, growth +0.1578 bits/step (log2 of x_16384 = 2591); lambda*(N): 1024:20 4096:23 16384:24;  v2(x_t1 - x_t2) != lambda on 2000 random pairs: 0  -> itinerary has c* = 0 <= gamma+, Theorem A is silent (as it must be)

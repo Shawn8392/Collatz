@@ -1,0 +1,12 @@
+[
+ {"name": "record potential + distance-to-record tie-break (J=3)", "comps": [{"maxLend_3": 1}, {"argmaxLend_3": 1}, {"run_0": 1}]},
+ {"name": "record potential + distance-to-record tie-break (J=2)", "comps": [{"maxLend_2": 1}, {"argmaxLend_2": 1}, {"run_0": 1}]},
+ {"name": "record potential + distance-to-record tie-break (J=1)", "comps": [{"maxLend_1": 1}, {"argmaxLend_1": 1}, {"run_0": 1}]},
+ {"name": "2-adic future vs 3-adic past trade-off a=0.05,b=-0.01", "comps": [{"L0": 1, "v2_0_1_0": 0.05, "v3_0_1_0": -0.01}]},
+ {"name": "2-adic future vs 3-adic past trade-off a=0.04,b=-0.025", "comps": [{"L0": 1, "v2_0_1_0": 0.04, "v3_0_1_0": -0.025}]},
+ {"name": "base-6 valuation potential", "comps": [{"L0": 1, "v6_0": 0.1, "v2_0_1_0": 0.05}]},
+ {"name": "x-view: log2(u-7) + v2", "comps": [{"Ls_0_1_-7": 1, "v2_0_1_0": 0.057}]},
+ {"name": "upcoming-101 counter within horizon", "comps": [{"L0": 1, "m_0_8_0": 0.17, "m_1_8_0": 0.17, "m_2_8_0": 0.17, "m_3_8_0": 0.17}]},
+ {"name": "Lend + record lookahead blend", "comps": [{"L0": 0.5, "run_0": "0.5*log2(9/8)", "maxLend_3": 0.5}, {"argmaxLend_3": 1}, {"run_0": 1}]},
+ {"name": "record potential J=3 + tiny log weight", "comps": [{"maxLend_3": 1, "L0": 0.01}, {"argmaxLend_3": 1}, {"run_0": 1}]}
+]

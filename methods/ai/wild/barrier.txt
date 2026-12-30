@@ -1,0 +1,8 @@
+Calibration of the dual solver against hplus.py (growth constraint only):
+  full Collatz                       SCC sizes [4]  h* = 0.9500 (measure entropy 0.9500, E[g] = -0.0000)
+  YAH 4.14 avoid {5,7} mod 8         SCC sizes [1, 3]  h* = 0.3209 (measure entropy 0.3209, E[g] = -0.0000)
+  avoid 2 mod 8 (proved)             SCC sizes [1, 1]  h* = 0.0000 (measure entropy -0.0000, E[g] = +0.5850)
+  avoid 3 mod 8 (proved)             SCC sizes [3, 1]  h* = 0.0000 (measure entropy -0.0000, E[g] = +0.5850)
+  test (a): avoid {4,7,13} mod 16    SCC sizes [6, 1]  h* = 0.1436 (measure entropy 0.1436, E[g] = +0.0000)
+  toy: avoid {1,7,13} mod 16         SCC sizes [7, 1]  h* = 0.1566 (measure entropy 0.1566, E[g] = +0.0000)
+  test (b): blocks {101,100}         SCC sizes [3]  h* = 0.1638 (measure entropy 0.1638, E[g] = +0.0000)

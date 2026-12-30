@@ -1,0 +1,9 @@
+P 1 12 40 match 4095 4095
+b 1 12 40 match 4095 4095
+b 7 12 40 match 4095 4095
+e 1 12 40 match 4095 4095
+c 1 13 40 match 8191 8191
+a 1 10 30 match 1023 1023
+y 1 10 30 match 1023 1023
+b 5 9 30 match 511 511
+mismatches: 0

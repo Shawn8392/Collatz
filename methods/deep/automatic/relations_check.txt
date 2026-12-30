@@ -1,0 +1,10 @@
+Thue-Morse: A=2, degree bound D=3, 400 coefficients: nullity = 3 (multiples of the trivial relation alone give 3) -> only the trivial relation up to degree D
+      letters grouped by identical coefficient polynomials in all 3 basis relations: largest groups [2] -> some two letters are forced to have equal phi (Mahler-route contradiction available)
+primitive 2-uniform morphism, 4 letters, seed 11: A=4, degree bound D=3, 400 coefficients: nullity = 3 (multiples of the trivial relation alone give 3) -> only the trivial relation up to degree D
+      letters grouped by identical coefficient polynomials in all 3 basis relations: largest groups [4] -> some two letters are forced to have equal phi (Mahler-route contradiction available)
+primitive 2-uniform morphism, 16 letters, seed 1: A=16, degree bound D=3, 400 coefficients: nullity = 3 (multiples of the trivial relation alone give 3) -> only the trivial relation up to degree D
+      letters grouped by identical coefficient polynomials in all 3 basis relations: largest groups [16] -> some two letters are forced to have equal phi (Mahler-route contradiction available)
+primitive 2-uniform morphism, 64 letters, seed 2: A=64, degree bound D=2, 780 coefficients: nullity = 6 (multiples of the trivial relation alone give 2) -> EXTRA relation(s) found
+      letters grouped by identical coefficient polynomials in all 6 basis relations: largest groups [55, 2, 2, 1, 1] -> some two letters are forced to have equal phi (Mahler-route contradiction available)
+primitive 4-uniform morphism, 64 letters, seed 3: A=64, degree bound D=2, 780 coefficients: nullity = 2 (multiples of the trivial relation alone give 2) -> only the trivial relation up to degree D
+      letters grouped by identical coefficient polynomials in all 2 basis relations: largest groups [64] -> some two letters are forced to have equal phi (Mahler-route contradiction available)

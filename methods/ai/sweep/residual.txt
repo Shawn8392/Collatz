@@ -1,0 +1,162 @@
+m8_1-5_nat_d3_rw12                   PROVED          h+ trace: 0.0000 -> 0.0000 -> 0.0000 -> none
+m8_1-7_nat_d3_rw12                   PROVED          h+ trace: none -> none -> none -> none
+m8_1-3_nat_d3_rw12                   PROVED          h+ trace: 0.0000 -> 0.0000 -> 0.0000 -> none
+m8_1-3-5_nat_d3_rw12                 PROVED          h+ trace: 0.0000 -> 0.0000 -> none
+m8_3-5_nat_d3_rw12                   PROVED          h+ trace: 0.0000 -> 0.0000 -> 0.0000 -> none
+m16_1-5-9-13_nat_d3_rw12             PROVED          h+ trace: 0.0000 -> 0.0000 -> 0.0000 -> 0.0000 -> none
+m8_3_nat_d3_rw12                     PROVED          h+ trace: 0.0000 -> 0.0000 -> 0.0000 -> 0.0000 -> none
+m16_3-11_nat_d3_rw12                 PROVED          h+ trace: 0.0000 -> 0.0000 -> 0.0000 -> 0.0000 -> 0.0000 -> none
+m16_7-9_nat_d3_rw12                  TIMEOUT@stage1  h+ trace: 0.0000
+m16_7-11_nat_d3_rw12                 TIMEOUT@stage1  h+ trace: 0.0000
+m16_1-3-7_nat_d3_rw12                TIMEOUT@stage1  h+ trace: 0.0000
+m16_1-7-9_nat_d3_rw12                TIMEOUT@stage2  h+ trace: 0.0000 -> 0.0000
+m16_3-5-11_nat_d3_rw12               PROVED          h+ trace: 0.0000 -> 0.0000 -> 0.0000 -> 0.0000 -> 0.0000 -> none
+m16_1-7-11_nat_d3_rw12               TIMEOUT@stage1  h+ trace: 0.0000
+m16_5-7-9_nat_d3_rw12                TIMEOUT@stage1  h+ trace: 0.0000
+m16_5-7-11_nat_d3_rw12               TIMEOUT@stage1  h+ trace: 0.0000
+m8_5-7_nat_d3_rw12                   TIMEOUT@stage1  h+ trace: 0.3209
+m8_7_nat_d3_rw12                     TIMEOUT@stage1  h+ trace: 0.3592
+m8_2-7_nat_d3_rw12                   TIMEOUT@stage1  h+ trace: 0.2206
+m8_0-2-7_nat_d3_rw12                 TIMEOUT@stage1  h+ trace: 0.2074
+m16_2-3-7-13_nat_d3_rw12             TIMEOUT@stage2  h+ trace: 0.1247 -> 0.1247
+m16_1-4-7-13_nat_d3_rw12             TIMEOUT@stage3  h+ trace: 0.1436 -> 0.1436 -> 0.1436
+m16_1-7-13_nat_d3_rw12               TIMEOUT@stage1  h+ trace: 0.1566
+m16_1-5-7_nat_d3_rw12                TIMEOUT@stage1  h+ trace: 0.2334
+m16_1-7_nat_d3_rw12                  TIMEOUT@stage1  h+ trace: 0.2411
+m16_1-7-15_nat_d3_rw12               TIMEOUT@stage1  h+ trace: 0.2411
+m16_1-3-15_nat_d3_rw12               TIMEOUT@stage1  h+ trace: 0.2878
+m16_5-7-13_nat_d3_rw12               TIMEOUT@stage2  h+ trace: 0.3209 -> 0.3209
+m16_3-7-13_nat_d3_rw12               TIMEOUT@stage1  h+ trace: 0.3229
+m16_4-7-13_nat_d3_rw12               TIMEOUT@stage2  h+ trace: 0.3256 -> 0.3256
+m16_7-13_nat_d3_rw12                 TIMEOUT@stage1  h+ trace: 0.3269
+m16_3-7_nat_d3_rw12                  TIMEOUT@stage1  h+ trace: 0.3346
+m8_1-5_nat_d3_rw16                   PROVED          h+ trace: 0.0000 -> 0.0000 -> 0.0000 -> none
+m8_1-3_nat_d3_rw16                   PROVED          h+ trace: 0.0000 -> 0.0000 -> 0.0000 -> none
+m8_1-3-5_nat_d3_rw16                 PROVED          h+ trace: 0.0000 -> 0.0000 -> none
+m8_3_nat_d3_rw16                     PROVED          h+ trace: 0.0000 -> 0.0000 -> 0.0000 -> 0.0000 -> none
+m16_1-5-9-13_nat_d3_rw16             PROVED          h+ trace: 0.0000 -> 0.0000 -> 0.0000 -> 0.0000 -> none
+m8_3-5_nat_d3_rw16                   PROVED          h+ trace: 0.0000 -> 0.0000 -> 0.0000 -> none
+m16_3-11_nat_d3_rw16                 PROVED          h+ trace: 0.0000 -> 0.0000 -> 0.0000 -> 0.0000 -> 0.0000 -> 0.0000 -> none
+m8_1-7_nat_d3_rw16                   PROVED          h+ trace: none -> none -> none -> none
+m16_7-9_nat_d3_rw16                  TIMEOUT@stage1  h+ trace: 0.0000
+m16_7-11_nat_d3_rw16                 TIMEOUT@stage1  h+ trace: 0.0000
+m16_1-3-7_nat_d3_rw16                TIMEOUT@stage1  h+ trace: 0.0000
+m16_1-7-9_nat_d3_rw16                TIMEOUT@stage2  h+ trace: 0.0000 -> 0.0000
+m16_3-5-11_nat_d3_rw16               PROVED          h+ trace: 0.0000 -> 0.0000 -> 0.0000 -> 0.0000 -> 0.0000 -> 0.0000 -> none
+m16_1-7-11_nat_d3_rw16               TIMEOUT@stage1  h+ trace: 0.0000
+m16_5-7-9_nat_d3_rw16                TIMEOUT@stage1  h+ trace: 0.0000
+m16_5-7-11_nat_d3_rw16               TIMEOUT@stage1  h+ trace: 0.0000
+m8_5-7_nat_d3_rw16                   TIMEOUT@stage1  h+ trace: 0.3209
+m8_7_nat_d3_rw16                     TIMEOUT@stage1  h+ trace: 0.3592
+m8_2-7_nat_d3_rw16                   TIMEOUT@stage1  h+ trace: 0.2206
+m8_0-2-7_nat_d3_rw16                 TIMEOUT@stage1  h+ trace: 0.2074
+m16_2-3-7-13_nat_d3_rw16             TIMEOUT@stage2  h+ trace: 0.1247 -> 0.1247
+m16_1-4-7-13_nat_d3_rw16             TIMEOUT@stage3  h+ trace: 0.1436 -> 0.1436 -> 0.1436
+m16_1-7-13_nat_d3_rw16               TIMEOUT@stage1  h+ trace: 0.1566
+m16_1-5-7_nat_d3_rw16                TIMEOUT@stage1  h+ trace: 0.2334
+m16_1-7_nat_d3_rw16                  TIMEOUT@stage1  h+ trace: 0.2411
+m16_1-7-15_nat_d3_rw16               TIMEOUT@stage1  h+ trace: 0.2411
+m16_1-3-15_nat_d3_rw16               TIMEOUT@stage1  h+ trace: 0.2878
+m16_5-7-13_nat_d3_rw16               TIMEOUT@stage2  h+ trace: 0.3209 -> 0.3209
+m16_3-7-13_nat_d3_rw16               TIMEOUT@stage1  h+ trace: 0.3229
+m16_4-7-13_nat_d3_rw16               TIMEOUT@stage2  h+ trace: 0.3256 -> 0.3256
+m16_7-13_nat_d3_rw16                 TIMEOUT@stage1  h+ trace: 0.3269
+m8_1-5_nat_d2_rw8                    PROVED          h+ trace: 0.0000 -> 0.0000 -> 0.0000 -> none
+m8_3_nat_d2_rw8                      UNSAT@stage1    h+ trace: 0.0000
+m8_1-7_nat_d2_rw8                    UNSAT@stage1    h+ trace: none
+m8_1-3_nat_d2_rw8                    UNSAT@stage1    h+ trace: 0.0000
+m8_3-5_nat_d2_rw8                    UNSAT@stage1    h+ trace: 0.0000
+m8_1-3-5_nat_d2_rw8                  PROVED          h+ trace: 0.0000 -> 0.0000 -> none
+m16_1-5-9-13_nat_d2_rw8              PROVED          h+ trace: 0.0000 -> 0.0000 -> 0.0000 -> none
+m16_3-11_nat_d2_rw8                  UNSAT@stage2    h+ trace: 0.0000 -> 0.0000
+m16_7-9_nat_d2_rw8                   UNSAT@stage1    h+ trace: 0.0000
+m16_7-11_nat_d2_rw8                  UNSAT@stage1    h+ trace: 0.0000
+m16_1-3-7_nat_d2_rw8                 UNSAT@stage1    h+ trace: 0.0000
+m16_1-7-9_nat_d2_rw8                 UNSAT@stage1    h+ trace: 0.0000
+m16_5-7-9_nat_d2_rw8                 UNSAT@stage1    h+ trace: 0.0000
+m16_1-7-11_nat_d2_rw8                UNSAT@stage1    h+ trace: 0.0000
+m16_3-5-11_nat_d2_rw8                UNSAT@stage2    h+ trace: 0.0000 -> 0.0000
+m16_5-7-11_nat_d2_rw8                UNSAT@stage1    h+ trace: 0.0000
+m8_5-7_nat_d2_rw8                    UNSAT@stage1    h+ trace: 0.3209
+m8_7_nat_d2_rw8                      UNSAT@stage1    h+ trace: 0.3592
+m8_2-7_nat_d2_rw8                    UNSAT@stage1    h+ trace: 0.2206
+m16_2-3-7-13_nat_d2_rw8              UNSAT@stage1    h+ trace: 0.1247
+m8_0-2-7_nat_d2_rw8                  UNSAT@stage1    h+ trace: 0.2074
+m16_1-7-13_nat_d2_rw8                UNSAT@stage1    h+ trace: 0.1566
+m16_1-4-7-13_nat_d2_rw8              UNSAT@stage1    h+ trace: 0.1436
+m16_1-5-7_nat_d2_rw8                 UNSAT@stage1    h+ trace: 0.2334
+m16_1-7_nat_d2_rw8                   UNSAT@stage1    h+ trace: 0.2411
+m16_1-7-15_nat_d2_rw8                UNSAT@stage1    h+ trace: 0.2411
+m16_5-7-13_nat_d2_rw8                UNSAT@stage1    h+ trace: 0.3209
+m16_1-3-15_nat_d2_rw8                UNSAT@stage1    h+ trace: 0.2878
+m16_3-7-13_nat_d2_rw8                UNSAT@stage1    h+ trace: 0.3229
+m16_4-7-13_nat_d2_rw8                UNSAT@stage1    h+ trace: 0.3256
+m16_7-13_nat_d2_rw8                  UNSAT@stage1    h+ trace: 0.3269
+m16_3-7_nat_d2_rw8                   UNSAT@stage1    h+ trace: 0.3346
+m8_1-5_nat_d2_rw16                   PROVED          h+ trace: 0.0000 -> 0.0000 -> 0.0000 -> none
+m8_3_nat_d2_rw16                     UNSAT@stage1    h+ trace: 0.0000
+m8_1-3_nat_d2_rw16                   UNSAT@stage1    h+ trace: 0.0000
+m8_1-7_nat_d2_rw16                   UNSAT@stage1    h+ trace: none
+m8_1-3-5_nat_d2_rw16                 PROVED          h+ trace: 0.0000 -> 0.0000 -> none
+m16_1-5-9-13_nat_d2_rw16             PROVED          h+ trace: 0.0000 -> 0.0000 -> 0.0000 -> none
+m8_3-5_nat_d2_rw16                   UNSAT@stage1    h+ trace: 0.0000
+m16_3-11_nat_d2_rw16                 UNSAT@stage2    h+ trace: 0.0000 -> 0.0000
+m16_7-9_nat_d2_rw16                  UNSAT@stage1    h+ trace: 0.0000
+m16_7-11_nat_d2_rw16                 UNSAT@stage1    h+ trace: 0.0000
+m16_1-7-9_nat_d2_rw16                UNSAT@stage1    h+ trace: 0.0000
+m16_1-3-7_nat_d2_rw16                UNSAT@stage1    h+ trace: 0.0000
+m16_1-7-11_nat_d2_rw16               UNSAT@stage1    h+ trace: 0.0000
+m16_3-5-11_nat_d2_rw16               UNSAT@stage2    h+ trace: 0.0000 -> 0.0000
+m16_5-7-9_nat_d2_rw16                UNSAT@stage1    h+ trace: 0.0000
+m16_5-7-11_nat_d2_rw16               UNSAT@stage1    h+ trace: 0.0000
+m8_5-7_nat_d2_rw16                   UNSAT@stage1    h+ trace: 0.3209
+m8_7_nat_d2_rw16                     UNSAT@stage1    h+ trace: 0.3592
+m8_2-7_nat_d2_rw16                   UNSAT@stage1    h+ trace: 0.2206
+m16_2-3-7-13_nat_d2_rw16             UNSAT@stage1    h+ trace: 0.1247
+m8_0-2-7_nat_d2_rw16                 UNSAT@stage1    h+ trace: 0.2074
+m16_1-7-13_nat_d2_rw16               UNSAT@stage1    h+ trace: 0.1566
+m16_1-4-7-13_nat_d2_rw16             UNSAT@stage1    h+ trace: 0.1436
+m16_1-5-7_nat_d2_rw16                UNSAT@stage1    h+ trace: 0.2334
+m16_1-7_nat_d2_rw16                  UNSAT@stage1    h+ trace: 0.2411
+m16_1-7-15_nat_d2_rw16               UNSAT@stage1    h+ trace: 0.2411
+m16_5-7-13_nat_d2_rw16               UNSAT@stage1    h+ trace: 0.3209
+m16_1-3-15_nat_d2_rw16               UNSAT@stage1    h+ trace: 0.2878
+m16_3-7-13_nat_d2_rw16               UNSAT@stage1    h+ trace: 0.3229
+m16_7-13_nat_d2_rw16                 UNSAT@stage1    h+ trace: 0.3269
+m16_4-7-13_nat_d2_rw16               UNSAT@stage1    h+ trace: 0.3256
+m8_3_nat_d1_rw16                     UNSAT@stage1    h+ trace: 0.0000
+m16_3-7_nat_d3_rw16                  TIMEOUT@stage1  h+ trace: 0.3346
+m8_1-5_nat_d1_rw16                   UNSAT@stage1    h+ trace: 0.0000
+m8_1-7_nat_d1_rw16                   UNSAT@stage1    h+ trace: none
+m8_1-3_nat_d1_rw16                   UNSAT@stage1    h+ trace: 0.0000
+m8_3-5_nat_d1_rw16                   UNSAT@stage1    h+ trace: 0.0000
+m8_1-3-5_nat_d1_rw16                 UNSAT@stage1    h+ trace: 0.0000
+m16_3-11_nat_d1_rw16                 UNSAT@stage1    h+ trace: 0.0000
+m16_1-5-9-13_nat_d1_rw16             UNSAT@stage1    h+ trace: 0.0000
+m16_7-9_nat_d1_rw16                  UNSAT@stage1    h+ trace: 0.0000
+m16_7-11_nat_d1_rw16                 UNSAT@stage1    h+ trace: 0.0000
+m16_1-3-7_nat_d1_rw16                UNSAT@stage1    h+ trace: 0.0000
+m16_1-7-9_nat_d1_rw16                UNSAT@stage1    h+ trace: 0.0000
+m16_1-7-11_nat_d1_rw16               UNSAT@stage1    h+ trace: 0.0000
+m16_3-7_nat_d2_rw16                  UNSAT@stage1    h+ trace: 0.3346
+m16_3-5-11_nat_d1_rw16               UNSAT@stage1    h+ trace: 0.0000
+m16_5-7-9_nat_d1_rw16                UNSAT@stage1    h+ trace: 0.0000
+m16_5-7-11_nat_d1_rw16               UNSAT@stage1    h+ trace: 0.0000
+m8_5-7_nat_d1_rw16                   UNSAT@stage1    h+ trace: 0.3209
+m8_7_nat_d1_rw16                     UNSAT@stage1    h+ trace: 0.3592
+m8_2-7_nat_d1_rw16                   UNSAT@stage1    h+ trace: 0.2206
+m8_0-2-7_nat_d1_rw16                 UNSAT@stage1    h+ trace: 0.2074
+m16_2-3-7-13_nat_d1_rw16             UNSAT@stage1    h+ trace: 0.1247
+m16_1-4-7-13_nat_d1_rw16             UNSAT@stage1    h+ trace: 0.1436
+m16_1-7-13_nat_d1_rw16               UNSAT@stage1    h+ trace: 0.1566
+m16_1-5-7_nat_d1_rw16                UNSAT@stage1    h+ trace: 0.2334
+m16_1-7_nat_d1_rw16                  UNSAT@stage1    h+ trace: 0.2411
+m16_1-7-15_nat_d1_rw16               UNSAT@stage1    h+ trace: 0.2411
+m16_1-3-15_nat_d1_rw16               UNSAT@stage1    h+ trace: 0.2878
+m16_5-7-13_nat_d1_rw16               UNSAT@stage1    h+ trace: 0.3209
+m16_3-7-13_nat_d1_rw16               UNSAT@stage1    h+ trace: 0.3229
+m16_4-7-13_nat_d1_rw16               UNSAT@stage1    h+ trace: 0.3256
+m16_7-13_nat_d1_rw16                 UNSAT@stage1    h+ trace: 0.3269
+m16_3-7_nat_d1_rw16                  UNSAT@stage1    h+ trace: 0.3346
+
+stages that LOWERED a positive h+ (would contradict the lexicographic obstruction): none

@@ -1,0 +1,12 @@
+[
+ {"name": "Lend + 3-adic past credit (+c v3)", "comps": [{"L0": 1, "run_0": "log2(9/8)", "v3_0_1_0": 0.05}, {"run_0": 1}]},
+ {"name": "Lend - 3-adic (-c v3)", "comps": [{"L0": 1, "run_0": "log2(9/8)", "v3_0_1_0": -0.05}, {"run_0": 1}]},
+ {"name": "Lend at 100-steps replaced by Lend(G u)", "comps": [{"L0": 1, "run_0": "log2(9/8)", "gate_0_8_4*L1": 1, "gate_0_8_4*run_1": "log2(9/8)", "gate_0_8_4*L0": -1}, {"run_0": 1, "m_0_8_4": 1}]},
+ {"name": "telescoping v2 sum over 3 lookahead points", "comps": [{"L0": 1, "v2_0_1_0": 0.057, "v2_1_1_0": 0.057, "v2_2_1_0": 0.057}]},
+ {"name": "real distance to 100-cycle 36/5 + v2", "comps": [{"Ls_0_5_-36": 1, "v2_0_1_0": 0.057}]},
+ {"name": "gated anticipation v2(u+12) at 100-steps", "comps": [{"L0": 1, "v2_0_1_0": 0.057, "gate_0_8_4*v2_0_1_12": 0.057}]},
+ {"name": "Lend with max lookahead L3", "comps": [{"L3": 1, "run_3": "log2(9/8)"}, {"L0": 1, "run_0": "log2(9/8)"}, {"run_0": 1}]},
+ {"name": "average of Lend over 3 lookahead points", "comps": [{"L0": 0.25, "run_0": "0.25*log2(9/8)", "L1": 0.25, "run_1": "0.25*log2(9/8)", "L2": 0.25, "run_2": "0.25*log2(9/8)", "L3": 0.25, "run_3": "0.25*log2(9/8)"}, {"run_0": 1}]},
+ {"name": "Lend + mild 2-adic closeness to -12 (gated)", "comps": [{"L0": 1, "run_0": "log2(9/8)", "gate_0_8_4*v2_0_1_12": 0.05}, {"run_0": 1}]},
+ {"name": "log with weight 0.9 + run", "comps": [{"L0": 0.9, "run_0": "0.9*log2(9/8)", "one": 0}, {"run_0": 1}]}
+]

@@ -1,0 +1,6 @@
+word w = (011)^20 0001011: p = 67, b = 43, drift per period +1.1534 bits; r = c/(2^p-3^b) < 0; orbit of r follows w and avoids S mod 16: True
+valuations (v2,v3,v5,v7) of x+1, x+12, 5x-36, 7x+3 at T^j r, j=0..3: (((0, 2, 0, 0), (1, 0, 0, 0), (1, 0, 0, 0), (0, 0, 0, 0)), ((2, 0, 0, 0), (0, 0, 0, 0), (0, 0, 0, 0), (5, 0, 1, 0)), ((1, 1, 0, 0), (0, 0, 0, 0), (0, 0, 0, 1), (1, 0, 0, 0)), ((0, 2, 0, 0), (1, 0, 0, 0), (1, 0, 0, 0), (0, 0, 1, 0)))
+WITH y = r mod 5^6 7^5: chain of 28 periods from a 2078-bit y, all steps admissible: True; distinct valuation vectors at period starts: 2; equal to r's: 27/28; sample (v5,v7) at j=0: [((0, 0), (0, 0), (0, 0), (0, 0))]
+WITHOUT the 5-,7-adic condition: chain of 28 periods from a 2051-bit y, all steps admissible: True; distinct valuation vectors at period starts: 10; equal to r's: 0/28; sample (v5,v7) at j=0: [((0, 0), (0, 0), (0, 0), (0, 0)), ((1, 0), (0, 0), (0, 0), (0, 0)), ((2, 0), (0, 0), (0, 0), (0, 0)), ((3, 0), (0, 0), (0, 0), (0, 0))]
+restart: e has 2111 bits; y' follows w for N' = 30 periods (e had 2 left); Psi(y') == Psi(e): residues/bitlength/top bits True, valuations v2,v3,v5,v7 True; y' != e: True
+period starts whose valuation vector differs from r's (index, v3-part equal?): [(0, False)]

@@ -1,0 +1,10 @@
+c* (product formula, float) = 0.0624692535712157
+K=0 M=  1: rho'_K = 0.1111111111111111 at i=  0; f(T_K Tbar_K^inf)/8 = 0.1111111111111111; rho'_K - c* = 4.864e-02; proved bound c*+z^(M+1)/8 - c* = 9.877e-02; B_K = 1.111111e-01 (>0: True)
+K=1 M=  2: rho'_K = 0.0646332607116921 at i=  0; f(T_K Tbar_K^inf)/8 = 0.0646332607116921; rho'_K - c* = 2.164e-03; proved bound c*+z^(M+1)/8 - c* = 8.779e-02; B_K = 1.234568e-02 (>0: True)
+K=2 M=  4: rho'_K = 0.0626071509284224 at i=  0; f(T_K Tbar_K^inf)/8 = 0.0626071509284224; rho'_K - c* = 1.379e-04; proved bound c*+z^(M+1)/8 - c* = 6.937e-02; B_K = 2.591068e-03 (>0: True)
+K=3 M=  8: rho'_K = 0.0624780150820258 at i=  0; f(T_K Tbar_K^inf)/8 = 0.0624780150820258; rho'_K - c* = 8.762e-06; proved bound c*+z^(M+1)/8 - c* = 4.330e-02; B_K = 9.734772e-04 (>0: True)
+K=4 M= 16: rho'_K = 0.0624695207640380 at i=  0; f(T_K Tbar_K^inf)/8 = 0.0624695207640380; rho'_K - c* = 2.672e-07; proved bound c*+z^(M+1)/8 - c* = 1.688e-02; B_K = 5.940699e-04 (>0: True)
+K=5 M= 32: rho'_K = 0.0624692543453007 at i=  0; f(T_K Tbar_K^inf)/8 = 0.0624692543453007; rho'_K - c* = 7.741e-10; proved bound c*+z^(M+1)/8 - c* = 2.564e-03; B_K = 5.038303e-04 (>0: True)
+K=6 M= 64: rho'_K = 0.0624692535712250 at i=  0; f(T_K Tbar_K^inf)/8 = 0.0624692535712250; rho'_K - c* = 9.284e-15; proved bound c*+z^(M+1)/8 - c* = 5.916e-05; B_K = 4.922051e-04 (>0: True)
+K=7 M=128: rho'_K = 0.0624692535712157 at i=  0; f(T_K Tbar_K^inf)/8 = 0.0624692535712157; rho'_K - c* = 0.000e+00; proved bound c*+z^(M+1)/8 - c* = 3.149e-08; B_K = 4.919430e-04 (>0: True)
+K=8 M=256: rho'_K = 0.0624692535712157 at i=  0; f(T_K Tbar_K^inf)/8 = 0.0624692535712157; rho'_K - c* = 0.000e+00; proved bound c*+z^(M+1)/8 - c* = 8.927e-15; B_K = 4.919429e-04 (>0: True)

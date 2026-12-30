@@ -1,0 +1,11 @@
+k= 2  lambda_k~1.3534001  gamma_k~0.4365884   KL Table 2: 0.436588
+k= 3  lambda_k~1.5275951  gamma_k~0.6112622   KL Table 2: 0.611262
+k= 4  lambda_k~1.6122874  gamma_k~0.6891089   KL Table 2: 0.689108
+k= 5  lambda_k~1.6627599  gamma_k~0.7335799   KL Table 2: 0.733579
+k= 6  lambda_k~1.6944520  gamma_k~0.7608188   KL Table 2: 0.760818
+k= 7  lambda_k~1.7201909  gamma_k~0.7825687   KL Table 2: 0.782567
+k= 8  lambda_k~1.7449635  gamma_k~0.8031969   KL Table 2: 0.803196
+k= 9  lambda_k~1.7615325  gamma_k~0.8168311   KL Table 2: 0.81683
+k=10  lambda_k~1.7771263  gamma_k~0.8295463   KL Table 2: 0.829545
+k=11  lambda_k~1.7922310  gamma_k~0.8417566   KL Table 2: 0.841756
+k=12  lambda_k~1.8064236  gamma_k~0.8531363   KL Table 2: None

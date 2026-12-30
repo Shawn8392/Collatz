@@ -1,0 +1,23 @@
+name = "collatz"
+version = "0.1.0"
+defaultTargets = ["Collatz"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "master"
+
+[[lean_lib]]
+name = "Collatz"
+
+[[lean_lib]]
+name = "CheckCore"
+precompileModules = true
+
+[[lean_lib]]
+name = "Run"
+globs = ["Run.+"]
+
+[[lean_exe]]
+name = "ccheck"
+root = "CheckCore.Main"

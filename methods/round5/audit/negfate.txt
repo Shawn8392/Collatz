@@ -1,0 +1,7 @@
+NEGFATE
+NEG 80  period 1 cycle, min -1.27773, non-integer (dist to Z >= 0.28)
+NEG 71  period 11 cycle, min -136.002, non-integer (dist to Z >= 0.0025)
+NEG 68  period 3 cycle, min -10.0349, non-integer (dist to Z >= 0.035)
+NEG 64  fixed point 0
+NEG 58  period 3 cycle, min -9.99708, non-integer (dist to Z >= 0.0013)
+NEG 57  no period <= 80

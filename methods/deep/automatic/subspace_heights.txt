@@ -1,0 +1,46 @@
+
+* Sturmian slope sqrt3/2: 2907 powers W V^w found among margin-witness pairs (t2 < 4096)
+   margin(LemmaB)    eps(subspace)   r=|W|   p=|V|  lambda  log2 H   log2|P|  v2(Q Phi-P)>=r+wp
+       2406.6          1.2964        1    1351    2909   1855.6    1855.6   True
+       2406.6          1.2964        0    1351    2910   1855.6    1855.6   True
+       2405.0          1.2952        2    1351    2908   1857.1    1857.1   True
+       2403.4          1.2941        3    1351    2907   1858.7    1858.7   True
+       2401.8          1.2930        4    1351    2906   1860.3    1860.3   True
+       2400.3          1.2919        5    1351    2905   1861.9    1861.9   True
+       2398.7          1.2908        6    1351    2904   1863.5    1863.5   True
+       2397.1          1.2897        8    1351    2902   1865.1    1865.1   True
+       2397.1          1.2897        7    1351    2903   1865.1    1865.1   True
+       2395.5          1.2886        9    1351    2901   1866.6    1866.6   True
+   #rows with margin>0: 2677;  #rows with eps>0: 2907;  #eps>0 but margin<=0: 230
+   best eps = 4.4128 at r=1, p=209, lambda=1349 (margin 1272.1)
+
+* Sturmian slope 1/sqrt2: 3357 powers W V^w found among margin-witness pairs (t2 < 4096)
+   margin(LemmaB)    eps(subspace)   r=|W|   p=|V|  lambda  log2 H   log2|P|  v2(Q Phi-P)>=r+wp
+       3193.8          2.0409        1    1393    3361   1563.7    1563.7   True
+       3192.2          2.0388        2    1393    3360   1565.3    1565.3   True
+       3190.6          2.0367        4    1393    3358   1566.9    1566.9   True
+       3190.6          2.0367        3    1393    3359   1566.9    1566.9   True
+       3189.1          2.0347        5    1393    3357   1568.5    1568.5   True
+       3187.5          2.0326        7    1393    3355   1570.0    1570.0   True
+       3187.5          2.0326        6    1393    3356   1570.0    1570.0   True
+       3185.9          2.0306        8    1393    3354   1571.6    1571.6   True
+       3184.3          2.0285        9    1393    3353   1573.2    1573.2   True
+       3182.7          2.0265       11    1393    3351   1574.8    1574.8   True
+   #rows with margin>0: 3357;  #rows with eps>0: 3357;  #eps>0 but margin<=0: 0
+   best eps = 2.0409 at r=1, p=1393, lambda=3361 (margin 3193.8)
+
+* random 2-uniform morphism, 64 letters, constant-weight 12-blocks (weight 10): 61 powers W V^w found among margin-witness pairs (t2 < 4096)
+   margin(LemmaB)    eps(subspace)   r=|W|   p=|V|  lambda  log2 H   log2|P|  v2(Q Phi-P)>=r+wp
+         14.2          3.4055        4       1      14      4.8       4.4   True
+         12.7          2.5541        5       1      13      6.3       6.0   True
+         11.1          2.0433        6       1      12      7.9       7.6   True
+          9.5          1.7027        7       1      11      9.5       9.1   True
+          7.9          1.4595        8       1      10     11.1      10.7   True
+          6.3          1.2771        9       1       9     12.7      12.3   True
+          4.7          1.1352       10       1       8     14.3      13.9   True
+          3.2          1.0216       11       1       7     15.8      15.5   True
+          1.6          0.9288       12       1       6     17.4      17.1   True
+          0.4          1.2619        0       1       1      1.6       0.0   True
+   #rows with margin>0: 10;  #rows with eps>0: 14;  #eps>0 but margin<=0: 4
+   best eps = 3.4055 at r=4, p=1, lambda=14 (margin 14.2)
+exit 0

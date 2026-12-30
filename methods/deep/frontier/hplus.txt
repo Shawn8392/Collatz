@@ -1,0 +1,32 @@
+Full Collatz (no constraint):
+  none                       h=1.000  h+=0.950  SCCs(size,h,gmax)=[(4, 1.0, 0.585)]  -> COLLATZ-LIKE
+YAH mod-8 variants (C-trajectory avoids the listed classes):
+avoid 0 (follows from 5)     h=0.694  h+=0.694  SCCs(size,h,gmax)=[(3, 0.694, 0.585)]  -> COLLATZ-LIKE
+avoid 1  [open, Conj 4.11]   h=0.811  h+=0.703  SCCs(size,h,gmax)=[(4, 0.811, 0.585)]  -> COLLATZ-LIKE
+avoid 2  [proved, Thm 4.10]  h=0.000  h+=0.000  SCCs(size,h,gmax)=[(1, 0.0, -1.0), (1, 0.0, 0.585)]  -> elementary
+avoid 3  [proved, Thm 4.10]  h=0.694  h+=0.000  SCCs(size,h,gmax)=[(3, 0.694, -0.208), (1, 0.0, 0.585)]  -> elementary
+avoid 4  [proved, Thm 4.10]  h=0.000  h+=0.000  SCCs(size,h,gmax)=[(1, 0.0, 0.585), (1, 0.0, -1.0)]  -> elementary
+avoid 5  [open, Conj 4.12]   h=0.694  h+=0.694  SCCs(size,h,gmax)=[(1, 0.0, -1.0), (3, 0.694, 0.585)]  -> COLLATZ-LIKE
+avoid 6  [proved, Thm 4.10]  h=0.694  h+=none   SCCs(size,h,gmax)=[(3, 0.694, -0.208)]  -> elementary
+avoid 7  [open, Conj 4.13]   h=0.879  h+=0.359  SCCs(size,h,gmax)=[(4, 0.879, 0.057)]  -> COLLATZ-LIKE
+avoid 5,7 [open, Conj 4.14]  h=0.406  h+=0.321  SCCs(size,h,gmax)=[(1, 0.0, -1.0), (3, 0.406, 0.057)]  -> COLLATZ-LIKE
+avoid 1,5 [proved]           h=0.000  h+=0.000  SCCs(size,h,gmax)=[(1, 0.0, -1.0), (1, 0.0, 0.585)]  -> elementary
+avoid 1,7 [proved]           h=0.694  h+=none   SCCs(size,h,gmax)=[(4, 0.694, -0.208)]  -> elementary
+Single classes mod 16:
+  avoid 0 mod 16             h=0.879  h+=0.878  SCCs(size,h,gmax)=[(7, 0.879, 0.585)]  -> COLLATZ-LIKE
+  avoid 1 mod 16             h=0.913  h+=0.873  SCCs(size,h,gmax)=[(8, 0.913, 0.585)]  -> COLLATZ-LIKE
+  avoid 2 mod 16             h=0.811  h+=0.703  SCCs(size,h,gmax)=[(7, 0.811, 0.585)]  -> COLLATZ-LIKE
+  avoid 3 mod 16             h=0.879  h+=0.845  SCCs(size,h,gmax)=[(8, 0.879, 0.585)]  -> COLLATZ-LIKE
+  avoid 4 mod 16             h=0.811  h+=0.807  SCCs(size,h,gmax)=[(7, 0.811, 0.585)]  -> COLLATZ-LIKE
+  avoid 5 mod 16             h=0.879  h+=0.878  SCCs(size,h,gmax)=[(1, 0.0, -1.0), (7, 0.879, 0.585)]  -> COLLATZ-LIKE
+  avoid 6 mod 16             h=0.694  h+=0.000  SCCs(size,h,gmax)=[(5, 0.694, -0.208), (1, 0.0, 0.585)]  -> elementary
+  avoid 7 mod 16             h=0.879  h+=0.359  SCCs(size,h,gmax)=[(7, 0.879, 0.057), (1, 0.0, 0.585)]  -> COLLATZ-LIKE
+  avoid 8 mod 16             h=0.694  h+=0.694  SCCs(size,h,gmax)=[(5, 0.694, 0.585), (1, 0.0, -1.0)]  -> COLLATZ-LIKE
+  avoid 9 mod 16             h=0.901  h+=0.770  SCCs(size,h,gmax)=[(8, 0.901, 0.585)]  -> COLLATZ-LIKE
+  avoid 10 mod 16            h=0.694  h+=0.694  SCCs(size,h,gmax)=[(1, 0.0, -1.0), (5, 0.694, 0.585)]  -> COLLATZ-LIKE
+  avoid 11 mod 16            h=0.901  h+=0.770  SCCs(size,h,gmax)=[(8, 0.901, 0.585)]  -> COLLATZ-LIKE
+  avoid 12 mod 16            h=0.694  h+=0.000  SCCs(size,h,gmax)=[(1, 0.0, 0.585), (5, 0.694, -0.208)]  -> elementary
+  avoid 13 mod 16            h=0.901  h+=0.859  SCCs(size,h,gmax)=[(8, 0.901, 0.585)]  -> COLLATZ-LIKE
+  avoid 14 mod 16            h=0.879  h+=0.359  SCCs(size,h,gmax)=[(7, 0.879, 0.057)]  -> COLLATZ-LIKE
+  avoid 15 mod 16            h=0.947  h+=0.729  SCCs(size,h,gmax)=[(8, 0.947, 0.189)]  -> COLLATZ-LIKE
+elementary single classes mod 16: [6, 12]

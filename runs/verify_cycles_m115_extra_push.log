@@ -1,0 +1,4 @@
+delta in [1.58496250072115608, 1.58496250072115608] (width 3.9e-121); 125 convergents, q up to 6.24e+59; eta(K) >= 4.5376e-31 for K < 10^30
+M(N) table: 1351 grid points, N <= 7795643
+m = 115: K < 1.859e+25, 1305931 candidates: 1305918 by the chain sum (largest sum/K 0.983), 13 by the sharper least-member bound (largest bound/2^71 0.515); 1 after lowering the bound for n_0
+PASS: every m in [115, 115] ruled out (1305931 candidates; 616 s)

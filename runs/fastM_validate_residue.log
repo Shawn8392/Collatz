@@ -1,0 +1,27 @@
+residue N=16: M = 19 (two_rise_max 0.0 s), rows and value equal for options: default; -g 1; -g 2; -g 8; -E 1; -E 3 -S 200; -E 2 -g 1 -S 240; -x
+residue N=17: M = 20 (two_rise_max 0.0 s), rows and value equal for options: default; -g 1; -g 2; -g 8; -E 1; -E 3 -S 200; -E 2 -g 1 -S 240; -x
+residue N=23: M = 28 (two_rise_max 0.0 s), rows and value equal for options: default; -g 1; -g 2; -g 8; -E 1; -E 3 -S 200; -E 2 -g 1 -S 240; -x
+residue N=31: M = 35 (two_rise_max 0.0 s), rows and value equal for options: default; -g 1; -g 2; -g 8; -E 1; -E 3 -S 200; -E 2 -g 1 -S 240; -x
+residue N=40: M = 45 (two_rise_max 0.0 s), rows and value equal for options: default; -g 1; -g 2; -g 8; -E 1; -E 3 -S 200; -E 2 -g 1 -S 240; -x
+residue N=50: M = 58 (two_rise_max 0.0 s), rows and value equal for options: default; -g 1; -g 2; -g 8; -E 1; -E 3 -S 200; -E 2 -g 1 -S 240; -x
+residue N=64: M = 67 (two_rise_max 0.0 s), rows and value equal for options: default; -g 1; -g 2; -g 8; -E 1; -E 3 -S 200; -E 2 -g 1 -S 240; -x
+residue N=77: M = 84 (two_rise_max 0.0 s), rows and value equal for options: default; -g 1; -g 2; -g 8; -E 1; -E 3 -S 200; -E 2 -g 1 -S 240; -x
+residue N=100: M = 105 (two_rise_max 0.0 s), rows and value equal for options: default; -g 1; -g 2; -g 8; -E 1; -E 3 -S 200; -E 2 -g 1 -S 240; -x
+residue N=128: M = 135 (two_rise_max 0.0 s), rows and value equal for options: default; -g 1; -g 2; -g 8; -E 1; -E 3 -S 200; -E 2 -g 1 -S 240; -x
+residue N=150: M = 156 (two_rise_max 0.0 s), rows and value equal for options: default; -g 1; -g 2; -g 8; -E 1; -E 3 -S 200; -E 2 -g 1 -S 240; -x
+residue N=199: M = 206 (two_rise_max 0.1 s), rows and value equal for options: default; -g 1; -g 2; -g 8; -E 1; -E 3 -S 200; -E 2 -g 1 -S 240; -x
+residue N=256: M = 262 (two_rise_max 0.1 s), rows and value equal for options: default; -g 1; -g 2; -g 8; -E 1; -E 3 -S 200; -E 2 -g 1 -S 240; -x
+residue N=260: M = 267 (two_rise_max 0.0 s), rows and value equal for options: default; -g 1; -g 2; -g 8; -E 1; -E 3 -S 200; -E 2 -g 1 -S 240; -x
+residue N=270: M = 282 (two_rise_max 0.1 s), rows and value equal for options: default; -g 1; -g 2; -g 8; -E 1; -E 3 -S 200; -E 2 -g 1 -S 240; -x
+residue N=300: M = 308 (two_rise_max 0.1 s), rows and value equal for options: default; -g 1; -g 2; -g 8; -E 1; -E 3 -S 200; -E 2 -g 1 -S 240; -x
+residue N=333: M = 342 (two_rise_max 0.1 s), rows and value equal for options: default; -g 1; -g 2; -g 8; -E 1; -E 3 -S 200; -E 2 -g 1 -S 240; -x
+residue N=400: M = 407 (two_rise_max 0.1 s), rows and value equal for options: default; -g 1; -g 2; -g 8; -E 1; -E 3 -S 200; -E 2 -g 1 -S 240; -x
+residue N=450: M = 461 (two_rise_max 0.2 s), rows and value equal for options: default; -g 1; -g 2; -g 8; -E 1; -E 3 -S 200; -E 2 -g 1 -S 240; -x
+residue N=511: M = 518 (two_rise_max 0.3 s), rows and value equal for options: default; -g 1; -g 2; -g 8; -E 1; -E 3 -S 200; -E 2 -g 1 -S 240; -x
+residue N=512: M = 523 (two_rise_max 0.2 s), rows and value equal for options: default; -g 1; -g 2; -g 8; -E 1; -E 3 -S 200; -E 2 -g 1 -S 240; -x
+residue N=513: M = 523 (two_rise_max 0.2 s), rows and value equal for options: default; -g 1; -g 2; -g 8; -E 1; -E 3 -S 200; -E 2 -g 1 -S 240; -x
+residue N=514: M = 523 (two_rise_max 0.2 s), rows and value equal for options: default; -g 1; -g 2; -g 8; -E 1; -E 3 -S 200; -E 2 -g 1 -S 240; -x
+residue N=520: M = 527 (two_rise_max 0.2 s), rows and value equal for options: default; -g 1; -g 2; -g 8; -E 1; -E 3 -S 200; -E 2 -g 1 -S 240; -x
+residue N=555: M = 567 (two_rise_max 0.3 s), rows and value equal for options: default; -g 1; -g 2; -g 8; -E 1; -E 3 -S 200; -E 2 -g 1 -S 240; -x
+residue N=600: M = 608 (two_rise_max 0.3 s), rows and value equal for options: default; -g 1; -g 2; -g 8; -E 1; -E 3 -S 200; -E 2 -g 1 -S 240; -x
+PASS

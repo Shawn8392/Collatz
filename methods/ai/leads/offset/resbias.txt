@@ -1,0 +1,55 @@
+
+{101,100} 3x+1 (hole) (sw/b1_m90.txt): preimage classes 101: n = 2 mod 9, 100: n = 2 mod 3
+   log2 t in [-3,2): n =     37 (point-depths)   density of preimage class / uniform: 101: 0.00±0.00 100: 0.41±0.18   n mod 3: 0.541 0.324 0.135
+   log2 t in [2,4): n =    253 (point-depths)   density of preimage class / uniform: 101: 0.53±0.14 100: 0.91±0.10   n mod 3: 0.364 0.332 0.304
+   log2 t in [4,6): n =   1165 (point-depths)   density of preimage class / uniform: 101: 0.89±0.08 100: 0.94±0.05   n mod 3: 0.342 0.343 0.314
+   log2 t in [6,8): n =   4893 (point-depths)   density of preimage class / uniform: 101: 0.93±0.04 100: 0.97±0.02   n mod 3: 0.335 0.343 0.322
+   log2 t in [8,10): n =  19134 (point-depths)   density of preimage class / uniform: 101: 0.97±0.02 100: 0.99±0.01   n mod 3: 0.333 0.338 0.329
+
+{101,100} 3x+1 (hole), m=72 (ctl/P45_c1_m72.txt): preimage classes 101: n = 2 mod 9, 100: n = 2 mod 3
+   log2 t in [-3,2): n =     30 (point-depths)   density of preimage class / uniform: 101: 0.00±0.00 100: 0.50±0.22   n mod 3: 0.600 0.233 0.167
+   log2 t in [2,4): n =    187 (point-depths)   density of preimage class / uniform: 101: 0.63±0.17 100: 0.96±0.12   n mod 3: 0.380 0.299 0.321
+   log2 t in [4,6): n =    809 (point-depths)   density of preimage class / uniform: 101: 0.90±0.10 100: 0.98±0.06   n mod 3: 0.357 0.315 0.328
+   log2 t in [6,8): n =   3265 (point-depths)   density of preimage class / uniform: 101: 0.93±0.05 100: 0.98±0.03   n mod 3: 0.342 0.332 0.327
+   log2 t in [8,10): n =  12549 (point-depths)   density of preimage class / uniform: 101: 0.97±0.03 100: 0.98±0.02   n mod 3: 0.335 0.338 0.328
+
+{100,110} (excess) (ctl/P46_c1_m72.txt): preimage classes 100: n = 2 mod 3, 110: n = 4 mod 9
+   log2 t in [-3,2): n =    103 (point-depths)   density of preimage class / uniform: 100: 0.93±0.16 110: 1.40±0.35   n mod 3: 0.369 0.320 0.311
+   log2 t in [2,4): n =    264 (point-depths)   density of preimage class / uniform: 100: 0.98±0.11 110: 1.33±0.21   n mod 3: 0.311 0.364 0.326
+   log2 t in [4,6): n =    966 (point-depths)   density of preimage class / uniform: 100: 1.04±0.06 110: 0.96±0.09   n mod 3: 0.320 0.334 0.346
+   log2 t in [6,8): n =   3518 (point-depths)   density of preimage class / uniform: 100: 1.02±0.03 110: 1.01±0.05   n mod 3: 0.327 0.334 0.339
+   log2 t in [8,10): n =  13005 (point-depths)   density of preimage class / uniform: 100: 1.00±0.02 110: 1.00±0.03   n mod 3: 0.335 0.331 0.334
+
+{000,010} (largest hole) (ctl/P02_c1_m72.txt): preimage classes 010: n = 1 mod 3
+   log2 t in [2,4): n =     85 (point-depths)   density of preimage class / uniform: 010: 0.95±0.18   n mod 3: 0.388 0.318 0.294
+   log2 t in [4,6): n =    603 (point-depths)   density of preimage class / uniform: 010: 1.04±0.07   n mod 3: 0.327 0.347 0.327
+   log2 t in [6,8): n =   2883 (point-depths)   density of preimage class / uniform: 010: 1.01±0.03   n mod 3: 0.324 0.336 0.340
+   log2 t in [8,10): n =  12052 (point-depths)   density of preimage class / uniform: 010: 1.01±0.02   n mod 3: 0.328 0.337 0.336
+
+{001,010} (excess) (ctl/P12_c1_m72.txt): preimage classes 001: n = 2 mod 3, 010: n = 1 mod 3
+   log2 t in [-3,2): n =    103 (point-depths)   density of preimage class / uniform: 001: 1.34±0.20 010: 0.90±0.16   n mod 3: 0.252 0.301 0.447
+   log2 t in [2,4): n =    214 (point-depths)   density of preimage class / uniform: 001: 1.08±0.12 010: 0.90±0.11   n mod 3: 0.341 0.299 0.360
+   log2 t in [4,6): n =    836 (point-depths)   density of preimage class / uniform: 001: 0.98±0.06 010: 0.98±0.06   n mod 3: 0.348 0.325 0.327
+   log2 t in [6,8): n =   3483 (point-depths)   density of preimage class / uniform: 001: 0.98±0.03 010: 0.99±0.03   n mod 3: 0.341 0.332 0.328
+   log2 t in [8,10): n =  13024 (point-depths)   density of preimage class / uniform: 001: 1.00±0.02 010: 1.00±0.02   n mod 3: 0.332 0.334 0.334
+
+{010,100} (excess) (ctl/P24_c1_m72.txt): preimage classes 010: n = 1 mod 3, 100: n = 2 mod 3
+   log2 t in [-3,2): n =    107 (point-depths)   density of preimage class / uniform: 010: 1.29±0.19 100: 0.87±0.16   n mod 3: 0.280 0.430 0.290
+   log2 t in [2,4): n =    214 (point-depths)   density of preimage class / uniform: 010: 1.14±0.13 100: 0.86±0.11   n mod 3: 0.336 0.379 0.285
+   log2 t in [4,6): n =    877 (point-depths)   density of preimage class / uniform: 010: 0.92±0.06 100: 1.00±0.06   n mod 3: 0.359 0.307 0.334
+   log2 t in [6,8): n =   3491 (point-depths)   density of preimage class / uniform: 010: 1.01±0.03 100: 1.00±0.03   n mod 3: 0.331 0.335 0.333
+   log2 t in [8,10): n =  12935 (point-depths)   density of preimage class / uniform: 010: 0.99±0.02 100: 1.01±0.02   n mod 3: 0.333 0.331 0.336
+
+{001,100} (hole) (ctl/P14_c1_m72.txt): preimage classes 001: n = 2 mod 3, 100: n = 2 mod 3
+   log2 t in [-3,2): n =     22 (point-depths)   density of preimage class / uniform: 001: 0.68±0.30 100: 0.68±0.30   n mod 3: 0.409 0.364 0.227
+   log2 t in [2,4): n =    156 (point-depths)   density of preimage class / uniform: 001: 0.92±0.13 100: 0.92±0.13   n mod 3: 0.365 0.327 0.308
+   log2 t in [4,6): n =    890 (point-depths)   density of preimage class / uniform: 001: 0.98±0.06 100: 0.98±0.06   n mod 3: 0.352 0.322 0.326
+   log2 t in [6,8): n =   3358 (point-depths)   density of preimage class / uniform: 001: 0.98±0.03 100: 0.98±0.03   n mod 3: 0.339 0.333 0.328
+   log2 t in [8,10): n =  12714 (point-depths)   density of preimage class / uniform: 001: 0.98±0.02 100: 0.98±0.02   n mod 3: 0.337 0.336 0.327
+
+random language (no classes) (ctl/r1_c1_m72.txt): preimage classes 
+   log2 t in [-3,2): n =     68 (point-depths)   density of preimage class / uniform:    n mod 3: 0.412 0.309 0.279
+   log2 t in [2,4): n =    232 (point-depths)   density of preimage class / uniform:    n mod 3: 0.349 0.328 0.323
+   log2 t in [4,6): n =    874 (point-depths)   density of preimage class / uniform:    n mod 3: 0.331 0.323 0.347
+   log2 t in [6,8): n =   3301 (point-depths)   density of preimage class / uniform:    n mod 3: 0.333 0.335 0.333
+   log2 t in [8,10): n =  12703 (point-depths)   density of preimage class / uniform:    n mod 3: 0.334 0.339 0.327

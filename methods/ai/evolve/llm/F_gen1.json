@@ -1,0 +1,13 @@
+[
+ {"name": "log2(2n+1)", "comps": [{"Ls_0_2_1": 1}]},
+ {"name": "A-invariant log2(2n+1) - log2(3) v3(2n+1)", "comps": [{"Ls_0_2_1": 1, "v3_0_2_1": "-log2(3)"}]},
+ {"name": "B-invariant log2(n+1) - v2(n+1) - log2(3) v3(n+1)", "comps": [{"Ls_0_1_1": 1, "v2_0_1_1": -1, "v3_0_1_1": "-log2(3)"}]},
+ {"name": "phase-gated block invariant (end-of-block value), then steps left",
+  "comps": [{"gate_0_6_3*Ls_0_1_1": 1, "gate_0_6_3*v2_0_1_1": -1, "gate_0_6_3*v3_0_1_1": "-log2(3)",
+             "gate_0_6_5*Ls_0_1_1": 1, "gate_0_6_5*v2_0_1_1": -1, "gate_0_6_5*v3_0_1_1": "-log2(3)",
+             "gate_0_3_1*Ls_0_2_1": 1, "gate_0_3_1*v3_0_2_1": "-log2(3)",
+             "gate_0_6_0*Ls_0_1_1": 1, "gate_0_6_0*v3_0_1_1": "-log2(3)", "gate_0_6_2*Ls_0_1_1": 1, "gate_0_6_2*v3_0_1_1": "-log2(3)"},
+            {"gate_0_6_3*v2_0_1_1": 2, "gate_0_6_5*v2_0_1_1": 2, "gate_0_3_1*v3_0_2_1": 1, "gate_0_6_0*one": 1, "gate_0_6_2*one": 1}]},
+ {"name": "log(n+1/2) + v2(n+1) penalty", "comps": [{"Ls_0_2_1": 1, "v2_0_1_1": 0.6}]},
+ {"name": "log(n+1/2) + B-run anticipation 3-adic", "comps": [{"Ls_0_2_1": 1, "v2_0_1_1": 0.6, "v3_0_1_1": -0.3}]}
+]

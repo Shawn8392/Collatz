@@ -1,0 +1,8 @@
+== sanity T-1mod4 (YAH: proved, h+=0): T mod 4 avoiding odd classes [1]; 2 top rules, 9 weak rules; bitvector width 24
+    stage 1: unsat after 0.5s (d=1 win=7 wres=63); remaining top rules [('da', 'd'), ('dbb', 'dbg')]
+  d=1 win=7 wres=63 -> no proof (unsat or timeout at a stage) (0 stages, 0.5s)
+    stage 1: SAT in 7.2s, removes [('ad', 'd')]
+    stage 2: SAT in 18.3s, removes [('bbd', 'gbd')]
+  d=2 win=7 wres=63 -> PROOF FOUND (2 stages, 25.5s)
+    stage 1 interpretation: {'a': ([[0, 0], [2, 2]], [0, 1]), 'b': ([[2, 2], [0, 0]], [1, 0]), 'c': ([[0, 0], [0, 0]], [6, 0]), 'd': ([[0, 1], [0, 0]], [3, 0]), 'e': ([[5, 0], [0, 5]], [0, 0]), 'f': ([[0, 5], [5, 0]], [0, 0]), 'g': ([[5, 0], [0, 5]], [1, 1])}
+    stage 2 interpretation: {'a': ([[0, 0], [0, 2]], [0, 0]), 'b': ([[2, 0], [0, 2]], [1, 3]), 'c': ([[0, 0], [0, 0]], [1, 3]), 'd': ([[2, 0], [0, 0]], [0, 0]), 'e': ([[0, 1], [0, 3]], [0, 0]), 'f': ([[0, 1], [0, 3]], [1, 3]), 'g': ([[2, 0], [0, 3]], [0, 6])}

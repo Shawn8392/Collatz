@@ -1,0 +1,4 @@
+computed M_3(3172) = 3193 (excess 21) in 218.46 s; argmax [1790, 1, 466, 1, 937]
+computed M_3(3208) = 3229 (excess 21) in 193.74 s; argmax [1174, 5, 35, 1, 2020]
+computed M_3(3268) = 3289 (excess 21) in 280.55 s; argmax [487, 2, 403, 4, 2399]
+done

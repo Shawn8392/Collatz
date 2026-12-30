@@ -1,0 +1,18 @@
+D_3 = 41905  = 5*17^2*29: True ; Tbar constant = 41905
+E = 9^8-8^8 = 26269505 = 5*17*29*10657: True ; gcd(D,E) = 2465
+x-form c_T = (E-D)/2 = 13113800  c_Tbar = (E+D)/2 = 13155705
+ab-ba at 0 = 1100823607025/140737488355328 ; 2D(lam-mu)/mu^2 = 1100823607025/140737488355328
+ab-ba at 7 = 1100823607025/140737488355328 ; 2D(lam-mu)/mu^2 = 1100823607025/140737488355328
+ab-ba at -3/5 = 1100823607025/140737488355328 ; 2D(lam-mu)/mu^2 = 1100823607025/140737488355328
+D/E = 0.0015951956460542366
+2D mod 3^16 != 0: True ; 2D mod 2^24 != 0: True
+N_j = N_0 mod 2465 on 200 orbit segments: True ; mod-E monovariant: True
+order of Lambda mod 289: 17
+C1: (9^8*17 - 10657*D)/8^8 = 17 ; x-form fixed points 17/10657 -> x = -5320/10657 and -5337/10657
+C2: (9^8*1 - E)/8^8 = 1
+Lambda = 2.565784513950348 ; max delta for F7 = 0.14022159725128086 ; 1/p = 2.3230573125418773e-08 ; interval 2*0.14/2^24 = 1.6689300537109377e-08
+pure problem window 2/E vs 1/9^8 ratio: 3.277314970342989
+-17 cycle word: 11110111000 returns: True ; 3^7 > 2^11: True
+TM prefix L=80: least x has log2 = 239.1 (random 3L = 240); E1 floor 1.098L-3 = 84.8
+TM prefix L=320: least x has log2 = 958.1 (random 3L = 960); E1 floor 1.098L-3 = 348.4
+TM prefix L=1280: least x has log2 = 3838.4 (random 3L = 3840); E1 floor 1.098L-3 = 1402.4

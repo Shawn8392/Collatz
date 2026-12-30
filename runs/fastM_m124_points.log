@@ -1,0 +1,78 @@
+computed M(134290) = 134308 = N + 18 (0 s, 1 thread(s)); merged
+thread 0: k0 in [1, 134290]: 0.3 s (init 0.0 s); window evals 232, exact 131041, bitmap hits 20121, key hits 100607, scan hits 100487, probes 35262532
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=2131 threads=1 exact=0, 1 N up to 134290: 0.34 s; hp recomputations 0; periodicity rule 100711
+computed M(135020) = 135035 = N + 15 (1 s, 1 thread(s)); merged
+thread 0: k0 in [1, 135020]: 0.5 s (init 0.0 s); window evals 227, exact 131041, bitmap hits 20258, key hits 101181, scan hits 101033, probes 35646724
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=2142 threads=1 exact=0, 1 N up to 135020: 0.50 s; hp recomputations 0; periodicity rule 101257
+computed M(137746) = 137761 = N + 15 (1 s, 1 thread(s)); merged
+thread 0: k0 in [1, 137746]: 0.5 s (init 0.0 s); window evals 229, exact 131041, bitmap hits 22020, key hits 103102, scan hits 103079, probes 37099812
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=2185 threads=1 exact=0, 1 N up to 137746: 0.51 s; hp recomputations 0; periodicity rule 103303
+computed M(140060) = 140075 = N + 15 (1 s, 1 thread(s)); merged
+thread 0: k0 in [1, 140060]: 0.5 s (init 0.0 s); window evals 230, exact 131041, bitmap hits 21746, key hits 104830, scan hits 104814, probes 38356066
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=2221 threads=1 exact=0, 1 N up to 140060: 0.54 s; hp recomputations 0; periodicity rule 105038
+computed M(214001) = 214017 = N + 16 (1 s, 1 thread(s)); merged
+thread 0: k0 in [1, 214001]: 0.8 s (init 0.0 s); window evals 230, exact 131041, bitmap hits 48437, key hits 160315, scan hits 160267, probes 89510688
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=3376 threads=1 exact=0, 1 N up to 214001: 0.75 s; hp recomputations 0; periodicity rule 160491
+computed M(221988) = 222005 = N + 17 (1 s, 1 thread(s)); merged
+thread 0: k0 in [1, 221988]: 0.6 s (init 0.0 s); window evals 233, exact 131041, bitmap hits 51516, key hits 166267, scan hits 166258, probes 96314362
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=3501 threads=1 exact=0, 1 N up to 221988: 0.65 s; hp recomputations 0; periodicity rule 166482
+computed M(247922) = 247939 = N + 17 (1 s, 1 thread(s)); merged
+thread 0: k0 in [1, 247922]: 0.7 s (init 0.0 s); window evals 240, exact 131041, bitmap hits 63974, key hits 185853, scan hits 185711, probes 120124324
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=3906 threads=1 exact=0, 1 N up to 247922: 0.74 s; hp recomputations 0; periodicity rule 185935
+computed M(252961) = 252979 = N + 18 (1 s, 1 thread(s)); merged
+thread 0: k0 in [1, 252961]: 1.1 s (init 0.0 s); window evals 238, exact 131041, bitmap hits 67277, key hits 189502, scan hits 189489, probes 125055432
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=3985 threads=1 exact=0, 1 N up to 252961: 1.12 s; hp recomputations 0; periodicity rule 189713
+computed M(392946) = 392966 = N + 20 (2 s, 1 thread(s)); merged
+thread 0: k0 in [1, 392946]: 1.9 s (init 0.1 s); window evals 268, exact 131041, bitmap hits 156355, key hits 294524, scan hits 294477, probes 301694372
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=6172 threads=1 exact=0, 1 N up to 392946: 1.90 s; hp recomputations 0; periodicity rule 294701
+computed M(400933) = 400951 = N + 18 (2 s, 1 thread(s)); merged
+thread 0: k0 in [1, 400933]: 1.6 s (init 0.1 s); window evals 252, exact 131041, bitmap hits 162840, key hits 300475, scan hits 300466, probes 314080990
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=6297 threads=1 exact=0, 1 N up to 400933: 1.63 s; hp recomputations 0; periodicity rule 300690
+computed M(426868) = 426885 = N + 17 (2 s, 1 thread(s)); merged
+thread 0: k0 in [1, 426868]: 2.1 s (init 0.1 s); window evals 246, exact 131041, bitmap hits 183130, key hits 320059, scan hits 319918, probes 356020588
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=6702 threads=1 exact=0, 1 N up to 426868: 2.05 s; hp recomputations 0; periodicity rule 320142
+computed M(431908) = 431923 = N + 15 (3 s, 1 thread(s)); merged
+thread 0: k0 in [1, 431908]: 2.6 s (init 0.1 s); window evals 245, exact 131041, bitmap hits 187457, key hits 323708, scan hits 323699, probes 364475682
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=6781 threads=1 exact=0, 1 N up to 431908: 2.55 s; hp recomputations 0; periodicity rule 323923
+computed M(676569) = 676588 = N + 19 (6 s, 1 thread(s)); merged
+thread 0: k0 in [1, 676569]: 6.0 s (init 0.2 s); window evals 257, exact 131041, bitmap hits 451124, key hits 507261, scan hits 507194, probes 894239881
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=10604 threads=1 exact=0, 1 N up to 676569: 5.96 s; hp recomputations 0; periodicity rule 507418
+computed M(684556) = 684575 = N + 19 (4 s, 1 thread(s)); merged
+thread 0: k0 in [1, 684556]: 4.4 s (init 0.2 s); window evals 275, exact 131041, bitmap hits 462192, key hits 513212, scan hits 513184, probes 915475320
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=10729 threads=1 exact=0, 1 N up to 684556: 4.38 s; hp recomputations 0; periodicity rule 513408
+computed M(716995) = 717014 = N + 19 (7 s, 1 thread(s)); merged
+thread 0: k0 in [1, 716995]: 6.6 s (init 0.3 s); window evals 278, exact 131041, bitmap hits 508134, key hits 537595, scan hits 537513, probes 1004283877
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=11236 threads=1 exact=0, 1 N up to 716995: 6.65 s; hp recomputations 0; periodicity rule 537737
+computed M(722034) = 722053 = N + 19 (5 s, 1 thread(s)); merged
+thread 0: k0 in [1, 722034]: 5.3 s (init 0.2 s); window evals 262, exact 131041, bitmap hits 514259, key hits 541436, scan hits 541294, probes 1018448036
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=11314 threads=1 exact=0, 1 N up to 722034: 5.30 s; hp recomputations 0; periodicity rule 541518
+computed M(1135587) = 1135607 = N + 20 (11 s, 1 thread(s)); merged
+thread 0: k0 in [1, 1135587]: 11.4 s (init 0.4 s); window evals 287, exact 131041, bitmap hits 1255815, key hits 851515, scan hits 851457, probes 2519012984
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=17776 threads=1 exact=0, 1 N up to 1135587: 11.39 s; hp recomputations 0; periodicity rule 851681
+computed M(1168026) = 1168043 = N + 17 (13 s, 1 thread(s)); merged
+thread 0: k0 in [1, 1168026]: 12.8 s (init 0.5 s); window evals 297, exact 131041, bitmap hits 1325682, key hits 875903, scan hits 875790, probes 2664973852
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=18283 threads=1 exact=0, 1 N up to 1168026: 12.79 s; hp recomputations 0; periodicity rule 876014
+computed M(1173065) = 1173083 = N + 18 (12 s, 1 thread(s)); merged
+thread 0: k0 in [1, 1173065]: 12.2 s (init 0.7 s); window evals 310, exact 131041, bitmap hits 1338600, key hits 879741, scan hits 879567, probes 2688015909
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=18362 threads=1 exact=0, 1 N up to 1173065: 12.22 s; hp recomputations 0; periodicity rule 879791
+computed M(1788020) = 1788038 = N + 18 (31 s, 1 thread(s)); merged
+thread 0: k0 in [1, 1788020]: 30.6 s (init 1.0 s); window evals 296, exact 131041, bitmap hits 3087144, key hits 1340925, scan hits 1340784, probes 6244715062
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=27970 threads=1 exact=0, 1 N up to 1788020: 30.59 s; hp recomputations 0; periodicity rule 1341008
+computed M(1859263) = 1859280 = N + 17 (43 s, 1 thread(s)); merged
+thread 0: k0 in [1, 1859263]: 43.4 s (init 1.6 s); window evals 296, exact 131041, bitmap hits 3338508, key hits 1394299, scan hits 1394214, probes 6752243383
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=29083 threads=1 exact=0, 1 N up to 1859263: 43.44 s; hp recomputations 0; periodicity rule 1394438
+computed M(1903358) = 1903377 = N + 19 (42 s, 1 thread(s)); merged
+thread 0: k0 in [1, 1903358]: 42.3 s (init 2.3 s); window evals 315, exact 131041, bitmap hits 3491002, key hits 1427326, scan hits 1427287, probes 7076305192
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=29772 threads=1 exact=0, 1 N up to 1903358: 42.34 s; hp recomputations 0; periodicity rule 1427511
+computed M(1908397) = 1908420 = N + 23 (40 s, 1 thread(s)); merged
+thread 0: k0 in [1, 1908397]: 40.0 s (init 1.6 s); window evals 340, exact 131041, bitmap hits 3511984, key hits 1431162, scan hits 1431064, probes 7113821257
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=29851 threads=1 exact=0, 1 N up to 1908397: 40.04 s; hp recomputations 0; periodicity rule 1431288
+computed M(3024737) = 3024758 = N + 21 (68 s, 1 thread(s)); merged
+thread 0: k0 in [1, 3024737]: 68.5 s (init 3.4 s); window evals 421, exact 131041, bitmap hits 8795397, key hits 2268474, scan hits 2268318, probes 17870127804
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=47294 threads=1 exact=0, 1 N up to 3024737: 68.48 s; hp recomputations 0; periodicity rule 2268542
+computed M(3072761) = 3072782 = N + 21 (103 s, 1 thread(s)); merged
+thread 0: k0 in [1, 3072761]: 103.0 s (init 3.6 s); window evals 418, exact 131041, bitmap hits 9077801, key hits 2304379, scan hits 2304337, probes 18442068697
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=48044 threads=1 exact=0, 1 N up to 3072761: 102.99 s; hp recomputations 0; periodicity rule 2304561
+computed M(3077800) = 3077821 = N + 21 (93 s, 1 thread(s)); merged
+thread 0: k0 in [1, 3077800]: 92.5 s (init 3.8 s); window evals 383, exact 131041, bitmap hits 9098779, key hits 2308217, scan hits 2308116, probes 18502602814
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=48123 threads=1 exact=0, 1 N up to 3077800: 92.52 s; hp recomputations 0; periodicity rule 2308340

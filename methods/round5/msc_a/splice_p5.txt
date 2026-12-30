@@ -1,0 +1,17 @@
+w=A^10 B, period 33, ones 21, growth 3^b/2^p = 1.2177; c_w=51747635941; 2^p-3^b=-1870418611; r=c_w/(2^p-3^b) (negative rational)
+gcd(2^p-3^b, 5*7*11*13) = 1  (if 1, junction maps mod p^t have fixed points; see report)
+chains: N=20 periods crossed, R=20 periods kept; mu=3^40*5^30*7^30*11*13 (225 bits); feature lookahead J=6; K=16 top bits
+junction  0: bits 3025 -> restart bits 3025, features equal: True; v5,v7 at u: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+junction  1: bits 3031 -> restart bits 3031, features equal: True; v5,v7 at u: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+junction  2: bits 3037 -> restart bits 3037, features equal: True; v5,v7 at u: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+junction 38: bits 3241 -> restart bits 3241, features equal: True; v5,v7 at u: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+junction 39: bits 3247 -> restart bits 3247, features equal: True; v5,v7 at u: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+RESULT: 40/40 junctions with identical feature vectors (bit length, top 16 bits, T^j u mod 2^403^65^4 7^4 11 13, and v2,v3,v5,v7 of a T^j u + b for 7 pairs (a,b), j<=6); forced steps 26400; min restart bit length 3025
+values of v5 at junctions: [0, 1]; v7: [0]  (finite set Omega as required by form (ii))
+isometry check: v_p(T^12 x - T^12 y) == v_p(x-y) for p in 5,7,11,13 when x = y mod 2^12: violations 0/8000
+control P({1,7,9}): forbidden ['1010', '1011', '1110']; SCC size 6, edges 9, NOT a single cycle, expanding cycle: False | SCC size 1, edges 1, single cycle, expanding cycle: True
+control P({1,7,11}): forbidden ['1010', '1101', '1110']; SCC size 7, edges 11, NOT a single cycle, expanding cycle: False | SCC size 1, edges 1, single cycle, expanding cycle: True
+toy P({1,7,13}): forbidden ['1001', '1010', '1110']; SCC size 7, edges 11, NOT a single cycle, expanding cycle: True | SCC size 1, edges 1, single cycle, expanding cycle: True
+test (a) T-form {1,4,7,13}: forbidden ['0010', '1001', '1010', '1110']; SCC size 6, edges 8, NOT a single cycle, expanding cycle: True | SCC size 1, edges 1, single cycle, expanding cycle: True
+negative-side cycle words (66 steps): {-1: '111111111111111111111111', -5: '110110110110110110110110', -17: '111101110001111011100011'}
+negative cycles whose words lie in {101,100}^N (test (b) false on the negative side): [-5]

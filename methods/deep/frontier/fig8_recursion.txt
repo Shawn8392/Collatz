@@ -1,0 +1,4 @@
+j= 2: E_j = 36; identity 2^(j+1+3m') V' = 3^(2m+1) V + E_j checked on 2100 consecutive block pairs of random integers (300 integers, 64 free high bits): failures = 0
+j= 3: E_j = 92; identity 2^(j+1+3m') V' = 3^(2m+1) V + E_j checked on 2100 consecutive block pairs of random integers (300 integers, 64 free high bits): failures = 0
+j= 5: E_j = 428; identity 2^(j+1+3m') V' = 3^(2m+1) V + E_j checked on 2100 consecutive block pairs of random integers (300 integers, 64 free high bits): failures = 0
+j=24: E_j = 234881004; identity 2^(j+1+3m') V' = 3^(2m+1) V + E_j checked on 2100 consecutive block pairs of random integers (300 integers, 64 free high bits): failures = 0

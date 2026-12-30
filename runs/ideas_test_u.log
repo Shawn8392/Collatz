@@ -1,0 +1,7 @@
+mr3_fast.c N 3268: B 53440 bits, KMAX 16674: U[0] = 1 ok, 3 U[K] = U[K-1] mod 2^B fails for 0 of 16674 K
+mr_exact.c N 900: B 15104 bits, KMAX 4591: U[0] = 1 ok, 3 U[K] = U[K-1] mod 2^B fails for 0 of 4591 K
+mr_exact.c N 400: B 3840 bits, KMAX 1037: U[0] = 1 ok, 3 U[K] = U[K-1] mod 2^B fails for 0 of 1037 K
+mr_exact.c N 120: B 4032 bits, KMAX 1093: U[0] = 1 ok, 3 U[K] = U[K-1] mod 2^B fails for 0 of 1093 K
+mr_exact.c N 40: B 2496 bits, KMAX 619: U[0] = 1 ok, 3 U[K] = U[K-1] mod 2^B fails for 0 of 619 K
+mr_fast.c N 400: B 7040 bits, KMAX 2042: U[0] = 1 ok, 3 U[K] = U[K-1] mod 2^B fails for 0 of 2042 K
+mr_fast.c N 120: B 4032 bits, KMAX 1093: U[0] = 1 ok, 3 U[K] = U[K-1] mod 2^B fails for 0 of 1093 K

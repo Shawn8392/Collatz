@@ -1,0 +1,2 @@
+[07:42:59] crosscheck3 start: 501 already checked; workers 2; bin /home/user/audit3_build/indepM3
+[08:05:06] crosscheck3 end: checked 501; disagree []; bad witness []; unchecked 0 []; elapsed 1328 s

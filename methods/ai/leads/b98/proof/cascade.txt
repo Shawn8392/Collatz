@@ -1,0 +1,12 @@
+level k: word T_k^inf, exact max|delta| (sigma_k), float, argmax shift
+k=0: period    1: sigma_k = 0  = 0.0000000000000  at shift 0
+k=1: period    2: sigma_k = 1/17  = 0.0588235294118  at shift 0
+k=2: period    4: sigma_k = 9/145  = 0.0620689655172  at shift 0
+k=3: period    8: sigma_k = 665/10657  = 0.0624003002721  at shift 0
+k=4: period   16: sigma_k = (big rational)  = 0.0624562204925  at shift 0
+k=5: period   32: sigma_k = (big rational)  = 0.0624677668628  at shift 0
+k=6: period   64: sigma_k = (big rational)  = 0.0624692207975  at shift 0
+k=7: period  128: sigma_k = (big rational)  = 0.0624692535538  at shift 0
+k=8: period  256: sigma_k = (big rational)  = 0.0624692535712  at shift 0
+Thue-Morse word t: sup_n |delta_n| over n < 16384: 0.0624692535712 at n = 16128  (referee c* = 0.062469253571)
+top values: [(0.0624692535712, 13568), (0.0624692535712, 13824), (0.0624692535712, 14208), (0.0624692535712, 14592), (0.0624692535712, 14848), (0.0624692535712, 15360), (0.0624692535712, 15744), (0.0624692535712, 16128)]

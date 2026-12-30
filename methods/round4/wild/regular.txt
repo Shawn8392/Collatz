@@ -1,0 +1,32 @@
+trivial control: avoid all odd residues except 15 (bad set {0,-1,-2,-4,...})
+   k= 6: prefixes       7   max_(q,a) #distinct z =      1   #distinct (q,a,z) =       7
+   k=10: prefixes      11   max_(q,a) #distinct z =      1   #distinct (q,a,z) =      11
+   k=14: prefixes      15   max_(q,a) #distinct z =      1   #distinct (q,a,z) =      15
+   k=18: prefixes      19   max_(q,a) #distinct z =      1   #distinct (q,a,z) =      19
+   k=22: prefixes      23   max_(q,a) #distinct z =      1   #distinct (q,a,z) =      23
+zero-entropy control {1,7,9}
+   k= 6: prefixes      30   max_(q,a) #distinct z =      2   #distinct (q,a,z) =      26
+   k=10: prefixes     208   max_(q,a) #distinct z =      9   #distinct (q,a,z) =     113
+   k=14: prefixes    1428   max_(q,a) #distinct z =     38   #distinct (q,a,z) =     529
+   k=18: prefixes    9790   max_(q,a) #distinct z =    165   #distinct (q,a,z) =    2477
+   k=22: prefixes   67104   max_(q,a) #distinct z =    784   #distinct (q,a,z) =   11751
+zero-entropy control {1,7,11}
+   k= 6: prefixes      37   max_(q,a) #distinct z =      2   #distinct (q,a,z) =      32
+   k=10: prefixes     286   max_(q,a) #distinct z =     10   #distinct (q,a,z) =     151
+   k=14: prefixes    2177   max_(q,a) #distinct z =     41   #distinct (q,a,z) =     783
+   k=18: prefixes   16551   max_(q,a) #distinct z =    232   #distinct (q,a,z) =    4080
+   k=22: prefixes  125806   max_(q,a) #distinct z =   1130   #distinct (q,a,z) =   21880
+toy target {1,7,13} (h+ 0.157)
+   k= 6: prefixes      32   max_(q,a) #distinct z =      3   #distinct (q,a,z) =      30
+   k=10: prefixes     201   max_(q,a) #distinct z =      8   #distinct (q,a,z) =     135
+   k=14: prefixes    1227   max_(q,a) #distinct z =     34   #distinct (q,a,z) =     609
+   k=18: prefixes    7462   max_(q,a) #distinct z =    148   #distinct (q,a,z) =    2829
+   k=22: prefixes   45359   max_(q,a) #distinct z =    659   #distinct (q,a,z) =   13467
+A_3 Cantor set (24-letter blocks; all prefixes at a block boundary share the state, a = 16 b)
+   blocks= 2 (k=48): prefixes      4   #distinct z =      4
+   blocks= 4 (k=96): prefixes     16   #distinct z =     16
+   blocks= 6 (k=144): prefixes     64   #distinct z =     64
+   blocks= 8 (k=192): prefixes    256   #distinct z =    256
+   blocks=10 (k=240): prefixes   1024   #distinct z =   1024
+   blocks=12 (k=288): prefixes   4096   #distinct z =   4096
+   blocks=14 (k=336): prefixes  16384   #distinct z =  16384

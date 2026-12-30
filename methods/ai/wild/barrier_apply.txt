@@ -1,0 +1,38 @@
+=== CALIBRATION 1: known zero-entropy cases
+  avoid 2 mod 8 [proved, YAH Thm 4.10]: h* = 0 -> constraints force ZERO entropy (frontier: zero-entropy methods apply)
+  avoid 3 mod 8 [proved]: h* = 0 -> constraints force ZERO entropy (frontier: zero-entropy methods apply)
+  avoid 4 mod 8 [proved]: h* = 0 -> constraints force ZERO entropy (frontier: zero-entropy methods apply)
+  avoid {1,5} mod 8 [proved]: h* = 0 -> constraints force ZERO entropy (frontier: zero-entropy methods apply)
+  Sturmian words, slope theta in (log3 2, 0.8412) [proved excluded, frontier.md 4(c)]:
+    theta=0.64947: growth +0.0294/step; longest repeat at T = 15k,30k,60k,120k: [9679, 19513, 49513, 109513] (linear in T: no finite l0 certificate); explicit test (t < 6e4, p <= 3000): l0=100: 234459 violations (first (532, 77, 249, 194.1)); l0=300: 184467 violations (first (0, 97, 704, 399.9)); l0=1000: 130952 violations (first (9022, 659, 2072, 1942.7))
+    theta=0.73414: growth +0.1636/step; longest repeat at T = 15k,30k,60k,120k: [11854, 16236, 43762, 103762] (linear in T: no finite l0 certificate); explicit test (t < 6e4, p <= 3000): l0=100: 60848 violations (first (0, 79, 259, 191.9)); l0=300: 52782 violations (first (182, 79, 487, 420.7)); l0=1000: 38621 violations (first (0, 741, 2072, 1862.2))
+    theta=0.81732: growth +0.2954/step; longest repeat at T = 15k,30k,60k,120k: [8245, 23245, 33917, 62271] (linear in T: no finite l0 certificate); explicit test (t < 6e4, p <= 3000): l0=100: 32375 violations (first (0, 104, 246, 234.7)); l0=300: 27759 violations (first (144, 104, 841, 476.2)); l0=1000: 19965 violations (first (0, 739, 6897, 1957.3))
+=== CALIBRATION 2: positive-entropy test problems (expected: BARRIER, frontier.md 4(b))
+  full Collatz: h* = 0.9450 bits/step (E[g] = +0.0100); sampled T = 200000: growth +0.0065, longest repeat 37, drawdown 0.0 -> passes every Liouville test for l0 >= 38; explicit check (t < 60000, p <= 1200): 0 violations at l0 = 38, 0 at l0 = 12; Dubickas p(m) > (m - l0)/log2(1.5): passes (p(40) = 199961)
+  YAH 4.14 avoid {5,7} mod 8: h* = 0.2904 bits/step (E[g] = +0.0100); sampled T = 200000: growth +0.0099, longest repeat 123, drawdown -2.6 -> passes every Liouville test for l0 >= 127; explicit check (t < 60000, p <= 1200): 0 violations at l0 = 127, 72 at l0 = 42; Dubickas p(m) > (m - l0)/log2(1.5): passes (p(40) = 25199)
+  test (a) avoid {4,7,13} mod 16: h* = 0.1241 bits/step (E[g] = +0.0100); sampled T = 200000: growth +0.0104, longest repeat 493, drawdown -8.2 -> passes every Liouville test for l0 >= 503; explicit check (t < 60000, p <= 1200): 0 violations at l0 = 503, 609 at l0 = 167; Dubickas p(m) > (m - l0)/log2(1.5): passes (p(40) = 5313)
+  test (b) blocks {101,100}: h* = 0.1436 bits/step (E[g] = +0.0100); sampled T = 200000: growth +0.0098, longest repeat 326, drawdown -4.5 -> passes every Liouville test for l0 >= 332; explicit check (t < 60000, p <= 1200): 0 violations at l0 = 332, 2500 at l0 = 110; Dubickas p(m) > (m - l0)/log2(1.5): passes (p(40) = 3983)
+=== LEMMA 1 (dynamics.md M3 step (i), 'positivity step'): a divergent orbit cannot shadow zero-entropy
+    growing patterns most of the time.  Claimed route: shadowing + bit budget.  Tester: search zero-entropy
+    growing words W_eps (c = 101 runs using (1-eps) of the budget) that pass the method's own test.
+    eps=0.3: growth +0.0551/step, entropy 0, Liouville violations (l0 = 2000, p <= 2600): 15816  -> excluded
+    eps=0.45: growth +0.0547/step, entropy 0, Liouville violations (l0 = 2000, p <= 2600): 7982  -> excluded
+    eps=0.55: growth +0.0542/step, entropy 0, Liouville violations (l0 = 2000, p <= 2600): 0  -> PASSES (lemma not provable this way)
+    eps=0.7: growth +0.0529/step, entropy 0, Liouville violations (l0 = 2000, p <= 2600): 0  -> PASSES (lemma not provable this way)
+=== LEMMA 2 (arithmetic.md 'two-base budget inequality'; dynamics.md M5 entropy-decrement inequality):
+    the 3-adic past (last j odd-step gaps) should force descents in the next ceil(j log2 3) parity bits.
+    Tester: genuine integer orbit segments that follow positive-entropy growing words (n = r_w < 2^K);
+    plug-in mutual information past -> future, against a shuffled baseline.
+    integer n = r_w has 30000 bits; its orbit follows the model word for 30000 steps: True; end value has 30329 bits (growth +0.0109/step)
+    integer segment, full-Collatz h+ measure             j=1: MI 0.0002 vs shuffled 0.0003+-0.0001 (n=19133); j=2: MI 0.0046 vs shuffled 0.0047+-0.0002 (n=19131); j=3: MI 0.0316 vs shuffled 0.0326+-0.0010 (n=19130)
+    integer segment, test (a) avoid {4,7,13} mod 16      j=1: MI 1.0000 vs independent model word 1.0000; j=2: MI 1.0000 vs independent model word 1.0000; j=3: MI 1.0003 vs independent model word 1.0001
+    integer segment, test (b) blocks {101,100}           j=1: MI 0.9983 vs independent model word 0.9985; j=2: MI 0.9983 vs independent model word 0.9986; j=3: MI 0.9985 vs independent model word 0.9989
+    random 4000-bit orbits, descending phase             j=1: MI 0.0001 vs shuffled 0.0001+-0.0000 (n=57488); j=2: MI 0.0018 vs shuffled 0.0015+-0.0003 (n=57485); j=3: MI 0.0118 vs shuffled 0.0102+-0.0003 (n=57484)
+    7 record-delay orbits + 400 random 48-bit orbits     j=1: MI 0.0015 vs shuffled 0.0001+-0.0001 (n=48400); j=2: MI 0.0187 vs shuffled 0.0017+-0.0001 (n=48398); j=3: MI 0.0964 vs shuffled 0.0120+-0.0010 (n=48397)
+=== LEMMA 3 (statement-level B1 check; e.g. a Lopez-Stoll-type claim 'odd density > log3 2 forces an
+    aperiodic 2-adic value'): run the statement on the rational periodic points of growing cycles.
+    growing periodic words (3^a > 2^p, p <= 11) whose periodic point is an INTEGER: [(-17, 0.636), (-5, 0.667), (-1, 1.0)]
+    -> every growing cycle word has odd density > log3 2 = 0.6309 and a periodic 2-adic
+       value (a negative rational; integers -1, -5, -17 among them). Any proof of such a claim that does not
+       use positivity is refuted; the tester points the reader at the step where positivity must enter.
+time 321.5s

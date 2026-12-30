@@ -1,0 +1,11 @@
+G-map reduction: all x in [1, 2e5]: 266648 block comparisons, mismatches 0
+G-map reduction: 3000 random x forced along random {101,100}-words (5..60 blocks): 101827 comparisons, mismatches 0
+u = 4 is the only positive u in dom(G) with x = u - 7 <= 0; G(4) = 6, and G(6) = None (chain stops).
+fixed points: 9u/8 = u only at u = 0 (x = -7, the -5 cycle, word (101)^inf); (3u+36)/8 = u at u = 36/5 (x = 1/5, word (100)^inf)
+
+Entropies (bits per T-step), hplus.py conventions:
+  (a) C avoids {4,7,13} mod 16 (T avoids {1,4,7,13}) h_top = 0.4891  h+ = 0.143589343417706  SCCs(size,h,gmax) = [(6, 0.4891, 0.0566), (1, 0.0, 0.585)]
+  (b) {101,100}^N: renewal system with two blocks of length 3 -> h_top = log2(2)/3 = 0.3333; h+ = 0.1638 (ladder.txt)
+  control: T avoids 3 mod 8 (YAH Thm 4.10)      h_top = 0.6942  h+ = 0.0  SCCs(size,h,gmax) = [(3, 0.6942, -0.2075), (1, 0.0, 0.585)]
+  control: T avoids 3 mod 4 (golden mean, no 11) h_top = 0.6942  h+ = None  SCCs(size,h,gmax) = [(2, 0.6942, -0.2075)]
+  control: T avoids {1,5} mod 8 (proved)        h_top = 0.0000  h+ = 0.0  SCCs(size,h,gmax) = [(1, 0.0, -1.0), (1, 0.0, 0.585)]

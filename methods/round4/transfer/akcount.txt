@@ -1,0 +1,114 @@
+# A_0: L=3, h+=0.3333, H=2^60, side=+; dimension bound H^(1/L)=2^20.0
+  depth  2: classes        4  integers 72057594037927936  random-model     7.21e+16  [9, 43, 57, 59]
+  depth  4: classes       16  integers 4503599627370496  random-model      4.5e+15  [107, 235, 905, 1017, 1145, 1259]
+  depth  6: classes       64  integers 281474976710656  random-model     2.81e+14  
+  depth  8: classes      256  integers 17592186044416  random-model     1.76e+13  
+  depth 10: classes     1024  integers 1099511627776  random-model      1.1e+12  
+  depth 12: classes     4096  integers  68719476736  random-model     6.87e+10  
+  depth 14: classes    16384  integers   4294967296  random-model     4.29e+09  
+  depth 16: classes    65536  integers    268435456  random-model     2.68e+08  
+  depth 18: classes   262144  integers     16777216  random-model     1.68e+07  
+  depth 20: classes  1048576  integers      1048576  random-model     1.05e+06  
+  depth 22: classes    65524  integers        65524  random-model     6.55e+04  
+  depth 24: classes     3922  integers         3922  random-model      4.1e+03  
+  depth 26: classes      216  integers          216  random-model          256  
+  depth 27: classes       45  integers           45  random-model           64  [14235046613245833, 16014427439901563, 16650025683952633, 40253655808111851, 61057830482184969, 63739057103855497]
+  depth 28: classes        6  integers            6  random-model           16  [14235046613245833, 468212109982521465, 536851814423326955, 603958291226242825, 832499567973097467, 1096868720207045625]
+  depth 29: classes        1  integers            1  random-model            4  [536851814423326955]
+  depth 30: classes        0  integers            0  random-model            1  
+
+# A_0: L=3, h+=0.3333, H=2^60, side=-; dimension bound H^(1/L)=2^20.0
+  depth  2: classes        4  integers 72057594037927936  random-model     7.21e+16  [-55, -21, -7, -5]
+  depth  4: classes       16  integers 4503599627370496  random-model      4.5e+15  [-3989, -3861, -3191, -3079, -2951, -2837]
+  depth  6: classes       64  integers 281474976710656  random-model     2.81e+14  
+  depth  8: classes      256  integers 17592186044416  random-model     1.76e+13  
+  depth 10: classes     1024  integers 1099511627776  random-model      1.1e+12  
+  depth 12: classes     4096  integers  68719476736  random-model     6.87e+10  
+  depth 14: classes    16384  integers   4294967296  random-model     4.29e+09  
+  depth 16: classes    65536  integers    268435456  random-model     2.68e+08  
+  depth 18: classes   262144  integers     16777216  random-model     1.68e+07  
+  depth 20: classes  1048576  integers      1048576  random-model     1.05e+06  
+  depth 22: classes    65526  integers        65526  random-model     6.55e+04  
+  depth 24: classes     3924  integers         3924  random-model      4.1e+03  
+  depth 26: classes      218  integers          218  random-model          256  
+  depth 27: classes       47  integers           47  random-model           64  [-1096868720207045637, -1084639037751230471, -1033648582611129591, -1012183668020756373, -1005744501118865173, -964720968207070455]
+  depth 28: classes        8  integers            8  random-model           16  [-1096868720207045637, -832499567973097479, -603958291226242837, -536851814423326967, -468212109982521477, -14235046613245845]
+  depth 29: classes        3  integers            3  random-model            4  [-536851814423326967, -7, -5]
+  depth 30: classes        2  integers            2  random-model            1  [-7, -5]
+  depth 31: classes        2  integers            2  random-model         0.25  [-7, -5]
+  depth 32: classes        2  integers            2  random-model       0.0625  [-7, -5]
+  depth 33: classes        2  integers            2  random-model       0.0156  [-7, -5]
+  depth 34: classes        2  integers            2  random-model      0.00391  [-7, -5]
+  depth 35: classes        2  integers            2  random-model     0.000977  [-7, -5]
+  depth 36: classes        2  integers            2  random-model     0.000244  [-7, -5]
+  depth 37: classes        2  integers            2  random-model      6.1e-05  [-7, -5]
+  depth 38: classes        2  integers            2  random-model     1.53e-05  [-7, -5]
+  depth 39: classes        2  integers            2  random-model     3.81e-06  [-7, -5]
+  depth 40: classes        2  integers            2  random-model     9.54e-07  [-7, -5]
+
+# A_1: L=6, h+=0.1667, H=2^90, side=+; dimension bound H^(1/L)=2^15.0
+  depth  2: classes        4  integers 1208925819614629174706176  random-model     1.21e+24  [107, 235, 3849, 3977]
+  depth  4: classes       16  integers 1180591620717411303424  random-model     1.18e+21  [986889, 1326985, 1511177, 1851273, 4300907, 4641003]
+  depth  6: classes       64  integers 1152921504606846976  random-model     1.15e+18  
+  depth  8: classes      256  integers 1125899906842624  random-model     1.13e+15  
+  depth 10: classes     1024  integers 1099511627776  random-model      1.1e+12  
+  depth 12: classes     4096  integers   1073741824  random-model     1.07e+09  
+  depth 14: classes    16384  integers      1048576  random-model     1.05e+06  
+  depth 16: classes     1014  integers         1014  random-model     1.02e+03  
+  depth 17: classes       31  integers           31  random-model           32  [15208591290475679663460105, 58037529745628819941830409, 104771776963514481388044169, 219275886282675936283930377, 278283896276879679193243529, 303836027276595496340746475]
+  depth 18: classes        0  integers            0  random-model            1  
+
+# A_1: L=6, h+=0.1667, H=2^90, side=-; dimension bound H^(1/L)=2^15.0
+  depth  2: classes        4  integers 1208925819614629174706176  random-model     1.21e+24  [-3989, -3861, -247, -119]
+  depth  4: classes       16  integers 1180591620717411303424  random-model     1.18e+21  [-15790327, -15450231, -15266039, -14925943, -12476309, -12136213]
+  depth  6: classes       64  integers 1152921504606846976  random-model     1.15e+18  
+  depth  8: classes      256  integers 1125899906842624  random-model     1.13e+15  
+  depth 10: classes     1024  integers 1099511627776  random-model      1.1e+12  
+  depth 12: classes     4096  integers   1073741824  random-model     1.07e+09  
+  depth 14: classes    16384  integers      1048576  random-model     1.05e+06  
+  depth 16: classes     1014  integers         1014  random-model     1.02e+03  
+  depth 17: classes       31  integers           31  random-model           32  [-1229526522373798306692804373, -1208843553754746460588367765, -1117958951987183385174421269, -1083202339778245930605531383, -1080264573994536488984625271, -965760464675375034088739063]
+  depth 18: classes        0  integers            0  random-model            1  
+
+# A_2: L=12, h+=0.0833, H=2^180, side=+; dimension bound H^(1/L)=2^15.0
+  depth  2: classes        4  integers 365375409332725729550921208179070754913983135744  random-model     3.65e+47  [1851273, 4825195, 11952009, 14925931]
+  depth  4: classes       16  integers 87112285931760246646623899502532662132736  random-model     8.71e+40  [10888008679531, 24959543304073, 30153477038187, 66001029021803, 73470873018475, 109318425002091]
+  depth  6: classes       64  integers 20769187434139310514121985316880384  random-model     2.08e+34  
+  depth  8: classes      256  integers 4951760157141521099596496896  random-model     4.95e+27  
+  depth 10: classes     1024  integers 1180591620717411303424  random-model     1.18e+21  
+  depth 12: classes     4096  integers 281474976710656  random-model     2.81e+14  
+  depth 14: classes    16384  integers     67108864  random-model     6.71e+07  
+  depth 16: classes       16  integers           16  random-model           16  [69963653571874112455903958400784482390983913331335275, 142182767407129694490138900847229410651336769621352329, 213495182362797520181222346113723715140652781079904137, 654246998234807313122349235374907814733300105284960137, 853222762858004428898593347247854433590210799862390891, 887285815919293200560079854713909537853676006051922027]
+  depth 17: classes        0  integers            0  random-model      0.00781  
+
+# A_2: L=12, h+=0.0833, H=2^180, side=-; dimension bound H^(1/L)=2^15.0
+  depth  2: classes        4  integers 365375409332725729550921208179070754913983135744  random-model     3.65e+47  [-14925943, -11952021, -4825207, -1851285]
+  depth  4: classes       16  integers 87112285931760246646623899502532662132736  random-model     8.71e+40  [-270586968031125, -256515433406583, -251321499672469, -215473947688853, -208004103692181, -172156551708565]
+  depth  6: classes       64  integers 20769187434139310514121985316880384  random-model     2.08e+34  
+  depth  8: classes      256  integers 4951760157141521099596496896  random-model     4.95e+27  
+  depth 10: classes     1024  integers 1180591620717411303424  random-model     1.18e+21  
+  depth 12: classes     4096  integers 281474976710656  random-model     2.81e+14  
+  depth 14: classes    16384  integers     67108864  random-model     6.71e+07  
+  depth 16: classes       16  integers           16  random-model           16  [-1510657588384713567037018214923920116316264649482198933, -1423652326880894192920661730812029270612947851597299831, -1342389262061671236316114941201892390654339763567746965, -1249019580136799864373307194864259708221362471062364053, -1228349102820500675999588239730397350101743193137364885, -1191916682439069647596237311746547944489202820316553109]
+  depth 17: classes        0  integers            0  random-model      0.00781  
+
+# A_3: L=24, h+=0.0417, H=2^360, side=+; dimension bound H^(1/L)=2^15.0
+  depth  2: classes        4  integers 33374797436264220037422214158899251790667258161822699530422525122222183215322508594108782608384  random-model     3.34e+94  [24959543304073, 128583893360747, 152891083349897, 256515433406571]
+  depth  4: classes       16  integers 474284397516047136454946754595585670566993857190463750305618264096412179005177856  random-model     4.74e+80  [10266875521459984068376109163, 13714361899317455700780015497, 17779244519738809518721179755, 19602783600163911191457538155, 21226730897596281151125086089, 23050269978021382823861444489]
+  depth  6: classes       64  integers 6739986666787659948666753771754907668409286105635143120275902562304  random-model     6.74e+66  
+  depth  8: classes      256  integers 95780971304118053647396689196894323976171195136475136  random-model     9.58e+52  
+  depth 10: classes     1024  integers 1361129467683753853853498429727072845824  random-model     1.36e+39  
+  depth 12: classes     4096  integers 19342813113834066795298816  random-model     1.93e+25  
+  depth 14: classes    16384  integers 274877906944  random-model     2.75e+11  
+  depth 16: classes        0  integers            0  random-model      0.00391  
+
+# A_3: L=24, h+=0.0417, H=2^360, side=-; dimension bound H^(1/L)=2^15.0
+  depth  2: classes        4  integers 33374797436264220037422214158899251790667258161822699530422525122222183215322508594108782608384  random-model     3.34e+94  [-256515433406583, -152891083349909, -128583893360759, -24959543304085]
+  depth  4: classes       16  integers 474284397516047136454946754595585670566993857190463750305618264096412179005177856  random-model     4.74e+80  [-68961286992804353525167841173, -65513800614946881892763934839, -61448917994525528074822770581, -59625378914100426402086412181, -58001431616668056442418864247, -56177892536242954769682505847]
+  depth  6: classes       64  integers 6739986666787659948666753771754907668409286105635143120275902562304  random-model     6.74e+66  
+  depth  8: classes      256  integers 95780971304118053647396689196894323976171195136475136  random-model     9.58e+52  
+  depth 10: classes     1024  integers 1361129467683753853853498429727072845824  random-model     1.36e+39  
+  depth 12: classes     4096  integers 19342813113834066795298816  random-model     1.93e+25  
+  depth 14: classes    16384  integers 274877906944  random-model     2.75e+11  
+  depth 16: classes        0  integers            0  random-model      0.00391  
+

@@ -1,0 +1,34 @@
+Second-action search: does S map {1..N} into the positive integers?  N = 300
+(A) one-sided rules (all continuous maps commuting with T, by Curtis-Hedlund-Lyndon + Lagarias):
+  window r=1:      4 rules, survivors 1: ['f = w_0 (S = T^0)']
+  window r=2:     16 rules, survivors 2: ['f = w_1 (S = T^1)', 'f = w_0 (S = T^0)']
+  window r=3:    256 rules, survivors 3: ['f = w_2 (S = T^2)', 'f = w_1 (S = T^1)', 'f = w_0 (S = T^0)']
+  window r=4:  65536 rules, survivors 4: ['f = w_3 (S = T^3)', 'f = w_2 (S = T^2)', 'f = w_1 (S = T^1)', 'f = w_0 (S = T^0)']
+(B) two-sided rules with m past symbols (maps of the natural extension), window m + r <= 4:
+  m=1, r=1:     16 rules, survivors 2: ['f = w_(i+0) (S = T^0)', 'f = w_(i-1) (S = T^-1)']
+  m=1, r=2:    256 rules, survivors 3: ['f = w_(i+1) (S = T^1)', 'f = w_(i+0) (S = T^0)', 'f = w_(i-1) (S = T^-1)']
+  m=2, r=1:    256 rules, survivors 3: ['f = w_(i+0) (S = T^0)', 'f = w_(i-1) (S = T^-1)', 'f = w_(i-2) (S = T^-2)']
+  m=1, r=3:  65536 rules, survivors 4: ['f = w_(i+2) (S = T^2)', 'f = w_(i+1) (S = T^1)', 'f = w_(i+0) (S = T^0)', 'f = w_(i-1) (S = T^-1)']
+  m=2, r=2:  65536 rules, survivors 4: ['f = w_(i+1) (S = T^1)', 'f = w_(i+0) (S = T^0)', 'f = w_(i-1) (S = T^-1)', 'f = w_(i-2) (S = T^-2)']
+  m=3, r=1:  65536 rules, survivors 4: ['f = w_(i+0) (S = T^0)', 'f = w_(i-1) (S = T^-1)', 'f = w_(i-2) (S = T^-2)', 'f = w_(i-3) (S = T^-3)']
+(C) intertwining maps:
+  S T = T^2 S, window 1: 16 block maps, survivors 2 [{(0,): (0, 1), (1,): (0, 1)}, {(0,): (1, 0), (1,): (1, 0)}]  (constant block maps onto the cycle 1 <-> 2: S(x) = 1 or 2 for all x)
+  S T = T^2 S, window 2: 256 block maps, survivors 2 [{(0, 0): (0, 1), (0, 1): (0, 1), (1, 0): (0, 1), (1, 1): (0, 1)}, {(0, 0): (1, 0), (0, 1): (1, 0), (1, 0): (1, 0), (1, 1): (1, 0)}]  (constant block maps onto the cycle 1 <-> 2: S(x) = 1 or 2 for all x)
+  S T = T^3 S, window 1: 64 block maps, survivors 0 []  (constant block maps onto the cycle 1 <-> 2: S(x) = 1 or 2 for all x)
+  S T^2 = T S, window 2: 16 rules, survivors 0: []
+  S T^2 = T S, window 3: 256 rules, survivors 0: []
+  S T^2 = T S, window 4: 65536 rules, survivors 0: []
+time 4.3s
+(D) affine F_2 rules (algebraic CAs, e.g. w_i + w_{i+1}), windows 1..12, N = 300:
+  window  1:     4 rules using w_(i+0), survivors [('0b1', 0)]
+  window  2:     4 rules using w_(i+1), survivors [('0b10', 0)]
+  window  3:     8 rules using w_(i+2), survivors [('0b100', 0)]
+  window  4:    16 rules using w_(i+3), survivors [('0b1000', 0)]
+  window  5:    32 rules using w_(i+4), survivors [('0b10000', 0)]
+  window  6:    64 rules using w_(i+5), survivors [('0b100000', 0)]
+  window  7:   128 rules using w_(i+6), survivors [('0b1000000', 0)]
+  window  8:   256 rules using w_(i+7), survivors [('0b10000000', 0)]
+  window  9:   512 rules using w_(i+8), survivors [('0b100000000', 0)]
+  window 10:  1024 rules using w_(i+9), survivors [('0b1000000000', 0)]
+  window 11:  2048 rules using w_(i+10), survivors [('0b10000000000', 0)]
+  window 12:  4096 rules using w_(i+11), survivors [('0b100000000000', 0)]

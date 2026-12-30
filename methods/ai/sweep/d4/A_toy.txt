@@ -1,0 +1,8 @@
+system toy_1-7-13.srs d=4 rw=8: 43322 vars 392763 clauses (+symbreak=True), 6 cubes, build 0.8s
+  cube da->d                                    TIMEOUT    160.1s
+  cube dbbaa->dbabe                             TIMEOUT    160.1s
+  cube dbaba->daaaf                             TIMEOUT    160.1s
+  cube dbaab->dabbf                             TIMEOUT    160.1s
+  cube dbbab->dbaag                             TIMEOUT    160.2s
+  cube dbbbb->dbbbg                             TIMEOUT    160.2s
+summary: {'TIMEOUT': 6} wall 480.3s

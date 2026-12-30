@@ -1,0 +1,4 @@
+verify_part.py m = 119, part 3 of 4 (b = 3 mod 4); extra table: two_rise_extra_m125.json; M_3 table: two_rise3_table_m127.json
+M(N) table: 1390 grid points, N <= 8354550; M_3(N) table: 454 points, N = 70..13589
+m = 119: K < 1.173e+26, 2132937 candidates: 2132937 by the chain sum (largest sum/K 0.150), 0 by the sharper least-member bound (largest bound/2^71 0.000); 0 after lowering the bound for n_0
+PASS: part 3 of 4 of m = 119 ruled out (2132937 candidates; 30 s; 0 exact H**1024 fallbacks)
