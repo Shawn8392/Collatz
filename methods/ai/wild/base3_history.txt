@@ -1,0 +1,41 @@
+identity x mod 2 = s_3(x) mod 2 for x < 10^5: True
+(A) random 3000-bit orbits, steps 20..3019 (descending phase): 60000 steps, P(e=1) = 0.4971, identity e = Phi xor pi holds: True
+    s=1: P(Phi=1) 0.334  P(pi=1) 0.500  I(pi;Phi) 0.0000  I(e;Phi) 0.0000
+    s=2: P(Phi=1) 0.223  P(pi=1) 0.498  I(pi;Phi) 0.0000  I(e;Phi) 0.0000
+    s=3: P(Phi=1) 0.392  P(pi=1) 0.500  I(pi;Phi) 0.0000  I(e;Phi) 0.0000
+    s=4: P(Phi=1) 0.373  P(pi=1) 0.504  I(pi;Phi) 0.0000  I(e;Phi) 0.0001
+    s=5: P(Phi=1) 0.471  P(pi=1) 0.502  I(pi;Phi) 0.0000  I(e;Phi) 0.0000
+    s=6: P(Phi=1) 0.493  P(pi=1) 0.499  I(pi;Phi) 0.0000  I(e;Phi) 0.0000
+    s=7: P(Phi=1) 0.508  P(pi=1) 0.498  I(pi;Phi) 0.0000  I(e;Phi) 0.0000
+    s=8: P(Phi=1) 0.497  P(pi=1) 0.500  I(pi;Phi) 0.0000  I(e;Phi) 0.0000
+(B) integer segments n = r_w following Bernoulli(0.65) words, steps 20..3999: 19900 steps, P(e=1) = 0.6563, identity e = Phi xor pi holds: True
+    s=1: P(Phi=1) 0.255  P(pi=1) 0.579  I(pi;Phi) 0.0536  I(e;Phi) 0.0000
+    s=2: P(Phi=1) 0.112  P(pi=1) 0.622  I(pi;Phi) 0.0280  I(e;Phi) 0.0000
+    s=3: P(Phi=1) 0.335  P(pi=1) 0.556  I(pi;Phi) 0.0626  I(e;Phi) 0.0001
+    s=4: P(Phi=1) 0.259  P(pi=1) 0.582  I(pi;Phi) 0.0522  I(e;Phi) 0.0002
+    s=5: P(Phi=1) 0.427  P(pi=1) 0.523  I(pi;Phi) 0.0701  I(e;Phi) 0.0000
+    s=6: P(Phi=1) 0.456  P(pi=1) 0.512  I(pi;Phi) 0.0713  I(e;Phi) 0.0000
+    s=7: P(Phi=1) 0.512  P(pi=1) 0.494  I(pi;Phi) 0.0716  I(e;Phi) 0.0000
+    s=8: P(Phi=1) 0.472  P(pi=1) 0.508  I(pi;Phi) 0.0715  I(e;Phi) 0.0000
+    model prediction for I(pi;Phi) when Phi is fair and independent of e: 1 - H(0.65) = 0.0659
+(C) the same orbits after the forced segment, steps 4000..6999: 15000 steps, P(e=1) = 0.4994, identity e = Phi xor pi holds: True
+    s=1: P(Phi=1) 0.332  P(pi=1) 0.504  I(pi;Phi) 0.0000  I(e;Phi) 0.0001
+    s=2: P(Phi=1) 0.223  P(pi=1) 0.500  I(pi;Phi) 0.0000  I(e;Phi) 0.0000
+    s=3: P(Phi=1) 0.386  P(pi=1) 0.503  I(pi;Phi) 0.0000  I(e;Phi) 0.0000
+    s=4: P(Phi=1) 0.365  P(pi=1) 0.497  I(pi;Phi) 0.0000  I(e;Phi) 0.0000
+    s=5: P(Phi=1) 0.464  P(pi=1) 0.500  I(pi;Phi) 0.0000  I(e;Phi) 0.0000
+    s=6: P(Phi=1) 0.499  P(pi=1) 0.501  I(pi;Phi) 0.0000  I(e;Phi) 0.0000
+    s=7: P(Phi=1) 0.507  P(pi=1) 0.503  I(pi;Phi) 0.0000  I(e;Phi) 0.0000
+    s=8: P(Phi=1) 0.495  P(pi=1) 0.505  I(pi;Phi) 0.0000  I(e;Phi) 0.0001
+(D) 3x-1 cycle [5, 7, 10]: odd density 0.6667 (> log_3 2 = 0.6309); max 10 < 3^s for s >= 3, so pi = 0 and e = Phi (the history alone decides the parity)
+    s=1: P(pi=1) 0.667  I(pi;Phi) 0.2516  I(e;Phi) 0.2516
+    s=2: P(pi=1) 0.333  I(pi;Phi) 0.0000  I(e;Phi) 0.0000
+    s=3: P(pi=1) 0.000  I(pi;Phi) 0.0000  I(e;Phi) 0.9183
+    s=4: P(pi=1) 0.000  I(pi;Phi) 0.0000  I(e;Phi) 0.9183
+    s=5: P(pi=1) 0.000  I(pi;Phi) 0.0000  I(e;Phi) 0.9183
+(D) 3x-1 cycle [17, 25, 37, 55, 82, 41, 61, 91, 136, 68, 34]: odd density 0.6364 (> log_3 2 = 0.6309); max 136 < 3^s for s >= 5, so pi = 0 and e = Phi (the history alone decides the parity)
+    s=1: P(pi=1) 0.455  I(pi;Phi) 0.0495  I(e;Phi) 0.0011
+    s=2: P(pi=1) 0.455  I(pi;Phi) 0.1113  I(e;Phi) 0.0630
+    s=3: P(pi=1) 0.545  I(pi;Phi) 0.0721  I(e;Phi) 0.0237
+    s=4: P(pi=1) 0.273  I(pi;Phi) 0.0049  I(e;Phi) 0.1052
+    s=5: P(pi=1) 0.000  I(pi;Phi) 0.0000  I(e;Phi) 0.9457

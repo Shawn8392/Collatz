@@ -1,0 +1,5 @@
+KT1c adversarial: L=128, n in [2^40,2^112]; generic sample + 1500 long words of growth >= 0
+control P({1,7,9})     words=   0 | J=12: delta*=+7.56e-04 rows=17628 (adv 0) | J=16: delta*=+1.09e-02 rows=16009 (adv 0) | J=24: delta*=+4.76e-02 rows=14228 (adv 0)
+control P({1,7,11})    words=   0 | J=12: delta*=+1.01e-05 rows=24041 (adv 0) | J=16: delta*=+8.37e-04 rows=22568 (adv 0) | J=24: delta*=+3.16e-02 rows=20745 (adv 0)
+toy P({1,7,13})        words= 776 | J=12: delta*=-0.00e+00 rows=70626 (adv 47340) | J=16: delta*=-0.00e+00 rows=67969 (adv 44709) | J=24: delta*=-0.00e+00 rows=59012 (adv 39216)
+elapsed 47.1 s

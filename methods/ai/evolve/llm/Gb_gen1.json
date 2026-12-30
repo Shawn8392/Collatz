@@ -1,0 +1,12 @@
+[
+ {"name": "logv2_tight (window c in (log2(9/8)/3, 1.415/k))", "comps": [{"L0": 1, "v2_0_1_0": 0.0570}]},
+ {"name": "Lend: log of value at end of current 101-run, then run length", "comps": [{"L0": 1, "run_0": "log2(9/8)"}, {"run_0": 1}]},
+ {"name": "Lend + anticipate at 100-step via v2(u+12)", "comps": [{"L0": 1, "run_0": "log2(9/8)", "v2_0_1_12": 0.02}, {"run_0": 1}]},
+ {"name": "telescope v2(u)+v2(u+12)", "comps": [{"L0": 1, "v2_0_1_0": 0.058, "v2_0_1_12": 0.058}]},
+ {"name": "3-adic past: v3 counts 101-steps since last 100", "comps": [{"L0": 1, "v3_0_1_0": -0.09}]},
+ {"name": "past+future", "comps": [{"L0": 1, "v2_0_1_0": 0.058, "v3_0_1_0": -0.03}]},
+ {"name": "lookahead average", "comps": [{"L0": 0.5, "L1": 0.5, "v2_1_1_0": 0.058}]},
+ {"name": "L2 + v2 at P^2", "comps": [{"L2": 1, "v2_2_1_0": 0.058}]},
+ {"name": "Lend of next segment", "comps": [{"L1": 1, "run_1": "log2(9/8)"}, {"run_0": 1}]},
+ {"name": "Lend + phase penalty at 100-steps", "comps": [{"L0": 1, "run_0": "log2(9/8)", "m_0_8_4": -0.5}, {"run_0": 1}]}
+]

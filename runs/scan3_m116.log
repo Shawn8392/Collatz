@@ -1,0 +1,16 @@
+M(N) table: 1351 grid points, N <= 7795643; M_3(N) table: 429 points, N = 70..3490
+m = 116: K < 2.946e+25, 2088077 candidates: 2088076 by the chain sum (largest sum/K 0.282), 1 by the sharper least-member bound (largest bound/2^71 0.016); 0 after lowering the bound for n_0
+PASS (scan): m = 116 (2088077 candidates; candidates() 23 s, total 30 s; 10047 distinct X0)
+hardest 12 by round-0 sum/K:
+  K = 4640282259296926456  x0 = 71.8662  round-0 sum/K = 1.0636
+  K = 27444133206411171953  x0 = 73.2793  round-0 sum/K = 0.2818
+  K = 32084415465708098409  x0 = 71.4062  round-0 sum/K = 0.1538
+  K = 54888266412822343906  x0 = 72.2793  round-0 sum/K = 0.1409
+  K = 77692117359936589403  x0 = 74.8516  round-0 sum/K = 0.1085
+  K = 59528548672119270362  x0 = 71.0576  round-0 sum/K = 0.0820
+  K = 105136250566347761356  x0 = 72.8613  round-0 sum/K = 0.0736
+  K = 82332399619233515859  x0 = 71.6943  round-0 sum/K = 0.0599
+  K = 155384234719873178806  x0 = 73.8516  round-0 sum/K = 0.0503
+  K = 109776532825644687812  x0 = 71.2793  round-0 sum/K = 0.0450
+  K = 182828367926284350759  x0 = 72.5371  round-0 sum/K = 0.0423
+  K = 205632218873398596256  x0 = 80.1094  round-0 sum/K = 0.0422

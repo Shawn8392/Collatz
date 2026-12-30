@@ -1,0 +1,48 @@
+m = 111: not ruled out, sum/K = 1.0482, Lemma 9 bound 4.758 * 2^71; needs [1122799, 1257043, 1992365, 3157822, 5005028, 7932781]
+m = 112: not ruled out, sum/K = 2.4486; needs [1128983, 1168899, 1852659, 2936394, 4654073, 7376530]
+m = 113: not ruled out, sum/K = 3.8810; needs [1128983, 1168899, 1852659, 2936394, 4654073, 7376530]
+  computed M(1122799) = 1122816 = N + 17 (9 s for this pass of 2 point(s))
+  computed M(1128983) = 1128999 = N + 16 (9 s for this pass of 2 point(s))
+thread 0: k0 in [1, 472839]: 6.0 s (init 0.2 s); window evals 536, exact 448, bitmap hits 1307894, key hits 2165882, scan hits 1688373, probes 1648733256
+thread 1: k0 in [472840, 1128983]: 8.5 s (init 0.4 s); window evals 63, exact 261634, bitmap hits 1058409, key hits 649448, scan hits 0, probes 841068286
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=17673 threads=2 exact=0, 2 N up to 1128983: 8.51 s; hp recomputations 0; periodicity rule 1688821
+m = 111: sum, sum/K = 0.9363; needs [1257043, 1779602, 2820602, 4470547, 7085647, 11230484]
+m = 112: not ruled out, sum/K = 1.4896, Lemma 9 bound 5.589 * 2^71; needs [1257043, 1786279, 2831184, 4487318, 7112230, 11272617]
+m = 113: not ruled out, sum/K = 2.3623, Lemma 9 bound 16.77 * 2^71; needs [1264391, 1787367, 2832908, 4490051, 7116562, 11279482]
+  computed M(1257043) = 1257062 = N + 19 (12 s for this pass of 2 point(s))
+  computed M(1264391) = 1264409 = N + 18 (12 s for this pass of 2 point(s))
+thread 0: k0 in [1, 529528]: 9.4 s (init 0.3 s); window evals 491, exact 448, bitmap hits 1567549, key hits 2425704, scan hits 1890610, probes 2067858540
+thread 1: k0 in [529529, 1264391]: 12.0 s (init 0.6 s); window evals 116, exact 261634, bitmap hits 1242843, key hits 727003, scan hits 0, probes 1054956895
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=19789 threads=2 exact=0, 2 N up to 1264391: 12.04 s; hp recomputations 0; periodicity rule 1891058
+m = 111: sum, sum/K = 0.6614; needs [1779602, 1992375, 3157839, 5005054, 7932822, 12573225]
+m = 112: not ruled out, sum/K = 1.0482, Lemma 9 bound 5.14 * 2^71; needs [1779602, 1992375, 3157839, 5005055, 7932823, 12573226]
+m = 113: not ruled out, sum/K = 1.6711, Lemma 9 bound 15.42 * 2^71; needs [1787366, 2004021, 3176297, 5034310, 7979191, 12646717]
+  computed M(1779602) = 1779620 = N + 18 (27 s for this pass of 2 point(s))
+  computed M(1787366) = 1787385 = N + 19 (27 s for this pass of 2 point(s))
+thread 0: k0 in [1, 748569]: 24.0 s (init 0.4 s); window evals 552, exact 448, bitmap hits 2809342, key hits 3429257, scan hits 2674761, probes 4132216378
+thread 1: k0 in [748570, 1787366]: 26.5 s (init 1.3 s); window evals 104, exact 261634, bitmap hits 2056034, key hits 1030521, scan hits 0, probes 2107931490
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=27960 threads=2 exact=0, 2 N up to 1787366: 26.50 s; hp recomputations 0; periodicity rule 2675209
+m = 111: sum, sum/K = 0.5907; needs [1992375, 2820611, 4470562, 7085672, 11230522, 17799956]
+m = 112: sum, sum/K = 0.9404; needs [1999870, 2832917, 4490066, 7116585, 11279519, 17877613]
+m = 113: not ruled out, sum/K = 1.9225, Lemma 9 bound 24.61 * 2^71; needs [1787367, 2305401, 3653973, 5791409, 9179165, 14548631]
+  computed M(1787367) = 1787389 = N + 22 (18 s for this pass of 1 point(s))
+thread 0: k0 in [1, 805272]: 18.0 s (init 0.4 s); window evals 275, exact 224, bitmap hits 2168627, key hits 1340348, scan hits 1340293, probes 4356046549
+thread 1: k0 in [805273, 1787367]: 17.1 s (init 0.9 s); window evals 50, exact 130817, bitmap hits 917766, key hits 0, scan hits 0, probes 1884108301
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=27960 threads=2 exact=0, 1 N up to 1787367: 18.04 s; hp recomputations 0; periodicity rule 1340517
+m = 111: sum, sum/K = 0.5907; needs [1992375, 2820611, 4470562, 7085672, 11230522, 17799956]
+m = 112: sum, sum/K = 0.9404; needs [1999870, 2832917, 4490066, 7116585, 11279519, 17877613]
+m = 113: not ruled out, sum/K = 1.4905, Lemma 9 bound 6.956 * 2^71; needs [1999090, 2832914, 4490061, 7116578, 11279508, 17877595]
+  computed M(1999090) = 1999111 = N + 21 (17 s for this pass of 1 point(s))
+thread 0: k0 in [1, 900651]: 17.2 s (init 0.5 s); window evals 314, exact 224, bitmap hits 2707710, key hits 1499133, scan hits 1499086, probes 5449088065
+thread 1: k0 in [900652, 1999090]: 16.7 s (init 1.3 s); window evals 56, exact 130817, bitmap hits 1151921, key hits 0, scan hits 0, probes 2356912611
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=31268 threads=2 exact=0, 1 N up to 1999090: 17.19 s; hp recomputations 0; periodicity rule 1499310
+m = 111: sum, sum/K = 0.6437; needs [2958806, 3073634, 4871593, 7721291, 12237955, 19396698]
+m = 112: sum, sum/K = 0.6622; needs [2820611, 3161778, 5011298, 7942719, 12588910, 19952949]
+m = 113: not ruled out, sum/K = 1.0496, Lemma 9 bound 5.589 * 2^71; needs [2831830, 3161778, 5011299, 7942720, 12588912, 19952952]
+  computed M(2831830) = 2831852 = N + 22 (44 s for this pass of 1 point(s))
+thread 0: k0 in [1, 1275793]: 40.5 s (init 1.2 s); window evals 283, exact 224, bitmap hits 5402961, key hits 2123706, scan hits 2123638, probes 10934002027
+thread 1: k0 in [1275794, 2831830]: 43.8 s (init 3.0 s); window evals 154, exact 130817, bitmap hits 2305220, key hits 0, scan hits 0, probes 4729479569
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=44280 threads=2 exact=0, 1 N up to 2831830: 43.79 s; hp recomputations 0; periodicity rule 2123862
+m = 111: sum, sum/K = 0.6437; needs [2958806, 3073634, 4871593, 7721291, 12237955, 19396698]
+m = 112: sum, sum/K = 0.5916; needs [3161778, 4477137, 7096092, 11247039, 17826133, 28253752]
+m = 113: sum, sum/K = 0.9377; needs [3161778, 4477137, 7096092, 11247039, 17826134, 28253752]

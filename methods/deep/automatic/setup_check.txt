@@ -1,0 +1,25 @@
+(a) Phi formula vs n mod 2^N, N=256
+   109 integers tested, mismatches = 0
+(b) eventually periodic words W U^inf vs cycle-rational formula
+   300 words tested, mismatches = 0;  examples: Phi(1^inf)=-1, Phi((10)^inf)=1, Phi((110)^inf)=-5, Phi((1101110)^inf)=-287/115
+(c) Lemma B on actual orbits (pairs before the orbit repeats)
+   x=8821782637269613963/1: distinct prefix length 313 (first repeat at t=313), pairs=48828, v2(diff)!=lambda: 0
+   x=17358468865658895217/1: distinct prefix length 398 (first repeat at t=398), pairs=79003, v2(diff)!=lambda: 0
+   x=3394310044090534711/1: distinct prefix length 245 (first repeat at t=245), pairs=29890, v2(diff)!=lambda: 0
+   x=1599119854714906721/1: distinct prefix length 263 (first repeat at t=263), pairs=34453, v2(diff)!=lambda: 0
+   x=6195993648708424799/1: distinct prefix length 406 (first repeat at t=406), pairs=82215, v2(diff)!=lambda: 0
+   x=4356060735704041783/1: distinct prefix length 236 (first repeat at t=236), pairs=27730, v2(diff)!=lambda: 0
+   x=27/1: distinct prefix length 71 (first repeat at t=71), pairs=2485, v2(diff)!=lambda: 0
+   x=-339618068778/1: distinct prefix length 141 (first repeat at t=141), pairs=9870, v2(diff)!=lambda: 0
+   x=1/5: distinct prefix length 3 (first repeat at t=3), pairs=3, v2(diff)!=lambda: 0
+   x=7/11: distinct prefix length 6 (first repeat at t=6), pairs=15, v2(diff)!=lambda: 0
+   x=-3/7: distinct prefix length 8 (first repeat at t=8), pairs=28, v2(diff)!=lambda: 0
+   x=101/13: distinct prefix length 40 (first repeat at t=40), pairs=780, v2(diff)!=lambda: 0
+   x=5/23: distinct prefix length 5 (first repeat at t=5), pairs=10, v2(diff)!=lambda: 0
+   x=-1/7: distinct prefix length 7 (first repeat at t=7), pairs=21, v2(diff)!=lambda: 0
+   x=37/245: distinct prefix length 129 (first repeat at t=129), pairs=8256, v2(diff)!=lambda: 0
+   max over all pairs of lambda - log2|u_t1-u_t2| = 0.000 (must be <= 0)
+   max over all pairs of lambda - (explicit Lemma B bound) = -2.973 (must be <= 0)
+(d) typical integer orbits: longest repeated future vs orbit length
+   n of 500 bits: steps to 1 = 2395, max common future length over pairs t1<t2<steps, t2-t1 <= 2500: 18 at (127, 1529) (2*log2(steps) = 22.5; Lemma B allows up to ~log2(max orbit) >= 500)
+   n of 2000 bits: steps to 1 = 9468, max common future length over pairs t1<t2<steps, t2-t1 <= 2500: 25 at (3657, 5544) (2*log2(steps) = 26.4; Lemma B allows up to ~log2(max orbit) >= 2000)

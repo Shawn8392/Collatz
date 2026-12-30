@@ -1,0 +1,268 @@
+Collatz correlation battery: N = 100,000,000; sections h1,h2,h3,h4,h5,h6,h7,h8,h9,e1,e2; numpy 2.5.3
+== Tables for n <= 100,000,000 built in 12 s
+== Sanity checks
+   sigma(27,97,871) = 111,118,178; delay and path records below 10^6/10^7/10^8 match;
+   3000 random n match a plain-Python loop; largest value 2,185,143,829,170,100 < 2^62;
+   halving identity 2^H = n*prod(3+1/x): H - O*log2(3) - log2(n) in [0, 0.326] for all n
+== Window: odd n in [50,000,000, 100,000,000): 25,000,000 numbers; mean sigma 192.69 C-steps = 11.024 ln n + const (model slope 1.5/|MU| = 10.428); sd of size-adjusted sigma 67.96
+
+== H1 (positive control): trailing ones t(n) = v2(n+1) of odd n
+   prediction: the first t T-steps are odd and step t+1 is even; each extra trailing one replaces a random step by an odd one: +3.819 T-steps = +6.228 C-steps
+   measured slope 6.233 +- 0.073 C-steps per trailing one (classical SE 0.0095, batch SE 0.0375); r = +0.1297
+   measured slope 3.822 +- 0.045 T-steps per trailing one (model 3.819)
+   noise floor (t shuffled, 3 runs): |slope| <= 0.0205, |r| <= 0.00043
+    t   count       mean size-adj sigma   model 6.228*(t - mean t)
+    1  12,500,000      -6.23 +-  0.04        -6.23
+    2   6,250,000      +0.01 +-  0.05        +0.00
+    3   3,125,000      +6.23 +-  0.08        +6.23
+    4   1,562,500     +12.40 +-  0.11       +12.46
+    5     781,250     +18.64 +-  0.15       +18.68
+    6     390,625     +25.05 +-  0.22       +24.91
+    7     195,312     +31.08 +-  0.32       +31.14
+    8      97,657     +37.49 +-  0.45       +37.37
+    9      48,828     +43.94 +-  0.64       +43.60
+   10      24,414     +50.34 +-  0.92       +49.83
+   11      12,207     +55.70 +-  1.33       +56.05
+   12+     12,207     +68.85 +-  1.36       +62.28
+   -> H1 trailing ones: predicted +6.23 C-steps (+3.82 T) per one | measured +6.23 +- 0.07 C (+3.82 +- 0.05 T); r = +0.130 | noise floor |slope| 0.021 | real, explained by an exact 2-adic fact (trailing ones force odd steps); size matches the model (ratio 1.001)
+   [h1: 3 s]
+
+== H2: binary weight (popcount) of odd n, size-adjusted
+   prediction: bits matter only through the parity vector. Bit j of n enters T-parity j by XOR with a
+   function of the lower bits (v_j = n_j xor g_j), so popcount predicts the number a of odd steps among the
+   first 27 T-steps, and each extra odd early step costs 12.457 C-steps. Predicted slope =
+   12.457 x slope(a on popcount); after controlling for a, popcount should add nothing.
+   slope of a_8 on popcount(n mod 256), exact over the 128 odd residues: 0.4107
+   slope of a_27 on popcount: all bits 0.1224, low 8 bits 0.4107, high bits 0.0011
+   popcount(n)              slope +1.5206 +- 0.1424 C-steps per bit (r = +0.0544); predicted +1.5244; shuffled |slope| <= 0.0122, |r| <= 0.00044
+   popcount(low 8 bits)     slope +5.1090 +- 0.0645 C-steps per bit (r = +0.0995); predicted +5.1159; shuffled |slope| <= 0.0207, |r| <= 0.00040
+   popcount(bits 8 and up)  slope +0.0109 +- 0.1569 C-steps per bit (r = +0.0003); predicted +0.0134; shuffled |slope| <= 0.0086, |r| <= 0.00026
+   joint OLS  y ~ pop_low + pop_high + a_27:  pop_low +0.0163 +- 0.0182,  pop_high -0.0025 +- 0.0116,  a_27 +12.3999 +- 0.0095 (model 12.457)
+   simple slope of y on a_27: 12.402 +- 0.168 (r = +0.465); slope on a_8: 12.457
+   same with batch CIs: pop_low +0.0163 +- 0.0224, pop_high -0.0025 +- 0.1579, a_27 +12.3999 +- 0.1686
+   -> H2 popcount: predicted +1.52 C/bit (via odd early steps); 0 given a_27 | measured +1.52 +- 0.14 C/bit (r = +0.054); given a_27: low +0.02 +- 0.02, high -0.00 +- 0.16 | noise floor |slope| 0.012 | real, explained by an exact 2-adic fact (Terras: bit j enters parity j); total slope matches the model; partial 0 as predicted
+   [h2: 16 s]
+
+== H3: residues mod 3 and mod 9 (odd n), size-adjusted
+   prediction: no effect. The parity vector depends on n mod 2^k only, which is independent of n mod 9
+   (CRT), and an odd step maps every class to 2 mod 3 anyway. Class means should all be 0 within noise.
+   mod 3: 0: -0.027+-0.370, 1: +0.026+-0.373, 2: +0.001+-0.368
+   mod 3: max-min spread 0.0528 C-steps; shuffled spread up to 0.0591; sum (mean/SE)^2 = 0.04 on 2 df (5% critical value 5.99)
+   mod 9: 0: -0.040+-0.402, 1: +0.013+-0.379, 2: -0.007+-0.369, 3: -0.015+-0.354, 4: +0.024+-0.366, 5: +0.031+-0.381, 6: -0.024+-0.367, 7: +0.042+-0.385, 8: -0.022+-0.366
+   mod 9: max-min spread 0.0822 C-steps; shuffled spread up to 0.2182; sum (mean/SE)^2 = 0.17 on 8 df (5% critical value 15.51)
+   -> H3 n mod 3, mod 9: predicted all class means 0 | measured spread 0.053 (mod 3), 0.082 (mod 9) C-steps; chi2 0.0 (2 df), 0.2 (8 df) | noise floor spread 0.059, 0.218 | no effect
+   [h3: 5 s]
+
+== H4: equal neighbours sigma(n) = sigma(n+1) (all n in the window)
+   prediction: equalities come from merges. If T^j(n) = T^j(n+1) with the same number a of odd steps,
+   then 3^a n + c_v = 3^a (n+1) + c_w depends only on n mod 2^j, so the whole class mod 2^j merges
+   (example: 8k+4 and 8k+5 both reach 6k+4 after 3 C-steps). Conversely sigma(n) = sigma(n+1) forces such
+   a merge. So the share of equal pairs = share of n whose merge step j* is finite, and [j* <= k] must be
+   a function of n mod 2^k. Unrelated numbers (n, n + 2^20 + 1) set the chance level.
+   P(sigma(n) = sigma(n+1)) = 0.51699 (25,849,456 of 50,000,000); every equal pair merges with equal odd counts (checked); merge step j*: median 6, 90% 49, max 268
+    k   provable classes mod 2^k   density d_k   cum. share of equalities   class-consistent
+    1              0               0.00000      0.0000                  yes
+    2              0               0.00000      0.0000                  yes
+    3              1               0.12500      0.2418                  yes
+    4              3               0.18750      0.3627                  yes
+    5              8               0.25000      0.4836                  yes
+    6             18               0.28125      0.5440                  yes
+    7             39               0.30469      0.5893                  yes
+    8             82               0.32031      0.6196                  yes
+    9            170               0.33203      0.6422                  yes
+   10            351               0.34277      0.6630                  yes
+   11            721               0.35205      0.6810                  yes
+   12          1,476               0.36035      0.6970                  yes
+   14          6,130               0.37415      0.7237                  yes
+   16         25,241               0.38515      0.7450                  yes
+   18        103,358               0.39428      0.7626                  yes
+   20        421,643               0.40211      0.7778                  yes
+   22                              0.40902      0.7912                  -
+   24                              0.41523      0.8032                  -
+   26                              0.42093      0.8142                  -
+   classes first provable at k = 3 (n mod 8): 4
+   classes first provable at k = 4 (n mod 16): 2
+   classes first provable at k = 5 (n mod 32): 5, 22
+   classes first provable at k = 6 (n mod 64): 14, 45
+   classes first provable at k = 7 (n mod 128): 29, 49, 94
+   chance level: P(sigma(n) = sigma(n+1048577)) = 0.04848 +- 0.00006 (their merges: median j* 91, min 26); independent draws from the local distribution: 0.06531
+   n not provable at level K = 10 (share 0.6572): P(equal) = 0.26508 +- 0.00015  (excess over chance +0.21660)
+   n not provable at level K = 16 (share 0.6149): P(equal) = 0.21443 +- 0.00015  (excess over chance +0.16595)
+   n not provable at level K = 20 (share 0.5979): P(equal) = 0.19214 +- 0.00014  (excess over chance +0.14366)
+   n not provable at level K = 26 (share 0.5791): P(equal) = 0.16588 +- 0.00014  (excess over chance +0.11740)
+   -> H4 sigma(n)=sigma(n+1): predicted i.i.d. model: 0.0653; merges: whole classes mod 2^j*; rest at chance | measured P = 0.5170; classes mod 2^20 explain 0.778 of it; P(equal | not provable at 2^20) = 0.1921 | noise floor chance (n, n+1048577) 0.0485 +- 0.0001 | real, explained by an exact 2-adic fact (merges of classes mod 2^j*); unprovable rest above chance by +0.1437
+   [h4: 51 s]
+
+== H5: the random-walk constants: mean and variance of sigma against ln n (all n, dyadic windows)
+   prediction (first passage of the walk; Wald): mean sigma = 10.428 ln n + const C-steps (6.952 ln n T-steps);
+   variance = S2/|MU|^3 ln n = 101.4 ln n + const T-steps^2; with the drift removed every T-step
+   carries +-6.228 C-steps, so 269.7 ln n + const C-steps^2. Only the slopes are
+   predicted. The model is also simulated at the same sizes (60k walks per window, stop at ln x <= 0).
+     j   mean ln n   mean C: data  model   var C: data   model    var T: data  model   skew C: data model
+    12      8.704        90.00   93.80       2156.3  2440.0        811.1  917.3        0.460 1.474
+    13      9.397        96.59  101.44       2280.4  2639.5        857.7  992.3        0.491 1.375
+    14     10.090       103.06  108.65       2423.9  2793.6        911.7 1050.3        0.522 1.322
+    15     10.783       110.09  115.49       2592.0  2988.0        974.9 1123.3        0.545 1.351
+    16     11.477       117.40  122.59       2767.3  3157.8       1040.8 1187.2        0.557 1.208
+    17     12.170       124.68  130.04       2935.0  3352.0       1103.8 1260.2        0.568 1.215
+    18     12.863       131.93  136.97       3113.9  3571.5       1171.1 1342.8        0.584 1.219
+    19     13.556       139.07  144.40       3290.5  3689.3       1237.5 1387.1        0.600 1.149
+    20     14.249       146.24  151.81       3472.5  3900.0       1305.9 1466.2        0.616 1.130
+    21     14.942       153.43  158.83       3657.5  4130.2       1375.5 1552.7        0.630 1.114
+    22     15.636       160.62  166.16       3839.5  4294.6       1443.9 1614.6        0.640 1.094
+    23     16.329       167.83  173.38       4027.5  4484.0       1514.6 1685.8        0.650 1.065
+    24     17.022       175.06  180.32       4213.4  4676.6       1584.4 1758.2        0.655 1.052
+    25     17.715       182.28  187.93       4399.2  4877.8       1654.3 1833.8        0.658 1.006
+       mean slope (C-steps per unit ln n): predicted   10.428; measured   10.309 +- 0.242; model simulated at these sizes   10.408 +- 0.036; shuffled |slope| <= 0.023
+   variance slope (C-steps per unit ln n): predicted  269.681; measured  253.102 +- 14.371; model simulated at these sizes  269.776 +- 3.957; shuffled |slope| <= 8.791
+       mean slope (T-steps per unit ln n): predicted    6.952; measured    6.879 +- 0.149; model simulated at these sizes    6.940 +- 0.022
+   variance slope (T-steps per unit ln n): predicted  101.387; measured   95.155 +- 5.416; model simulated at these sizes  101.418 +- 1.486
+   -> H5a mean slope: predicted 10.43 C/ln n (sim. at these sizes 10.41) | measured 10.31 +- 0.24 (T-steps: 6.88 vs 6.95) | noise floor |slope| 0.023 | matches the random-walk model
+   -> H5b variance slope: predicted 269.68 C^2/ln n (sim. at these sizes 269.78) | measured 253.10 +- 14.37 (T-steps: 95.15 vs 101.39) | noise floor |slope| 8.791 | matches the random-walk model
+   [h5: 21 s]
+
+== H6: Benford's law for the leading digits of trajectory values (T-iterates >= 10,000, odd starts)
+   prediction: ln x moves by ln(3/2) or -ln 2 and log10 3 is irrational, so log10 x mod 1 equidistributes
+   and leading digits tend to Benford, P(d) = log10(1 + 1/d). Because log10 3 = 0.477 is close to 1/2, the
+   second Fourier mode of log10 x mod 1 decays only like 0.9897^k (the first like 0.072^k), so starts confined
+   to [N/2, N) leave a transient: the model walk run from the same starts with the same cut gives the
+   finite-length prediction. Noise floor: largest gap between two independent model runs of this size.
+   67,005,520 values >= 10,000 from 1,000,000 starts (50 blocks of 20,000 consecutive odd n)
+    d   Benford    model      data +- CI           data-model   data-Benford   (percent)
+    1    30.103   31.091    31.027 +- 0.189      -0.064       +0.924
+    2    17.609   17.675    17.672 +- 0.071      -0.003       +0.063
+    3    12.494   12.375    12.429 +- 0.068      +0.054       -0.065
+    4     9.691    9.528     9.534 +- 0.105      +0.007       -0.157
+    5     7.918    7.753     7.781 +- 0.105      +0.028       -0.137
+    6     6.695    6.529     6.519 +- 0.134      -0.010       -0.176
+    7     5.799    5.644     5.643 +- 0.156      -0.001       -0.156
+    8     5.115    4.961     4.969 +- 0.131      +0.008       -0.146
+    9     4.576    4.445     4.425 +- 0.154      -0.020       -0.151
+   max |data - model| = 0.064 points (digit 1); max |model - Benford| = 0.988; max |data - Benford| = 0.924; model-vs-model 0.010
+   -> H6 Benford: predicted model freqs (max 0.99 pt from Benford) | measured max |data-model| 0.064 pt (d=1, CI +-0.189) | noise floor 0.010 pt | matches the random-walk model
+   [h6: 12 s]
+
+== H7: parity memory along trajectories (T-iterates >= 10,000, odd starts)
+   prediction: every T-parity is a fresh fair coin, so P(odd) = 1/2 and P(odd | earlier parities) = 1/2.
+   Cutting at 10,000 depends only on earlier steps, so the pooled rates stay exactly 1/2 in the model.
+   Exact part: the first k parities are a bijection of n mod 2^k (Terras), so early steps are fair by
+   arithmetic alone; the real test is the late steps k >= 30 (n < 2^27).
+   early steps 2..15: 13,999,920 pairs; P(odd) = 0.50000 +- 0.00026
+      P(odd | prev odd) - P(odd | prev even) = +0.00001 +- 0.00052 (shuffled |.| <= 0.00036); lag 2: -0.00000 +- 0.00052
+      P(odd | previous two parities): 00: 0.5000+-0.0005, 01: 0.5000+-0.0005, 10: 0.5000+-0.0005, 11: 0.5000+-0.0005
+   late steps >= 30: 38,197,487 pairs; P(odd) = 0.50077 +- 0.00121
+      P(odd | prev odd) - P(odd | prev even) = +0.00070 +- 0.00203 (shuffled |.| <= 0.00012); lag 2: +0.00213 +- 0.00224
+      P(odd | previous two parities): 00: 0.4989+-0.0020, 01: 0.5004+-0.0027, 10: 0.5018+-0.0025, 11: 0.5018+-0.0023
+      late steps by size of x (P(odd), trajectory-weighted): [1e+04,1e+05): 0.4991 (n=10,033,893), [1e+05,1e+06): 0.5033 (n=12,618,241), [1e+06,1e+07): 0.4995 (n=8,932,913), [1e+07,1e+08): 0.5001 (n=4,554,654), [1e+08,1e+09): 0.5009 (n=1,608,118), [1e+09,1e+10): 0.4991 (n=379,759), [1e+10,1e+11): 0.4989 (n=61,443), >=1e+11: 0.5012 (n=8,466)
+      shared values: 4,832,156 distinct late values carry the 38,197,487 visits; effective number of independent values 113,246; shared-value CI: P(odd) +- 0.00291, lag-1/lag-2 +- 0.00582
+      (weighted recomputation: P(odd) 0.50077, lag-1 +0.00129, lag-2 +0.00180)
+      distinct values counted once: P(odd) 0.50009 +- 0.00045, lag-1 -0.00086, lag-2 +0.00064 (+- 0.00089)
+   longer memory: odd steps among the 16 late steps 30..45 (paths still >= 2: 998,871 data, 999,201 model; 288,249 distinct x_30; CI max(cluster, batch)): mean 7.995 (model 8.004); Var/(L/4) = 0.9888 +- 0.0162, model 0.9969 +- 0.0014
+   -> H7 parity memory: predicted P(odd) = 1/2; lag-1, lag-2 differences 0; block Var ratio as model | measured late steps (CI incl. shared values): P(odd) 0.5008 +- 0.0029; lag-1 +0.0007 +- 0.0058; lag-2 +0.0021 +- 0.0058; Var ratio of 16-step odd counts 0.989 +- 0.016 (model 0.997) | noise floor |lag-1| 0.0001 | matches the random-walk model
+   [h7: 2 s]
+
+== H8: max excursion log(max/n) vs size-adjusted sigma (odd n)
+   prediction (random-walk model, simulated for 400,000 of the same starts): r = +0.3312 [+0.3285, +0.3340]
+   measured r = +0.3486 +- 0.0017 (batch SE 0.00089); slope 23.868 C-steps per unit of ln(max/n)
+   mean ln(max/n): data 1.921, model 1.921; sd data 0.993, model 0.991
+   noise floor (shuffled): |r| <= 0.00035
+   -> H8 max excursion: predicted r = +0.331 (simulated model) | measured r = +0.349 +- 0.002 | noise floor |r| 0.0004 | deviates from the model (unexplained): stronger than the model by 0.017
+   [h8: 5 s]
+
+== H9: share of size-adjusted sigma explained by n mod 2^k (all n in the window)
+   prediction: n mod 2^k fixes the first k T-parities and nothing else (Terras); each fair parity adds
+   38.79 C-steps^2 of between-class variance, so explained variance = 38.79 k, i.e.
+   R^2(k) = 38.79 k / Var = 0.0086 k here (Var = 4509.3). Noise floor: R^2 of shuffled y.
+    k   R^2 data   R^2 shuffled   R^2 adj   explained var   model 38.79k   ratio
+    1   0.00861    0.00000       0.00861       38.83         38.79   1.001
+    2   0.01721    0.00000       0.01721       77.61         77.58   1.000
+    3   0.02580    0.00000       0.02580      116.33        116.37   1.000
+    4   0.03440    0.00000       0.03440      155.13        155.17   1.000
+    5   0.04299    0.00000       0.04299      193.86        193.96   0.999
+    6   0.05157    0.00000       0.05157      232.53        232.75   0.999
+    7   0.06014    0.00000       0.06014      271.17        271.54   0.999
+    8   0.06872    0.00000       0.06872      309.87        310.33   0.999
+    9   0.07727    0.00001       0.07726      348.38        349.12   0.998
+   10   0.08582    0.00002       0.08580      386.89        387.91   0.997
+   11   0.09437    0.00004       0.09434      425.40        426.70   0.997
+   12   0.10295    0.00008       0.10288      463.94        465.50   0.997
+   13   0.11158    0.00016       0.11143      502.49        504.29   0.996
+   14   0.12025    0.00033       0.11996      540.96        543.08   0.996
+   15   0.12902    0.00066       0.12844      579.20        581.87   0.995
+   16   0.13808    0.00132       0.13694      617.53        620.66   0.995
+   17   0.14767    0.00264       0.14541      655.70        659.45   0.994
+   18   0.15830    0.00527       0.15385      693.74        698.24   0.994
+   19   0.17116    0.01050       0.16236      732.14        737.03   0.993
+   20   0.18795    0.02097       0.17055      769.07        775.83   0.991
+   explained variance per bit, ANOVA estimate, CI = max(classical, 50-block batch) (model 38.79):
+   k =  1:   38.83 +- 1.08 per bit  (ratio to model 1.001)
+   k =  2:   38.81 +- 1.07 per bit  (ratio to model 1.000)
+   k =  4:   38.78 +- 1.06 per bit  (ratio to model 1.000)
+   k =  8:   38.73 +- 1.05 per bit  (ratio to model 0.998)
+   k = 12:   38.66 +- 1.07 per bit  (ratio to model 0.997)
+   -> H9 R^2 on n mod 2^k: predicted 38.79 per bit; R^2(20) = 0.172 | measured 38.66 +- 1.07 per bit (k=12); R^2(1) = 0.0086, R^2(20) = 0.1706 | noise floor R^2 shuffled 0.0210 (k=20) | real, explained by an exact 2-adic fact (Terras bijection); size per bit matches the model (ratio 0.997; 0.991 at k=20)
+   [h9: 31 s]
+
+== E1 (exploratory): shape of size-adjusted sigma (odd n): skewness and excess kurtosis
+   prediction: all cumulants of a first-passage time grow like the start height a (Wald's martingale
+   exp(theta S_k - k Lambda(theta))). With steps MU +- ln3/2 (third cumulant 0, fourth -2 S2^2):
+   skewness = 3 sqrt(S2/(|MU| a)) = 1.010, excess kurtosis = (15 S2/|MU| - 2|MU|)/a = 1.684 at
+   a = mean ln(3n/2) = 18.52. Given n, C-steps are a linear function of T-steps (2^H = n 3^O prod(1+1/3x)),
+   so the same values hold for both. The model is also simulated from 400k of the same starts.
+   C-steps: skewness 0.6612 +- 0.0240 (model: formula 1.010, simulated 1.001 +- 0.015); excess kurtosis 0.5794 +- 0.0584 (formula 1.684, simulated 1.636 +- 0.093)
+   T-steps: skewness 0.6609 +- 0.0241 (model: formula 1.010, simulated 1.001 +- 0.015); excess kurtosis 0.5789 +- 0.0584 (formula 1.684, simulated 1.635 +- 0.093)
+   quantiles of size-adjusted C-steps in SD units (0.001, 0.01, 0.1, 0.5, 0.9, 0.99, 0.999):
+      data:  -1.98 -1.70 -1.22 -0.12 +1.34 +2.80 +4.09   (SD 68.0)
+      model: -1.91 -1.64 -1.13 -0.16 +1.33 +3.04 +4.61   (SD 71.2)
+   noise floor (Gaussian samples of the same size, 3 draws): |skew| <= 0.0006, |ex. kurt| <= 0.0013
+   time to first fall below 10,000 (T-steps, 1,000,000 starts of H6/H7): skewness data 1.2498 +- 0.0423, model 1.4013 +- 0.0096; excess kurtosis data 2.4987 +- 0.2168, model 3.2255 +- 0.0192; SD data 30.62, model 31.18
+   -> E1 skew / ex. kurtosis: predicted 1.010 / 1.684 (formula); sim. 1.001 / 1.636 | measured 0.661 +- 0.024 / 0.579 +- 0.058 | noise floor 0.0006 / 0.0013 | deviates from the model (unexplained): data/sim = 0.661 (skew), 0.354 (kurt); time to fall below 1e+04: skew 1.250 vs model 1.401
+   [e1: 6 s]
+
+== E2 (exploratory): covariance of size-adjusted sigma at n and n+d (all n in the window)
+   prediction (i.i.d. walk): n and n+d share their first v2(d) T-parities (Terras) and the next parity is
+   opposite (bijection), later parities are independent: Cov(d) = (v2(d) - 1) x 38.79 C-steps^2.
+   Exact merges T^j(n) = T^j(n+d) are outside the model and can only add positive covariance.
+   Var = 4509.3; noise floor (y paired with shuffled y, 3 runs): |Cov| <= 1.11
+          d   v2   model Cov     data Cov +- CI       data-model   corr
+          1    0      -38.79     1844.37 +- 16.29    +1883.16   +0.4090
+          2    1        0.00     1421.60 +- 13.07    +1421.60   +0.3153
+          3    0      -38.79      981.69 +-  9.09    +1020.48   +0.2177
+          4    2       38.79     1158.89 +- 11.15    +1120.10   +0.2570
+          5    0      -38.79     1025.02 +-  9.53    +1063.81   +0.2273
+          6    1        0.00      864.99 +-  8.16     +864.99   +0.1918
+          7    0      -38.79      709.58 +-  7.15     +748.37   +0.1574
+          8    3       77.58      988.48 +- 10.12     +910.90   +0.2192
+         12    2       38.79      779.92 +-  8.15     +741.13   +0.1730
+         16    4      116.37      873.68 +-  9.96     +757.30   +0.1937
+         32    5      155.17      790.61 +-  8.98     +635.44   +0.1753
+         64    6      193.96      732.26 +-  8.06     +538.30   +0.1624
+        256    8      271.54      655.24 +-  8.88     +383.70   +0.1453
+      1,024   10      349.12      603.27 +-  9.50     +254.14   +0.1338
+      4,096   12      426.70      586.13 +- 11.44     +159.43   +0.1300
+     65,536   16      581.87      573.17 +- 16.55       -8.70   +0.1271
+   1,048,576   20      737.03      739.63 +- 19.41       +2.60   +0.1640
+    196,608   16      581.87      565.51 +- 16.50      -16.35   +0.1254
+     65,537    0      -38.79       36.30 +-  6.00      +75.09   +0.0081
+   1,048,577    0      -38.79      106.70 +- 10.47     +145.49   +0.0237
+    999,999    0      -38.79      -42.35 +-  8.23       -3.56   -0.0094
+   lags d <= 1,024 off the model: 14/14 (all above it); d >= 65,536 other than 2^k+1: 0/4 off
+   -> E2 Cov(n, n+d): predicted (v2(d)-1) x 38.8: d=1: -38.8; d=1,048,576: 737.0; d=1,048,577: -38.8; d=999,999: -38.8 | measured d=1: 1844.4 +- 16.3; d=1,048,576: 739.6 +- 19.4; d=1,048,577: 106.7 +- 10.5; d=999,999: -42.3 +- 8.2 | noise floor |Cov| 1.11 | small d: real, explained by an exact 2-adic fact (merges), 14/14 lags above model; large d: matches the model; d=2^k+1: 65,537: +75, 1,048,577: +145
+   [e2: 21 s]
+
+== Summary (N = 100,000,000; window [50,000,000, 100,000,000); CI = 95%, max of classical and 50-block batch)
+| test | prediction | measured (95% CI) | noise floor | verdict |
+|---|---|---|---|---|
+| H1 trailing ones | +6.23 C-steps (+3.82 T) per one | +6.23 +- 0.07 C (+3.82 +- 0.05 T); r = +0.130 | |slope| 0.021 | real, explained by an exact 2-adic fact (trailing ones force odd steps); size matches the model (ratio 1.001) |
+| H2 popcount | +1.52 C/bit (via odd early steps); 0 given a_27 | +1.52 +- 0.14 C/bit (r = +0.054); given a_27: low +0.02 +- 0.02, high -0.00 +- 0.16 | |slope| 0.012 | real, explained by an exact 2-adic fact (Terras: bit j enters parity j); total slope matches the model; partial 0 as predicted |
+| H3 n mod 3, mod 9 | all class means 0 | spread 0.053 (mod 3), 0.082 (mod 9) C-steps; chi2 0.0 (2 df), 0.2 (8 df) | spread 0.059, 0.218 | no effect |
+| H4 sigma(n)=sigma(n+1) | i.i.d. model: 0.0653; merges: whole classes mod 2^j*; rest at chance | P = 0.5170; classes mod 2^20 explain 0.778 of it; P(equal | not provable at 2^20) = 0.1921 | chance (n, n+1048577) 0.0485 +- 0.0001 | real, explained by an exact 2-adic fact (merges of classes mod 2^j*); unprovable rest above chance by +0.1437 |
+| H5a mean slope | 10.43 C/ln n (sim. at these sizes 10.41) | 10.31 +- 0.24 (T-steps: 6.88 vs 6.95) | |slope| 0.023 | matches the random-walk model |
+| H5b variance slope | 269.68 C^2/ln n (sim. at these sizes 269.78) | 253.10 +- 14.37 (T-steps: 95.15 vs 101.39) | |slope| 8.791 | matches the random-walk model |
+| H6 Benford | model freqs (max 0.99 pt from Benford) | max |data-model| 0.064 pt (d=1, CI +-0.189) | 0.010 pt | matches the random-walk model |
+| H7 parity memory | P(odd) = 1/2; lag-1, lag-2 differences 0; block Var ratio as model | late steps (CI incl. shared values): P(odd) 0.5008 +- 0.0029; lag-1 +0.0007 +- 0.0058; lag-2 +0.0021 +- 0.0058; Var ratio of 16-step odd counts 0.989 +- 0.016 (model 0.997) | |lag-1| 0.0001 | matches the random-walk model |
+| H8 max excursion | r = +0.331 (simulated model) | r = +0.349 +- 0.002 | |r| 0.0004 | deviates from the model (unexplained): stronger than the model by 0.017 |
+| H9 R^2 on n mod 2^k | 38.79 per bit; R^2(20) = 0.172 | 38.66 +- 1.07 per bit (k=12); R^2(1) = 0.0086, R^2(20) = 0.1706 | R^2 shuffled 0.0210 (k=20) | real, explained by an exact 2-adic fact (Terras bijection); size per bit matches the model (ratio 0.997; 0.991 at k=20) |
+| E1 skew / ex. kurtosis | 1.010 / 1.684 (formula); sim. 1.001 / 1.636 | 0.661 +- 0.024 / 0.579 +- 0.058 | 0.0006 / 0.0013 | deviates from the model (unexplained): data/sim = 0.661 (skew), 0.354 (kurt); time to fall below 1e+04: skew 1.250 vs model 1.401 |
+| E2 Cov(n, n+d) | (v2(d)-1) x 38.8: d=1: -38.8; d=1,048,576: 737.0; d=1,048,577: -38.8; d=999,999: -38.8 | d=1: 1844.4 +- 16.3; d=1,048,576: 739.6 +- 19.4; d=1,048,577: 106.7 +- 10.5; d=999,999: -42.3 +- 8.2 | |Cov| 1.11 | small d: real, explained by an exact 2-adic fact (merges), 14/14 lags above model; large d: matches the model; d=2^k+1: 65,537: +75, 1,048,577: +145 |
+total time 191 s; peak memory 5.6 GB

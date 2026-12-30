@@ -1,0 +1,19 @@
+# weyl2: deeper backward trees, short segment (L=20), s=1.4878; |lam| in the would-be annulus A (sqrt(lambda_3)=0.983)
+3n+1 |lam|=0.99 L=20 D=20 r=0.1214 (end 8.9e-04, boundary 0.1214) nodes=15440
+3n+1 |lam|=0.99 L=20 D=26 r=0.0778 (end 8.6e-04, boundary 0.0778) nodes=86720
+3n+1 |lam|=0.99 L=20 D=30 r=0.0570 (end 8.5e-04, boundary 0.0569) nodes=274634
+3n+1 |lam|=1.00 L=20 D=20 r=0.1020 (end 1.1e-03, boundary 0.1020) nodes=15440
+3n+1 |lam|=1.00 L=20 D=26 r=0.0621 (end 1.1e-03, boundary 0.0621) nodes=86720
+3n+1 |lam|=1.00 L=20 D=30 r=0.0439 (end 1.1e-03, boundary 0.0439) nodes=274634
+3n-1 |lam|=0.99 L=20 D=20 r=0.1175 (end 5.6e-04, boundary 0.1175) nodes=17187
+3n-1 |lam|=0.99 L=20 D=26 r=0.0779 (end 5.5e-04, boundary 0.0779) nodes=96620
+3n-1 |lam|=0.99 L=20 D=30 r=0.0956 (end 5.4e-04, boundary 0.0956) nodes=305784
+3n-1 |lam|=1.00 L=20 D=20 r=0.1017 (end 7.4e-04, boundary 0.1017) nodes=17187
+3n-1 |lam|=1.00 L=20 D=26 r=0.0640 (end 7.2e-04, boundary 0.0640) nodes=96620
+3n-1 |lam|=1.00 L=20 D=30 r=0.0760 (end 7.1e-04, boundary 0.0760) nodes=305784
+CONTROL P({1,7,9}) |lam|=0.99 L=20 D=20 r=0.0075 (end 9.7e-04, boundary 0.0074) nodes=9442
+CONTROL P({1,7,9}) |lam|=0.99 L=20 D=26 r=0.0025 (end 9.7e-04, boundary 0.0023) nodes=39973
+CONTROL P({1,7,9}) |lam|=0.99 L=20 D=30 r=0.0014 (end 9.7e-04, boundary 0.0010) nodes=102706
+CONTROL P({1,7,9}) |lam|=1.00 L=20 D=20 r=0.0063 (end 1.2e-03, boundary 0.0062) nodes=9442
+CONTROL P({1,7,9}) |lam|=1.00 L=20 D=26 r=0.0022 (end 1.2e-03, boundary 0.0018) nodes=39973
+CONTROL P({1,7,9}) |lam|=1.00 L=20 D=30 r=0.0014 (end 1.2e-03, boundary 0.0007) nodes=102706

@@ -1,0 +1,10 @@
+KT1b hybrid pagoda+phi+beta*v2(n+1), all coefficients in [-1,1]; cell = delta* / rows
+target                                                          J=4           J=8           J=12          J=16        
+sanity: S = all odd residues (must succeed)                     +3.79e-01/2182  +9.08e-01/1178  +2.08e+00/577  +2.25e+00/529
+control P({1,7,9}) (zero entropy, true)                         +2.00e-05/8228  +1.31e-03/5935  +2.68e-02/4462  +1.38e-01/3871
+control P({1,7,11}) (zero entropy, true)                        -0.00e+00/13330  +4.85e-05/10048  +4.61e-03/7983  +5.64e-02/6876
+toy P({1,7,13}) (h+ 0.157, open)                                -0.00e+00/12415  -0.00e+00/9448  +2.88e-03/7844  +7.90e-02/6895
+full 3n+1, S empty (open; must fail)                            -0.00e+00/61197  -0.00e+00/62363  -0.00e+00/62953  -0.00e+00/62563
+5n+1, S empty (false-looking; must fail)                        -0.00e+00/59628  -0.00e+00/60083  -0.00e+00/61611  -0.00e+00/59526
+negative side = 3n-1, mirrored toy S={-1,-7,-13}={15,9,3}       -0.00e+00/16143  -0.00e+00/12973  -0.00e+00/10058  -0.00e+00/9149
+elapsed 24.2 s

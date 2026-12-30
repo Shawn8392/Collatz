@@ -1,0 +1,23 @@
+[2^10,2^11): basin(1) 0.32227  basin(5) 0.32227  basin(17) 0.35547  other 0
+[2^11,2^12): basin(1) 0.32422  basin(5) 0.32422  basin(17) 0.35156  other 0
+[2^12,2^13): basin(1) 0.32275  basin(5) 0.32886  basin(17) 0.34839  other 0
+[2^13,2^14): basin(1) 0.32629  basin(5) 0.32556  basin(17) 0.34814  other 0
+[2^14,2^15): basin(1) 0.33069  basin(5) 0.32452  basin(17) 0.34479  other 0
+[2^15,2^16): basin(1) 0.33301  basin(5) 0.32153  basin(17) 0.34546  other 0
+[2^16,2^17): basin(1) 0.33131  basin(5) 0.32152  basin(17) 0.34717  other 0
+[2^17,2^18): basin(1) 0.32944  basin(5) 0.32188  basin(17) 0.34868  other 0
+[2^18,2^19): basin(1) 0.32798  basin(5) 0.32328  basin(17) 0.34874  other 0
+[2^19,2^20): basin(1) 0.32776  basin(5) 0.32400  basin(17) 0.34824  other 0
+[2^20,2^21): basin(1) 0.32767  basin(5) 0.32426  basin(17) 0.34807  other 0
+[2^21,2^22): basin(1) 0.32768  basin(5) 0.32428  basin(17) 0.34804  other 0
+[2^22,2^23): basin(1) 0.32755  basin(5) 0.32435  basin(17) 0.34811  other 0
+[2^23,2^24): basin(1) 0.32740  basin(5) 0.32438  basin(17) 0.34822  other 0
+[2^24,2^25): basin(1) 0.32714  basin(5) 0.32439  basin(17) 0.34847  other 0
+[2^25,2^26): basin(1) 0.32698  basin(5) 0.32448  basin(17) 0.34854  other 0
+[2^26,2^27): basin(1) 0.32687  basin(5) 0.32462  basin(17) 0.34851  other 0
+[2^27,2^28): basin(1) 0.32683  basin(5) 0.32477  basin(17) 0.34839  other 0
+ALL n<=268435455: basin(1) 87758730  basin(5) 87145960  basin(17) 93530765  unresolved 0 overflow 0
+
+real	0m12.832s
+user	0m6.889s
+sys	0m0.212s

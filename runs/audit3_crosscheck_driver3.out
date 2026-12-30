@@ -1,0 +1,13 @@
+[07:22:15] crosscheck3 start: 489 already checked; workers 2; bin /home/user/audit3_build/indepM3
+[07:24:41] N=4017: indep 4038 (N+21) table None mr_points None -> no table value yet; witness ok; 145.27 s
+[07:24:45] N=4058: indep 4080 (N+22) table None mr_points None -> no table value yet; witness ok; 149.51 s
+[07:27:24] N=4098: indep 4121 (N+23) table None mr_points None -> no table value yet; witness ok; 163.21 s
+[07:27:35] N=4139: indep 4163 (N+24) table None mr_points None -> no table value yet; witness ok; 170.00 s
+[07:30:29] N=4181: indep 4204 (N+23) table None mr_points None -> no table value yet; witness ok; 183.99 s
+[07:30:51] N=4222: indep 4247 (N+25) table None mr_points None -> no table value yet; witness ok; 196.24 s
+[07:33:40] N=4265: indep 4286 (N+21) table None mr_points None -> no table value yet; witness ok; 190.97 s
+[07:34:10] N=4307: indep 4329 (N+22) table None mr_points None -> no table value yet; witness ok; 198.25 s
+[07:36:57] N=4350: indep 4373 (N+23) table None mr_points None -> no table value yet; witness ok; 196.39 s
+[07:37:37] N=4394: indep 4422 (N+28) table None mr_points None -> no table value yet; witness ok; 206.62 s
+[07:40:43] N=4438: indep 4459 (N+21) table None mr_points None -> no table value yet; witness ok; 226.42 s
+[07:41:48] N=4482: indep 4505 (N+23) table None mr_points None -> no table value yet; witness ok; 251.28 s

@@ -1,0 +1,33 @@
+(b) Lemma 1, all binary words of length 20 that respect the hole of alpha_1 = 011(01)^inf: 7122; without a double after the initial run: 40; violations of the tau-parsing claim: 0
+    control alpha = 011011 0^inf (> alpha_1): 3176 words of length 16, tau-parsing violations: 1422 (expected > 0)
+(c) conjugacy y = 2x-5: T-parity word = beta(phi-word) in 300 random tests (both signs of x); failures 0
+(d) K=1: D_K = 1, E_K = 9^2-8^2 = 17; c(T)+c(Tbar) = E and c(Tbar)-c(T) = D: True; N-form failures in 40 random orbits: 0
+(d) K=2: D_K = 17, E_K = 9^4-8^4 = 2465; c(T)+c(Tbar) = E and c(Tbar)-c(T) = D: True; N-form failures in 40 random orbits: 0
+(d) K=3: D_K = 41905, E_K = 9^8-8^8 = 26269505; c(T)+c(Tbar) = E and c(Tbar)-c(T) = D: True; N-form failures in 40 random orbits: 0
+(d) K=4: D_K = 1100823607025, E_K = 9^16-8^16 = 1571545212141185; c(T)+c(Tbar) = E and c(Tbar)-c(T) = D: True; N-form failures in 40 random orbits: 0
+(e) x = -sum w_j 8^j/9^(j+1) (mod 2^(3L)) in 100 random words: failures 0
+(e) K=1: 2x+1 = -(D_K/9^M) sum_j eps_j q^j, q=(8/9)^M, mod 2^(3MJ): failures 0/30
+(e) K=2: 2x+1 = -(D_K/9^M) sum_j eps_j q^j, q=(8/9)^M, mod 2^(3MJ): failures 0/30
+(e) K=3: 2x+1 = -(D_K/9^M) sum_j eps_j q^j, q=(8/9)^M, mod 2^(3MJ): failures 0/30
+(e) K=4: 2x+1 = -(D_K/9^M) sum_j eps_j q^j, q=(8/9)^M, mod 2^(3MJ): failures 0/30
+(e) K=5: 2x+1 = -(D_K/9^M) sum_j eps_j q^j, q=(8/9)^M, mod 2^(3MJ): failures 0/30
+(f) A_K = P(S_K): block length 3*2^K T-steps; every block has drift log2(9/8) > 0, so h+ = h_top = 1/(3*2^K)
+    K=0: h_top = h+ = 0.33333 bits/T-step = 1.00000 bits/letter; 2-adic dim of C_K = 0.33333; S_K = {110, 101}
+    K=1: h_top = h+ = 0.16667 bits/T-step = 0.50000 bits/letter; 2-adic dim of C_K = 0.16667; S_K = {110101, 101110}
+    K=2: h_top = h+ = 0.08333 bits/T-step = 0.25000 bits/letter; 2-adic dim of C_K = 0.08333; S_K = {110101101110, 101110110101}
+    K=3: h_top = h+ = 0.04167 bits/T-step = 0.12500 bits/letter; 2-adic dim of C_K = 0.04167
+    K=4: h_top = h+ = 0.02083 bits/T-step = 0.06250 bits/letter; 2-adic dim of C_K = 0.02083
+    K=5: h_top = h+ = 0.01042 bits/T-step = 0.03125 bits/letter; 2-adic dim of C_K = 0.01042
+    K=6: h_top = h+ = 0.00521 bits/T-step = 0.01562 bits/letter; 2-adic dim of C_K = 0.00521
+    K=7: h_top = h+ = 0.00260 bits/T-step = 0.00781 bits/letter; 2-adic dim of C_K = 0.00260
+    K=8: h_top = h+ = 0.00130 bits/T-step = 0.00391 bits/letter; 2-adic dim of C_K = 0.00130
+(g) complexity p(m)/m of w = tau^3(y), |w| = 32000; Dubickas's floor for integer phi-orbits: log 8/log(9/8) = 17.655
+    m=  16: y Fibonacci: p_w(m)/m = 1.938;  y random: p_w(m) = 52 (of at most 31985 windows)
+    m=  32: y Fibonacci: p_w(m)/m = 1.469;  y random: p_w(m) = 232 (of at most 31969 windows)
+    m=  64: y Fibonacci: p_w(m)/m = 1.234;  y random: p_w(m) = 3825 (of at most 31937 windows)
+    m= 128: y Fibonacci: p_w(m)/m = 1.117;  y random: p_w(m) = 31456 (of at most 31873 windows)
+    m= 256: y Fibonacci: p_w(m)/m = 1.059;  y random: p_w(m) = 31745 (of at most 31745 windows)
+    repetition rate max LCP(t1,t2)/t2 over t2 in [400, 1200) (E1 excludes > log2(9/8)/3 = 0.0566 asymptotically):
+      y Fibonacci: tau^3(y): 1.604; y itself over j2 in [50,150): 1.604
+      y random:    tau^3(y): 0.157; y itself over j2 in [50,150): 0.157
+(h) 2-adic TM point: 2x_t + 1 = (1/9) prod_k (1 - (8/9)^(2^k)) mod 2^3072: True; low 64 bits of x_t: 0xdcd93a7922a4d038

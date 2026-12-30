@@ -1,0 +1,36 @@
+m = 114: not ruled out, sum/K = 2.5631; needs [2958806, 3073634, 4871593, 7721291, 12237955, 19396698]
+m = 115: not ruled out, sum/K = 4.0624; needs [2958806, 3073634, 4871593, 7721291, 12237955, 19396699]
+m = 116: not ruled out, sum/K = 6.4387; needs [2958806, 3073634, 4871593, 7721291, 12237955, 19396699]
+  computed M(2958806) = 2958824 = N + 18 (29 s for this pass of 1 point(s))
+thread 0: k0 in [1, 1332995]: 28.7 s (init 1.1 s); window evals 324, exact 224, bitmap hits 5893440, key hits 2218940, scan hits 2218872, probes 11936483369
+thread 1: k0 in [1332996, 2958806]: 28.7 s (init 2.4 s); window evals 89, exact 130817, bitmap hits 2518435, key hits 0, scan hits 0, probes 5163114643
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=46264 threads=2 exact=0, 1 N up to 2958806: 28.69 s; hp recomputations 0; periodicity rule 2219096
+m = 114: not ruled out, sum/K = 1.4899, Lemma 9 bound 5.651 * 2^71; needs [3161779, 4488355, 7113873, 11275221, 17870802, 28324549]
+m = 115: not ruled out, sum/K = 2.4011, Lemma 9 bound 16.95 * 2^71; needs [3660546, 4563719, 7233323, 11464544, 18170871, 28800147]
+m = 116: not ruled out, sum/K = 5.2364, Lemma 9 bound 33.91 * 2^71; needs [3069561, 3961928, 6279505, 9952779, 15774781, 25002435]
+  computed M(3069561) = 3069583 = N + 22 (51 s for this pass of 3 point(s))
+  computed M(3161779) = 3161799 = N + 20 (51 s for this pass of 3 point(s))
+  computed M(3660546) = 3660567 = N + 21 (51 s for this pass of 3 point(s))
+thread 0: k0 in [1, 1434547]: 48.5 s (init 1.5 s); window evals 943, exact 672, bitmap hits 15029758, key hits 11104702, scan hits 7418207, probes 16493650904
+thread 1: k0 in [1434548, 3660546]: 51.3 s (init 3.3 s); window evals 329, exact 392451, bitmap hits 10160400, key hits 3361222, scan hits 0, probes 9678551676
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=57229 threads=2 exact=0, 3 N up to 3660546: 51.25 s; hp recomputations 0; periodicity rule 7418879
+m = 114: not ruled out, sum/K = 1.0496, Lemma 9 bound 5.589 * 2^71; needs [4488355, 5011310, 7942738, 12588940, 19952997, 31624750]
+m = 115: not ruled out, sum/K = 1.9259, Lemma 9 bound 16.77 * 2^71; needs [4563719, 5801839, 9195696, 14574831, 23100560, 36613520]
+m = 116: not ruled out, sum/K = 4.0570, Lemma 9 bound 33.54 * 2^71; needs [3961928, 4865150, 7711078, 12221769, 19371044, 30702377]
+  computed M(3961928) = 3961956 = N + 28 (89 s for this pass of 3 point(s))
+  computed M(4488355) = 4488374 = N + 19 (89 s for this pass of 3 point(s))
+  computed M(4563719) = 4563738 = N + 19 (89 s for this pass of 3 point(s))
+thread 0: k0 in [1, 1800144]: 81.1 s (init 2.4 s); window evals 928, exact 672, bitmap hits 22573696, key hits 13868032, scan hits 9759802, probes 25762627267
+thread 1: k0 in [1800145, 4563719]: 89.2 s (init 5.9 s); window evals 434, exact 392451, bitmap hits 15592999, key hits 4848971, scan hits 0, probes 14917534272
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=71341 threads=2 exact=0, 3 N up to 4563719: 89.18 s; hp recomputations 0; periodicity rule 9760474
+m = 114: sum, sum/K = 0.9558; needs [5797687, 7233330, 11464555, 18170889, 28800176, 45647197]
+m = 115: not ruled out, sum/K = 1.5149, Lemma 9 bound 6.956 * 2^71; needs [5309786, 7233327, 11464551, 18170881, 28800164, 45647179]
+m = 116: not ruled out, sum/K = 3.3038, Lemma 9 bound 27.82 * 2^71; needs [4563720, 6279521, 9952804, 15774820, 25002496, 39628018]
+  computed M(4563720) = 4563738 = N + 18 (104 s for this pass of 2 point(s))
+  computed M(5309786) = 5309809 = N + 23 (104 s for this pass of 2 point(s))
+thread 0: k0 in [1, 2212826]: 104.1 s (init 3.5 s); window evals 681, exact 448, bitmap hits 20079108, key hits 10177346, scan hits 7404660, probes 36334006484
+thread 1: k0 in [2212827, 5309786]: 101.4 s (init 7.2 s); window evals 305, exact 261634, bitmap hits 11231033, key hits 2350382, scan hits 0, probes 18733679744
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=82998 threads=2 exact=0, 2 N up to 5309786: 104.12 s; hp recomputations 0; periodicity rule 7405108
+m = 114: sum, sum/K = 0.6768; needs [7102665, 8117347, 12865690, 20391634, 32319974, 51225946]
+m = 115: not ruled out, sum/K = 1.1121, Lemma 9 bound 6.772 * 2^71; needs [7233327, 8415823, 13338762, 21141436, 33508383, 53109529]
+m = 116: not ruled out, sum/K = 2.4011, Lemma 9 bound 20.32 * 2^71; needs [6279520, 7233333, 11464560, 18170897, 28800189, 45647219]

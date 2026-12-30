@@ -1,0 +1,10 @@
+[
+ {"name": "Lend with lookahead-2 v2 telescoping, exact constant", "comps": [{"L2": 1, "run_2": "log2(9/8)"}, {"L0": 1, "run_0": "log2(9/8)"}, {"run_0": 1}]},
+ {"name": "L2 + v2(P^2) tuned (window edge)", "comps": [{"L2": 1, "v2_2_1_0": 0.0567}]},
+ {"name": "L3 + v2(P^3)", "comps": [{"L3": 1, "v2_3_1_0": 0.0567}]},
+ {"name": "L1 + v2(P^1)", "comps": [{"L1": 1, "v2_1_1_0": 0.0567}]},
+ {"name": "mixture of horizons: (L0+L1+L2+L3)/4 + v2 terms", "comps": [{"L0": 0.25, "L1": 0.25, "L2": 0.25, "L3": 0.25, "v2_0_1_0": 0.0142, "v2_1_1_0": 0.0142, "v2_2_1_0": 0.0142, "v2_3_1_0": 0.0142}]},
+ {"name": "record J=3, tie-break distance, then 3-adic", "comps": [{"maxLend_3": 1}, {"argmaxLend_3": 1}, {"run_0": 1, "v3_0_1_0": -0.01}]},
+ {"name": "Lend - 0.001 v3 (tiny past)", "comps": [{"L0": 1, "run_0": "log2(9/8)", "v3_0_1_0": -0.001}, {"run_0": 1}]},
+ {"name": "Lend with 100-run anticipation via v2(5u-36) (sign +)", "comps": [{"L0": 1, "run_0": "log2(9/8)", "v2_0_5_-36": 0.01}, {"run_0": 1}]}
+]

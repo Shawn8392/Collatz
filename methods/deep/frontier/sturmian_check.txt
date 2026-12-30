@@ -1,0 +1,6 @@
+theta=0.63284 (cf [1, 1, 1, 2, 1, 1, 1, 1]...), g=+0.0030: claim holds in 105 cases, fails in 0; first good t / q_(n+1): max 0.980, mean 0.341; violation needs q_(n+1)/q_n > 2g/(1-g) = 0.006 (g < 1/3: always)
+theta=0.72361 (cf [1, 2, 1, 1, 1, 1, 1, 1]...), g=+0.1469: claim holds in 110 cases, fails in 0; first good t / q_(n+1): max 0.923, mean 0.275; violation needs q_(n+1)/q_n > 2g/(1-g) = 0.344 (g < 1/3: always)
+theta=0.78346 (cf [1, 3, 1, 1, 1, 1, 1, 1]...), g=+0.2418: claim holds in 110 cases, fails in 0; first good t / q_(n+1): max 0.989, mean 0.419; violation needs q_(n+1)/q_n > 2g/(1-g) = 0.638 (g < 1/3: always)
+theta=0.88396 (cf [1, 7, 1, 1, 1, 1, 1, 1]...), g=+0.4011: claim holds in 105 cases, fails in 0; first good t / q_(n+1): max 0.992, mean 0.358; violation needs q_(n+1)/q_n > 2g/(1-g) = 1.339 (g < 1/3: always)
+theta=0.95150 (cf [1, 19, 1, 1, 1, 1, 1, 1]...), g=+0.5081: claim holds in 95 cases, fails in 0; first good t / q_(n+1): max 0.913, mean 0.308; violation needs q_(n+1)/q_n > 2g/(1-g) = 2.066 (g < 1/3: always)
+theta=0.55775 (cf [1, 1, 3, 1, 4, 1, 5, 1]...), g=-0.1160: claim holds in 75 cases, fails in 0; first good t / q_(n+1): max 0.975, mean 0.473; violation needs q_(n+1)/q_n > 2g/(1-g) = -0.208 (g < 1/3: always)

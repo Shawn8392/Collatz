@@ -1,0 +1,3 @@
+s0622 (sigma=0.062200000000) B=20: brute max chain 9; cnt[k] for k>=7: brute [21, 6, 1, 0] dfs [21, 6, 1, 0] -> MATCH; least x per k: MATCH; reflection L(-1-x) = L(x) for x < 2^14: True
+r3 (sigma=0.062478015082) B=20: brute max chain 9; cnt[k] for k>=7: brute [28, 8, 1, 0] dfs [28, 8, 1, 0] -> MATCH; least x per k: MATCH; reflection L(-1-x) = L(x) for x < 2^14: True
+s16 (sigma=0.062500000000) B=20: brute max chain 9; cnt[k] for k>=7: brute [28, 8, 1, 0] dfs [28, 8, 1, 0] -> MATCH; least x per k: MATCH; reflection L(-1-x) = L(x) for x < 2^14: True

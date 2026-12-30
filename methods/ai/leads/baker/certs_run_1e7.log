@@ -1,0 +1,19 @@
+[A1] all steps u -> G(u) with u, G(u) in dom, u <= 1e+07:
+   Lend (evolve)              steps   625,000  failures      0  e.g. []  (1s)
+   log2u+.057v2-.02v3         steps   625,000  failures      0  e.g. []  (1s)
+   record J=3                 steps   625,000  failures   2441  e.g. [4096, 8192, 12288]  (1s)
+   record J=10                steps   625,000  failures      0  e.g. []  (1s)
+   record J=30                steps   625,000  failures      0  e.g. []  (2s)
+   record J=bitlen/6          steps   625,000  failures   2349  e.g. [64, 128, 192]  (2s)
+   record J=bitlen/3          steps   625,000  failures      0  e.g. []  (2s)
+   record J=bitlen            steps   625,000  failures      0  e.g. []  (2s)
+
+[A2] integers forced along words (failures counted on the forced part, excluding the last 2 blocks):
+   periodic (A^9B)^6                      | Lend (evolve): 200 (1.00/int.seg) | log2u+.057v2-.02v3: 200 (1.00/int.seg) | record J=3: 1440 (7.20/int.seg) | record J=10: 200 (1.00/int.seg) | record J=30: 120 (0.60/int.seg) | record J=bitlen/6: 120 (0.60/int.seg) | record J=bitlen/3: 0 (0.00/int.seg) | record J=bitlen: 0 (0.00/int.seg)
+   periodic (A^10B)^6                     | Lend (evolve): 200 (1.00/int.seg) | log2u+.057v2-.02v3: 200 (1.00/int.seg) | record J=3: 1680 (8.40/int.seg) | record J=10: 400 (2.00/int.seg) | record J=30: 320 (1.60/int.seg) | record J=bitlen/6: 240 (1.20/int.seg) | record J=bitlen/3: 0 (0.00/int.seg) | record J=bitlen: 0 (0.00/int.seg)
+   periodic (A^12B)^6                     | Lend (evolve): 200 (1.00/int.seg) | log2u+.057v2-.02v3: 200 (1.00/int.seg) | record J=3: 2160 (10.80/int.seg) | record J=10: 880 (4.40/int.seg) | record J=30: 640 (3.20/int.seg) | record J=bitlen/6: 463 (2.31/int.seg) | record J=bitlen/3: 0 (0.00/int.seg) | record J=bitlen: 0 (0.00/int.seg)
+   periodic (A^14B)^6                     | Lend (evolve): 200 (1.00/int.seg) | log2u+.057v2-.02v3: 200 (1.00/int.seg) | record J=3: 2640 (13.20/int.seg) | record J=10: 1360 (6.80/int.seg) | record J=30: 960 (4.80/int.seg) | record J=bitlen/6: 693 (3.46/int.seg) | record J=bitlen/3: 0 (0.00/int.seg) | record J=bitlen: 0 (0.00/int.seg)
+   random expanding, 6 seg m in [9,14]    | Lend (evolve): 500 (1.00/int.seg) | log2u+.057v2-.02v3: 500 (1.00/int.seg) | record J=3: 5076 (10.15/int.seg) | record J=10: 1897 (3.79/int.seg) | record J=30: 1400 (2.80/int.seg) | record J=bitlen/6: 992 (1.98/int.seg) | record J=bitlen/3: 0 (0.00/int.seg) | record J=bitlen: 0 (0.00/int.seg)
+   random, 101-fraction 0.95, 80 blocks   | Lend (evolve): 246 | log2u+.057v2-.02v3: 305 | record J=3: 6296 | record J=10: 4328 | record J=30: 2787 | record J=bitlen/6: 1835 | record J=bitlen/3: 0 | record J=bitlen: 0
+   control Gb: 6 seg m in [0,8]           | Lend (evolve): 0 | log2u+.057v2-.02v3: 68 | record J=3: 1013 | record J=10: 0 | record J=30: 0 | record J=bitlen/6: 0 | record J=bitlen/3: 0 | record J=bitlen: 0
+EXIT 0

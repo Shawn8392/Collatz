@@ -1,0 +1,1 @@
+Lemmas 2-4 hold for every odd n < 2^N, N = 1..21; cases: {'P0': 231, 'P1': 1330, 'P2': 5985, 'MAIN': 2089605}

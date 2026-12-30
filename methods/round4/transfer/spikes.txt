@@ -1,0 +1,8 @@
+-1 (a=1)     3^k*P_k =      284.5   pattern ratio (3^p/2^A)^(k/p) =      194.6
++1 (a=2)     3^k*P_k =     0.5001   pattern ratio (3^p/2^A)^(k/p) =    0.02376
+-5 (a=1,2)   3^k*P_k =      5.334   pattern ratio (3^p/2^A)^(k/p) =       2.15
+-7 (a=2,1)   3^k*P_k =      9.301   pattern ratio (3^p/2^A)^(k/p) =       2.15
+-17 cycle    3^k*P_k =       2.81   pattern ratio (3^p/2^A)^(k/p) =       1.13
+max 3^k P_k = 284.4640100794895  at residue 1594322 (-1 mod 3^k = 1594322 )
+I(log2 3) = 0.0550 nats/level; isolation threshold c0 = 1.6418, I(c0) = 0.0394 nats/level => per-level factor 0.9614, i.e. modulus^-0.0359
+Renyi-2: sum_a 4^-a = 0.3333333333333333 (=1/3 => correlation dimension exactly 1)

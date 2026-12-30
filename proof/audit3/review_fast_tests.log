@@ -1,0 +1,94 @@
+# review_fast test outputs (agent "fast-review", Dec 24 2026, 08:28-08:44 UTC), one core, python3 -I -B (Python 3.13).
+# Scripts: proof/audit3/review_fast_x0.py, review_fast_ceiling.py, review_fast_round0.py (run from any directory).
+# Reviewed files: verify_cycles3.py sha256 c6dadfb0e0e5...; verify_cycles3_fast.py sha256 b8371a7f1b3b...
+
+$ python3 -I -B review_fast_x0.py
+1. 2^j + d, j <= 300, |d| <= 3: 2090 values, 0 mismatches, 321 fallbacks
+   2^j - 1, 150 <= j <= 300 (fallback expected for large j): 151 values, 0 mismatches, 108 fallbacks
+   closest: |H^1024/2^k - 1| ~ 0.00e+00 (H = 1180591620717411303424, k = 71680); 3000th 3.62e-40
+2. H near 2^(k/1024), k in [70*1024, 141*1024), the 3000 closest and neighbours: 8124 values, 0 mismatches, 0 fallbacks
+3. random H in [2^70, 2^141): 20000 values, 0 mismatches, 0 fallbacks
+4. W =   2: 2213 values, 0 mismatches, 2147 fallbacks
+4. W =   4: 2213 values, 0 mismatches, 2147 fallbacks
+4. W =   8: 2213 values, 0 mismatches, 2147 fallbacks
+4. W =  16: 2213 values, 0 mismatches, 957 fallbacks
+4. W =  24: 2213 values, 0 mismatches, 903 fallbacks
+4. W =  32: 2213 values, 0 mismatches, 879 fallbacks
+4. W =  48: 2213 values, 0 mismatches, 831 fallbacks
+4. W =  64: 2213 values, 0 mismatches, 801 fallbacks
+4. W =  96: 2213 values, 0 mismatches, 798 fallbacks
+review_fast_x0: all checks passed (99 s)
+
+$ python3 -I -B review_fast_ceiling.py
+1. ceiling_q(m, 30) == verify_cycles3.ceiling(m) for m = 1..122; verify_cycles3.ceiling(123) fails; exponent e(m) for m = 118..133: {118: 30, 119: 30, 120: 30, 121: 30, 122: 30, 123: 31, 124: 31, 125: 31, 126: 31, 127: 31, 128: 32, 129: 32, 130: 32, 131: 32, 132: 32, 133: 33}
+2. e = 30: L = 70; ln(2.5 10^30) = 69.993844 (< L: True); 2.718281828^(L-1) <= 2.5 10^30: True
+2. e = 31: L = 73; ln(2.5 10^31) = 72.296429 (< L: True); 2.718281828^(L-1) <= 2.5 10^31: True
+2. e = 32: L = 75; ln(2.5 10^32) = 74.599014 (< L: True); 2.718281828^(L-1) <= 2.5 10^32: True
+   1 + delta + ... + delta^(m-1) <= GEOM[m] <= that * (1 + 1.8e-01) for m = 1..139 (an upper bound, not always the ceiling: the powers are rounded up to multiples of 2^-64)
+   Part 1 (code constants) holds at 10^30 for m <= 122 (all of 1..122: True); at 10^31 for m <= 127
+   m = 115, e = 30: f(10^e) <= 3.4191e+28 (true constants 3.3987e+28); f'(K) < 9.7158e-04 for K >= 10^e (true 9.6587e-04)
+   m = 122, e = 30: f(10^e) <= 8.5911e+29 (true constants 8.5398e+29); f'(K) < 2.4413e-02 for K >= 10^e (true 2.4269e-02)
+   m = 123, e = 31: f(10^e) <= 1.4802e+30 (true constants 1.4435e+30); f'(K) < 4.0342e-03 for K >= 10^e (true 3.9724e-03)
+   m = 127, e = 31: f(10^e) <= 9.3411e+30 (true constants 9.1098e+30); f'(K) < 2.5459e-02 for K >= 10^e (true 2.5068e-02)
+   m = 128, e = 31: f(10^e) <= 1.4805e+31 (true constants 1.4439e+31); f'(K) < 4.0351e-02 for K >= 10^e (true 3.9733e-02)
+3. e = 30: n = 59, q_n = 3.781556e+29, q_(n+1) = 2.180796e+30, eta_min = 4.537619e-31 (code's enclosure differs by 9.3e-62 relative, below: True)
+   m = 122: U = 4.6736e+26 = ceiling_q(m, 30); x0 = 108.2578
+3. e = 31: n = 60, q_n = 2.180796e+30, q_(n+1) = 3.527089e+31, eta_min = 2.760217e-32 (code's enclosure differs by 2.2e-59 relative, below: True)
+   m = 123: U = 7.6846e+26 = ceiling_q(m, 31); x0 = 112.3086
+   m = 127: U = 4.8515e+27 = ceiling_q(m, 31); x0 = 112.3545
+   U(m) recomputed from the Decimal eta_min equals ceiling_q for m <= 122 (e = 30) and 123..127 (e = 31)
+4. b' <= 2.5K needs K >= 16
+review_fast_ceiling: all checks passed (1 s)
+
+$ python3 -I -B review_fast_round0.py 108 300 3 - -          # grid table only: q43 is NOT ruled out at m = 108 (the bad path)
+m = 108: extra -, m3 -; M points 1321, M_3 points 0
+  U = 7.3905e+23 (QCUT 10^30), a in [-1, 537); sample: first 300 of the generator + 286 from a = [249, 294, 464] (+ q43 if a candidate)
+  586 candidates: H, X0 and the memoized chain sum equal the direct values for all; round 0 fails for 1 (exactly the K passed to rule_out: 1); 562 distinct X0
+  fast: m = 108: K < 7.391e+23,    586 candidates: 585 by the chain sum (largest sum/K 0.888), 0 by the sharper least-member bound (largest bound/2^71 0.000); 0 after lowering the bound for n_0; NOT ruled out: [205632218873398596256]
+  ref : m = 108: K < 7.391e+23,    586 candidates: 585 by the chain sum (largest sum/K 0.888), 0 by the sharper least-member bound (largest bound/2^71 0.000); 0 after lowering the bound for n_0; NOT ruled out: [205632218873398596256]
+  q43 in the sample: fast round 0 fails; rule_out -> None
+  PASS (1 s: fast run_m 0.1 s, direct round 0 0.3 s, reference 0.7 s)
+
+$ python3 -I -B review_fast_round0.py 112 4000 8 two_rise_extra_m3push_base.json -
+m = 112: extra two_rise_extra_m3push_base.json, m3 -; M points 1351, M_3 points 0
+  U = 4.6662e+24 (QCUT 10^30), a in [-2133, 5); sample: first 4000 of the generator + 1200 from a = [-2004, -1855, -1836, -1455, -1091, -981, -772, -373] (+ q43 if a candidate)
+  5200 candidates: H, X0 and the memoized chain sum equal the direct values for all; round 0 fails for 0 (exactly the K passed to rule_out: 0); 61 distinct X0
+  fast: m = 112: K < 4.666e+24,   5200 candidates: 5200 by the chain sum (largest sum/K 0.698), 0 by the sharper least-member bound (largest bound/2^71 0.000); 0 after lowering the bound for n_0
+  ref : m = 112: K < 4.666e+24,   5200 candidates: 5200 by the chain sum (largest sum/K 0.698), 0 by the sharper least-member bound (largest bound/2^71 0.000); 0 after lowering the bound for n_0
+  PASS (10 s: fast run_m 0.1 s, direct round 0 2.6 s, reference 7.4 s)
+
+$ python3 -I -B review_fast_round0.py 120 4000 8 two_rise_extra_m3push_base.json two_rise3_table_m3push_429.json
+m = 120: extra two_rise_extra_m3push_base.json, m3 two_rise3_table_m3push_429.json; M points 1351, M_3 points 429
+  U = 1.8600e+26 (QCUT 10^30), a in [-17, 23887); sample: first 4000 of the generator + 4569 from a = [306, 898, 4022, 5743, 14564, 19293, 19532, 23039] (+ q43 if a candidate)
+  8569 candidates: H, X0 and the memoized chain sum equal the direct values for all; round 0 fails for 2 (exactly the K passed to rule_out: 2); 3184 distinct X0
+  fast: m = 120: K < 1.860e+26,   8569 candidates: 8567 by the chain sum (largest sum/K 0.971), 2 by the sharper least-member bound (largest bound/2^71 0.142); 0 after lowering the bound for n_0
+  ref : m = 120: K < 1.860e+26,   8569 candidates: 8567 by the chain sum (largest sum/K 0.971), 2 by the sharper least-member bound (largest bound/2^71 0.142); 0 after lowering the bound for n_0
+  q43 in the sample: fast round 0 rules it out; rule_out -> ('sum', Fraction(1011313424819610669378166544406355876973, 3793244914866610966055173664073576349696), 0)
+  PASS (19 s: fast run_m 0.8 s, direct round 0 6.3 s, reference 11.1 s)
+
+$ python3 -I -B review_fast_round0.py 123 4000 8 two_rise_extra_m3push_base.json two_rise3_table_447.json
+m = 123: extra two_rise_extra_m3push_base.json, m3 two_rise3_table_447.json; M points 1351, M_3 points 447
+  U = 7.6846e+26 (QCUT 10^31), a in [-17, 98681); sample: first 4000 of the generator + 4682 from a = [1917, 5904, 36703, 39713, 60669, 66269, 66878, 73287] (+ q43 if a candidate)
+  8682 candidates: H, X0 and the memoized chain sum equal the direct values for all; round 0 fails for 12 (exactly the K passed to rule_out: 12); 3073 distinct X0
+  fast: m = 123: K < 7.685e+26,   8682 candidates: 8671 by the chain sum (largest sum/K 0.945), 11 by the sharper least-member bound (largest bound/2^71 0.514); 1 after lowering the bound for n_0
+  ref : m = 123: K < 7.685e+26,   8682 candidates: 8671 by the chain sum (largest sum/K 0.945), 11 by the sharper least-member bound (largest bound/2^71 0.514); 1 after lowering the bound for n_0
+  q43 in the sample: fast round 0 fails; rule_out -> ('sum', Fraction(1792100599270789581081842375663324925617, 1896622457433305483027586832036788174848), 1)
+  PASS (24 s: fast run_m 1.1 s, direct round 0 7.3 s, reference 15.0 s)
+
+$ python3 -I -B review_fast_round0.py 109 0 0 - - --all     # the whole candidate set, grid table only (every branch: sum, n0, after lowering, not ruled out)
+m = 109: extra -, m3 -; M points 1321, M_3 points 0
+  candidates_iter == verify_cycles3.candidates (78038 candidates)
+  78038 candidates: H, X0 and the memoized chain sum equal the direct values for all; round 0 fails for 24 (exactly the K passed to rule_out: 24); 6424 distinct X0
+  fast: m = 109: K < 1.172e+24,  78038 candidates: 78015 by the chain sum (largest sum/K 0.983), 22 by the sharper least-member bound (largest bound/2^71 0.874); 1 after lowering the bound for n_0; NOT ruled out: [205632218873398596256]
+  ref : m = 109: K < 1.172e+24,  78038 candidates: 78015 by the chain sum (largest sum/K 0.983), 22 by the sharper least-member bound (largest bound/2^71 0.874); 1 after lowering the bound for n_0; NOT ruled out: [205632218873398596256]
+  q43 in the sample: fast round 0 fails; rule_out -> None
+  PASS (151 s: fast run_m 2.6 s, direct round 0 43.9 s, reference 98.9 s)
+
+$ python3 -I -B review_fast_round0.py 110 0 0 two_rise_extra_m3push_base.json two_rise3_table_447.json --all
+m = 110: extra two_rise_extra_m3push_base.json, m3 two_rise3_table_447.json; M points 1351, M_3 points 447
+  candidates_iter == verify_cycles3.candidates (124817 candidates)
+  124817 candidates: H, X0 and the memoized chain sum equal the direct values for all; round 0 fails for 0 (exactly the K passed to rule_out: 0); 8007 distinct X0
+  fast: m = 110: K < 1.857e+24, 124817 candidates: 124817 by the chain sum (largest sum/K 0.067), 0 by the sharper least-member bound (largest bound/2^71 0.000); 0 after lowering the bound for n_0
+  ref : m = 110: K < 1.857e+24, 124817 candidates: 124817 by the chain sum (largest sum/K 0.067), 0 by the sharper least-member bound (largest bound/2^71 0.000); 0 after lowering the bound for n_0
+  q43 in the sample: fast round 0 rules it out; rule_out -> ('sum', Fraction(1263589077967070946773780811147302089, 474155614358326370756896708009197043712), 0)
+  PASS (196 s: fast run_m 1.5 s, direct round 0 59.1 s, reference 130.4 s)

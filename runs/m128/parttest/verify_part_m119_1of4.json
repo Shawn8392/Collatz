@@ -1,0 +1,16 @@
+{
+ "m": 119,
+ "U": 117340040896033371002543786,
+ "qcut_exp": 30,
+ "candidates": 2132936,
+ "chain_sum": 2132935,
+ "smallest_member": 1,
+ "after_lowering": 0,
+ "max_sum_over_K": 0.08081509366431573,
+ "max_bound_over_2^71": 0.015707976916413346,
+ "not_ruled_out": [],
+ "distinct_X0": 11826,
+ "part": 1,
+ "nparts": 4,
+ "sec": 30.1
+}

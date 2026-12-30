@@ -1,0 +1,44 @@
+08:24:34 pipeline start
+08:27:04 fast 116-119 (t429) done
+08:39:49 fastM points done
+08:39:49 m = 123 done; freezing the M_2 table for m = 124
+08:39:51 audit a: N = 135020 done
+08:39:53 audit a: N = 140060 done
+08:39:57 audit a: N = 221988 done
+08:39:59 frozen two_rise_extra_m124.json
+08:40:04 audit a: N = 252961 done
+08:40:23 audit a: N = 400933 done
+08:40:45 audit a: N = 431908 done
+08:41:41 audit a: N = 684556 done
+08:42:41 audit a: N = 722034 done
+08:43:37 record run m = 116..121 done
+08:43:39 audit b: N = 134290 done
+08:43:42 audit b: N = 137746 done
+08:43:46 audit b: N = 214001 done
+08:43:52 audit b: N = 247922 done
+08:44:05 audit b: N = 392946 done
+08:44:22 audit b: N = 426868 done
+08:44:33 audit a: N = 1168026 done
+08:45:04 audit b: N = 676569 done
+08:45:45 audit b: N = 716995 done
+08:46:28 audit a: N = 1173065 done
+08:47:34 audit b: N = 1135587 done
+08:48:04 slow m = 119 done
+08:50:34 record run m = 122 done
+08:50:35 lead: stopped the m = 122 run on the 1,351-point M_2 table (pid 4774); all m <= 123 are rerun on the final tables by pipeline2
+08:50:35 pipeline2 start
+08:51:08 audit a: N = 1859263 done
+08:51:39 audit b: N = 1788020 done
+08:55:41 audit a: N = 1903358 done
+08:58:44 final run m = 122 done
+09:00:11 audit a: N = 1908397 done
+09:02:55 record run m = 124 done
+09:02:59 audit b: N = 3024737 done
+09:11:47 audit a: N = 3077800 done
+09:11:47 audit a finished
+09:14:22 audit b: N = 3072761 done
+09:14:22 audit b finished
+09:14:22 pipeline end
+09:23:49 final run m = 123 done
+09:26:13 final run m = 1..121 done
+09:26:13 pipeline2 end

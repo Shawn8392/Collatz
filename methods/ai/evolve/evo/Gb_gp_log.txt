@@ -1,0 +1,185 @@
+=== Gb_gp generation 0: 12 candidates (0 llm, 0 gp, 12 seed)
+  [seed] score  1.2314 small 0.999992 deep 0.9413 bits  16.0 proved False  seed_log_v2                              [{"L0": 1, "v2_0_1_0": 0.1}]
+  [seed] score  0.6607 small 0.500000 deep 0.7400 bits   1.0 proved False  seed_neglog                              [{"L0": -1}]
+  [seed] score  0.6440 small 0.500000 deep 0.7400 bits  -0.0 proved False  seed_v2                                  [{"v2_0_1_0": 1}]
+  [seed] score  0.5937 small 0.736544 deep 0.4984 bits   0.0 proved False  seed_ds6                                 [{"ds_0_6": 1}]
+  [seed] score  0.5929 small 0.750000 deep 0.4325 bits   2.0 proved False  seed_L0L1                                [{"L0": 1, "L1": 1}]
+  [seed] score  0.5260 small 0.597128 deep 0.4785 bits   0.0 proved False  seed_ds3                                 [{"ds_0_3": 1}]
+  [seed] score  0.4360 small 0.411152 deep 0.4526 bits   0.0 proved False  seed_ds2                                 [{"ds_0_2": 1}]
+  [seed] score  0.3749 small 0.500000 deep 0.2637 bits   1.0 proved False  seed_L1                                  [{"L1": 1}]
+  [seed] score  0.3726 small 0.500000 deep 0.2600 bits   1.0 proved False  seed_log                                 [{"L0": 1}]
+  [seed] score  0.3726 small 0.500000 deep 0.2600 bits   1.0 proved False  seed_lex_v2_log                          [{"v2_0_1_0": -1}, {"L0": 1}]
+  [seed] score  0.3560 small 0.500000 deep 0.2600 bits   0.0 proved False  seed_log_v3                              [{"L0": 1, "v3_0_1_0": 0.1}]
+  [seed] score  0.3122 small 0.433544 deep 0.2312 bits   0.0 proved False  seed_nd3                                 [{"nd_0_3": 1}]
+  elite: seed_log_v2 1.2314 | seed_neglog 0.6607 | seed_v2 0.6440 | seed_ds6 0.5937 | seed_L0L1 0.5929 | seed_ds3 0.5260
+  best sym: {"proved_frac": 0.9999847561100543, "n_unres": 0, "unres": [], "n_failed": 10, "failed": [[536870900, 30], [268435444, 29], [134217716, 28], [67108852, 27], [33554420, 26], [16777204, 25]], "nclass": 126}
+  best failures (small): {"nfail": 1, "frac": 8e-06, "mod8": [[4, 1, 0.0]], "mod64": [[52, 1, 0.0]], "mod9": {"1": 1}, "v2_next_hist": {"17": 1}, "branch101_frac": 0.0}
+  best failures (deep):  {"nfail": 691, "frac": 0.05874351781008246, "mod8": [[4, 691, 0.226]], "mod64": [[52, 691, 0.3479]], "mod9": {"0": 680, "1": 1, "2": 2, "3": 1, "5": 4, "6": 2, "7": 1}, "v2_next_hist": {"17": 76, "18": 13, "19": 7, "20": 49, "21": 8, "22": 8, "23": 48, "24": 5, "25": 7, "26": 470}, "branch101_frac": 0.0}
+=== Gb_gp generation 1: 16 candidates (0 llm, 16 gp, 0 seed)
+  [gp  ] score  1.2865 small 1.000000 deep 0.9494 bits  19.0 proved False  gp(seed_log_v2:coef)                     [{"L0": 1, "v2_0_1_0": 0.08300407871853344}]
+  [gp  ] score  1.1748 small 0.999880 deep 0.9304 bits  13.0 proved False  gp(seed_log_v2:coef)                     [{"L0": 1, "v2_0_1_0": 0.1220339341275534}]
+  [gp  ] score  0.8320 small 0.750000 deep 0.8312 bits   2.0 proved False  gp(seed_v2:swap)                         [{"v2_0_1_0": 1, "Ls_0_5_-36": 0.3}]
+  [gp  ] score  0.6774 small 0.509256 deep 0.7895 bits   0.0 proved False  gp(seed_v2:comp)                         [{"v2_0_1_0": 1}, {"v3_0_1_0": 1}]
+  [gp  ] score  0.6607 small 0.500000 deep 0.7400 bits   1.0 proved False  gp(seed_neglog:coef)                     [{"L0": -0.7590680352347476}]
+  [gp  ] score  0.6607 small 0.500000 deep 0.7400 bits   1.0 proved False  gp(seed_neglog:coef)                     [{"L0": -0.9706601069785552}]
+  [gp  ] score  0.6607 small 0.500000 deep 0.7400 bits   1.0 proved False  gp(seed_neglog:coef)                     [{"L0": -1.0470092852074053}]
+  [gp  ] score  0.6607 small 0.500000 deep 0.7400 bits   1.0 proved False  gp(seed_neglog:coef)                     [{"L0": -1.2304797024873966}]
+  [gp  ] score  0.6607 small 0.500000 deep 0.7400 bits   1.0 proved False  gp(seed_neglog:coef)                     [{"L0": -1.0162044164121435}]
+  [gp  ] score  0.6440 small 0.500000 deep 0.7400 bits   0.0 proved False  gp(seed_v2:add)                          [{"v2_0_1_0": 1, "m_1_9_0": 0.5}]
+  [gp  ] score  0.6440 small 0.500000 deep 0.7400 bits   0.0 proved False  gp(seed_neglog:add)                      [{"L0": -1, "def_1": -0.06}]
+  [gp  ] score  0.6440 small 0.500000 deep 0.7400 bits  -0.0 proved False  gp(seed_v2:del)                          [{"v2_0_1_0": 1, "one": -1.0}]
+  [gp  ] score  0.5937 small 0.736544 deep 0.4984 bits   0.0 proved False  gp(seed_ds6:coef)                        [{"ds_0_6": 0.9902138135288034}]
+  [gp  ] score  0.4474 small 0.250000 deep 0.5675 bits   0.4 proved False  gp(seed_neglog:swap)                     [{"L0": -1, "m_0_8_0": -1.0}]
+  [gp  ] score  0.3233 small 0.432280 deep 0.2506 bits   0.0 proved False  gp(seed_log_v2:swap)                     [{"L0": 1, "v2_0_1_0": 0.1, "v3_0_1_0": 1.0}]
+  [gp  ] score  0.2149 small 0.277776 deep 0.1729 bits   0.0 proved False  gp(seed_neglog:comp)                     [{"v3_1_1_0": 1}, {"L0": -1}]
+  elite: gp(seed_log_v2:coef) 1.2865 | seed_log_v2 1.2314 | gp(seed_log_v2:coef) 1.1748 | gp(seed_v2:swap) 0.8320 | gp(seed_v2:comp) 0.6774 | seed_neglog 0.6607
+  best sym: {"proved_frac": 0.9999981075522746, "n_unres": 0, "unres": [], "n_failed": 7, "failed": [[536870900, 30], [268435444, 29], [134217716, 28], [67108852, 27], [33554420, 26], [16777204, 25]], "nclass": 126}
+  best failures (small): {"nfail": 0}
+  best failures (deep):  {"nfail": 595, "frac": 0.05058233443849358, "mod8": [[4, 595, 0.1946]], "mod64": [[52, 595, 0.2996]], "mod9": {"0": 586, "1": 1, "2": 1, "3": 1, "5": 4, "6": 2}, "v2_next_hist": {"20": 49, "21": 8, "22": 8, "23": 48, "24": 5, "25": 7, "26": 470}, "branch101_frac": 0.0}
+=== Gb_gp generation 2: 16 candidates (0 llm, 16 gp, 0 seed)
+  [gp  ] score  1.1748 small 0.999880 deep 0.9304 bits  13.0 proved False  gp(gp(seed_log_v2:coef):swap)            [{"L0": 1, "v2_0_1_0": 0.1220339341275534, "L1": 0.3}]
+  [gp  ] score  1.1748 small 0.999880 deep 0.9304 bits  13.0 proved False  gp(gp(seed_log_v2:coef):cross)           [{"L0": 1, "v2_0_1_0": 0.1220339341275534}]
+  [gp  ] score  0.9697 small 1.000000 deep 0.9494 bits   0.0 proved False  gp(gp(seed_log_v2:coef):comp)            [{"L0": 1, "v2_0_1_0": 0.08300407871853344}, {"m_2_9_0": 1}]
+  [gp  ] score  0.9582 small 0.999880 deep 0.9304 bits   0.0 proved False  gp(gp(seed_log_v2:coef):comp)            [{"L0": 1, "v2_0_1_0": 0.1220339341275534}, {"v3_1_1_0": -1}]
+  [gp  ] score  0.9582 small 0.999880 deep 0.9304 bits   0.0 proved False  gp(gp(seed_v2:comp):cross)               [{"L0": 1, "v2_0_1_0": 0.1220339341275534}, {"v3_0_1_0": 1}]
+  [gp  ] score  0.8320 small 0.750000 deep 0.8312 bits   2.0 proved False  gp(gp(seed_v2:swap):cross)               [{"v2_0_1_0": 1, "Ls_0_5_-36": 0.3}]
+  [gp  ] score  0.8320 small 0.750000 deep 0.8312 bits   2.0 proved False  gp(gp(seed_v2:swap):coef)                [{"v2_0_1_0": 1, "Ls_0_5_-36": 0.3711780275049794}]
+  [gp  ] score  0.8320 small 0.750000 deep 0.8312 bits   2.0 proved False  gp(gp(seed_log_v2:coef):cross)           [{"v2_0_1_0": 1, "Ls_0_5_-36": 0.3}]
+  [gp  ] score  0.8320 small 0.750000 deep 0.8312 bits   2.0 proved False  gp(gp(seed_v2:swap):cross)               [{"v2_0_1_0": 1, "Ls_0_5_-36": 0.3}]
+  [gp  ] score  0.8320 small 0.750000 deep 0.8312 bits   2.0 proved False  gp(gp(seed_log_v2:coef):cross)           [{"v2_0_1_0": 1, "Ls_0_5_-36": 0.3}]
+  [gp  ] score  0.7973 small 0.624872 deep 0.9122 bits   0.0 proved False  gp(gp(seed_log_v2:coef):add)             [{"L0": 1, "v2_0_1_0": 0.1220339341275534, "m_2_9_0": -0.5}]
+  [gp  ] score  0.6607 small 0.500000 deep 0.7400 bits   1.0 proved False  gp(gp(seed_log_v2:coef):cross)           [{"L0": -1}]
+  [gp  ] score  0.6440 small 0.500000 deep 0.7400 bits  -0.0 proved False  gp(gp(seed_v2:swap):del)                 [{"v2_0_1_0": 1}]
+  [gp  ] score  0.5612 small 0.640616 deep 0.5083 bits   0.0 proved False  gp(gp(seed_log_v2:coef):add)             [{"L0": 1, "v2_0_1_0": 0.08300407871853344, "ds_0_2": 0.5}]
+  [gp  ] score  0.3726 small 0.500000 deep 0.2600 bits   1.0 proved False  gp(gp(seed_v2:swap):del)                 [{"Ls_0_5_-36": 0.3}]
+  [gp  ] score  0.3726 small 0.500000 deep 0.2600 bits   1.0 proved False  gp(seed_log_v2:swap)                     [{"L0": 1, "v2_0_1_0": 0.03}]
+  elite: gp(seed_log_v2:coef) 1.2865 | seed_log_v2 1.2314 | gp(seed_log_v2:coef) 1.1748 | gp(gp(seed_log_v2:coef):swap) 1.1748 | gp(gp(seed_log_v2:coef):comp) 0.9697 | gp(gp(seed_log_v2:coef):comp) 0.9582
+  best sym: {"proved_frac": 0.9999981075522746, "n_unres": 0, "unres": [], "n_failed": 7, "failed": [[536870900, 30], [268435444, 29], [134217716, 28], [67108852, 27], [33554420, 26], [16777204, 25]], "nclass": 126}
+  best failures (small): {"nfail": 0}
+  best failures (deep):  {"nfail": 595, "frac": 0.05058233443849358, "mod8": [[4, 595, 0.1946]], "mod64": [[52, 595, 0.2996]], "mod9": {"0": 586, "1": 1, "2": 1, "3": 1, "5": 4, "6": 2}, "v2_next_hist": {"20": 49, "21": 8, "22": 8, "23": 48, "24": 5, "25": 7, "26": 470}, "branch101_frac": 0.0}
+=== Gb_gp generation 3: 16 candidates (0 llm, 16 gp, 0 seed)
+  [gp  ] score  1.2865 small 1.000000 deep 0.9494 bits  19.0 proved False  gp(gp(seed_log_v2:coef):cross)           [{"L0": 1, "v2_0_1_0": 0.08300407871853344}]
+  [gp  ] score  1.2865 small 1.000000 deep 0.9494 bits  19.0 proved False  gp(gp(seed_log_v2:coef):cross)           [{"L0": 1, "v2_0_1_0": 0.08300407871853344}]
+  [gp  ] score  1.2520 small 1.000000 deep 0.9477 bits  17.0 proved False  gp(gp(seed_log_v2:coef):coef)            [{"L0": 1, "v2_0_1_0": 0.09269038013131921}]
+  [gp  ] score  1.1968 small 0.999944 deep 0.9392 bits  14.0 proved False  gp(gp(gp(seed_log_v2:coef):swap):coef)   [{"L0": 1, "v2_0_1_0": 0.11195813104004981, "L1": 0.3}]
+  [gp  ] score  1.1748 small 0.999880 deep 0.9304 bits  13.0 proved False  gp(gp(gp(seed_log_v2:coef):swap):cross)  [{"L0": 1, "v2_0_1_0": 0.1220339341275534}]
+  [gp  ] score  1.1748 small 0.999880 deep 0.9304 bits  13.0 proved False  gp(gp(seed_log_v2:coef):coef)            [{"L0": 1, "v2_0_1_0": 0.12818799816570067}]
+  [gp  ] score  1.1748 small 0.999880 deep 0.9304 bits  13.0 proved False  gp(gp(seed_log_v2:coef):cross)           [{"L0": 1, "v2_0_1_0": 0.1220339341275534}]
+  [gp  ] score  0.9648 small 0.999992 deep 0.9413 bits   0.0 proved False  gp(seed_log_v2:swap)                     [{"L0": 1, "v2_0_1_0": 0.1, "v3_1_1_12": -0.03}]
+  [gp  ] score  0.9646 small 0.984376 deep 0.7847 bits   6.0 proved False  gp(gp(seed_log_v2:coef):comp)            [{"m_2_8_4": 1}, {"L0": 1, "v2_0_1_0": 0.08300407871853344}]
+  [gp  ] score  0.9582 small 0.999880 deep 0.9304 bits   0.0 proved False  gp(gp(gp(seed_log_v2:coef):comp):coef)   [{"L0": 1, "v2_0_1_0": 0.1220339341275534}, {"v3_1_1_0": -1.0097615912013562}]
+  [gp  ] score  0.6746 small 0.937448 deep 0.3883 bits   4.0 proved False  gp(seed_log_v2:swap)                     [{"L0": 1, "v2_0_1_0": 0.1, "L2": 1.0}]
+  [gp  ] score  0.6607 small 0.500000 deep 0.7400 bits   1.0 proved False  gp(gp(seed_log_v2:coef):comp)            [{"v2_0_5_-36": -1}, {"L0": 1, "v2_0_1_0": 0.08300407871853344}]
+  [gp  ] score  0.6584 small 0.500000 deep 0.7363 bits   1.0 proved False  gp(gp(seed_log_v2:coef):comp)            [{"L1": -1}, {"L0": 1, "v2_0_1_0": 0.1220339341275534}]
+  [gp  ] score  0.6440 small 0.500000 deep 0.7400 bits  -0.0 proved False  gp(seed_log_v2:del)                      [{"v2_0_1_0": 0.1}]
+  [gp  ] score  0.6440 small 0.500000 deep 0.7400 bits  -0.0 proved False  gp(seed_log_v2:del)                      [{"v2_0_1_0": 0.1}]
+  [gp  ] score  0.3726 small 0.500000 deep 0.2600 bits   1.0 proved False  gp(gp(seed_log_v2:coef):coef)            [{"L0": 2.106239672878232, "v2_0_1_0": 0.08300407871853344}]
+  elite: gp(seed_log_v2:coef) 1.2865 | gp(gp(seed_log_v2:coef):coef) 1.2520 | seed_log_v2 1.2314 | gp(gp(gp(seed_log_v2:coef):swa 1.1968 | gp(seed_log_v2:coef) 1.1748 | gp(gp(seed_log_v2:coef):swap) 1.1748
+  best sym: {"proved_frac": 0.9999981075522746, "n_unres": 0, "unres": [], "n_failed": 7, "failed": [[536870900, 30], [268435444, 29], [134217716, 28], [67108852, 27], [33554420, 26], [16777204, 25]], "nclass": 126}
+  best failures (small): {"nfail": 0}
+  best failures (deep):  {"nfail": 595, "frac": 0.05058233443849358, "mod8": [[4, 595, 0.1946]], "mod64": [[52, 595, 0.2996]], "mod9": {"0": 586, "1": 1, "2": 1, "3": 1, "5": 4, "6": 2}, "v2_next_hist": {"20": 49, "21": 8, "22": 8, "23": 48, "24": 5, "25": 7, "26": 470}, "branch101_frac": 0.0}
+=== Gb_gp generation 4: 16 candidates (0 llm, 16 gp, 0 seed)
+  [gp  ] score  1.2865 small 1.000000 deep 0.9494 bits  19.0 proved False  gp(gp(seed_log_v2:coef):coef)            [{"L0": 1.0142870181869053, "v2_0_1_0": 0.08300407871853344}]
+  [gp  ] score  1.2865 small 1.000000 deep 0.9494 bits  19.0 proved False  gp(gp(seed_log_v2:coef):comp)            [{"L0": 1, "v2_0_1_0": 0.08300407871853344}, {"m_1_8_0": -1}]
+  [gp  ] score  1.2314 small 0.999992 deep 0.9413 bits  16.0 proved False  gp(gp(gp(seed_log_v2:coef):coef):coef)   [{"L0": 1, "v2_0_1_0": 0.09898951746221088}]
+  [gp  ] score  1.2144 small 0.999976 deep 0.9407 bits  15.0 proved False  gp(seed_log_v2:coef)                     [{"L0": 0.9669408774264182, "v2_0_1_0": 0.1}]
+  [gp  ] score  1.1968 small 0.999944 deep 0.9392 bits  14.0 proved False  gp(gp(gp(seed_log_v2:coef):coef):cross)  [{"L0": 1, "v2_0_1_0": 0.11195813104004981, "L1": 0.3}]
+  [gp  ] score  1.1748 small 0.999880 deep 0.9304 bits  13.0 proved False  gp(gp(seed_log_v2:coef):coef)            [{"L0": 1, "v2_0_1_0": 0.12009780744857498}]
+  [gp  ] score  1.1748 small 0.999880 deep 0.9304 bits  13.0 proved False  gp(gp(gp(seed_log_v2:coef):coef):coef)   [{"L0": 1, "v2_0_1_0": 0.11819380504782666}]
+  [gp  ] score  1.1576 small 0.999760 deep 0.9294 bits  12.0 proved False  gp(gp(gp(seed_log_v2:coef):coef):coef)   [{"L0": 0.6873678277297937, "v2_0_1_0": 0.09269038013131921}]
+  [gp  ] score  1.1395 small 0.999512 deep 0.9272 bits  11.0 proved False  gp(seed_log_v2:coef)                     [{"L0": 0.6761136605936925, "v2_0_1_0": 0.1}]
+  [gp  ] score  0.9646 small 0.984376 deep 0.7847 bits   6.0 proved False  gp(gp(seed_log_v2:coef):comp)            [{"v2_2_5_-36": 1}, {"L0": 1, "v2_0_1_0": 0.08300407871853344}]
+  [gp  ] score  0.9640 small 1.000000 deep 0.9401 bits   0.0 proved False  gp(gp(seed_log_v2:coef):swap)            [{"L0": 1, "v2_0_1_0": 0.08300407871853344, "v3_0_1_0": -0.03}]
+  [gp  ] score  0.6440 small 0.500000 deep 0.7400 bits  -0.0 proved False  gp(gp(gp(seed_log_v2:coef):coef):del)    [{"v2_0_1_0": 0.09269038013131921}]
+  [gp  ] score  0.6440 small 0.500000 deep 0.7400 bits  -0.0 proved False  gp(gp(gp(seed_log_v2:coef):coef):del)    [{"v2_0_1_0": 0.09269038013131921}]
+  [gp  ] score  0.4063 small 0.263456 deep 0.5016 bits   0.0 proved False  gp(gp(gp(seed_log_v2:coef):coef):add)    [{"L0": 1, "v2_0_1_0": 0.09269038013131921, "ds_0_6": -0.5}]
+  [gp  ] score  0.3726 small 0.500000 deep 0.2600 bits   1.0 proved False  gp(gp(seed_log_v2:coef):coef)            [{"L0": 1, "v2_0_1_0": 0.044575343584818024}]
+  [gp  ] score  0.3726 small 0.500000 deep 0.2600 bits   1.0 proved False  gp(gp(gp(seed_log_v2:coef):coef):del)    [{"L0": 1}]
+  elite: gp(seed_log_v2:coef) 1.2865 | gp(gp(seed_log_v2:coef):coef) 1.2865 | gp(gp(seed_log_v2:coef):comp) 1.2865 | gp(gp(seed_log_v2:coef):coef) 1.2520 | seed_log_v2 1.2314 | gp(gp(gp(seed_log_v2:coef):coe 1.2314
+  best sym: {"proved_frac": 0.9999981075522746, "n_unres": 0, "unres": [], "n_failed": 7, "failed": [[536870900, 30], [268435444, 29], [134217716, 28], [67108852, 27], [33554420, 26], [16777204, 25]], "nclass": 126}
+  best failures (small): {"nfail": 0}
+  best failures (deep):  {"nfail": 595, "frac": 0.05058233443849358, "mod8": [[4, 595, 0.1946]], "mod64": [[52, 595, 0.2996]], "mod9": {"0": 586, "1": 1, "2": 1, "3": 1, "5": 4, "6": 2}, "v2_next_hist": {"20": 49, "21": 8, "22": 8, "23": 48, "24": 5, "25": 7, "26": 470}, "branch101_frac": 0.0}
+=== Gb_gp generation 5: 16 candidates (0 llm, 16 gp, 0 seed)
+  [gp  ] score  1.4094 small 1.000000 deep 0.9600 bits  26.0 proved False  gp(gp(seed_log_v2:coef):coef)            [{"L0": 1.3967772842128803, "v2_0_1_0": 0.08300407871853344}]
+  [gp  ] score  1.3826 small 1.000000 deep 0.9594 bits  24.4 proved False  gp(gp(gp(seed_log_v2:coef):coef):coef)   [{"L0": 1.3227599104649772, "v2_0_1_0": 0.08300407871853344}]
+  [gp  ] score  1.2865 small 1.000000 deep 0.9494 bits  19.0 proved False  gp(gp(gp(seed_log_v2:coef):comp):del)    [{"L0": 1, "v2_0_1_0": 0.08300407871853344}, {"m_1_8_0": -1, "v2_1_5_-36": -0.1}]
+  [gp  ] score  1.2865 small 1.000000 deep 0.9494 bits  19.0 proved False  gp(gp(gp(seed_log_v2:coef):coef):coef)   [{"L0": 1.1480296868295008, "v2_0_1_0": 0.09269038013131921}]
+  [gp  ] score  1.2520 small 1.000000 deep 0.9477 bits  17.0 proved False  gp(gp(gp(seed_log_v2:coef):coef):swap)   [{"L0": 1.0142870181869053, "v2_0_1_0": 0.08300407871853344, "Ls_0_5_-36": -0.1}]
+  [gp  ] score  1.2520 small 1.000000 deep 0.9477 bits  17.0 proved False  gp(gp(gp(seed_log_v2:coef):coef):coef)   [{"L0": 0.9300030252062842, "v2_0_1_0": 0.08300407871853344}]
+  [gp  ] score  1.1968 small 0.999944 deep 0.9392 bits  14.0 proved False  gp(gp(gp(seed_log_v2:coef):coef):coef)   [{"L0": 0.7101046229271714, "v2_0_1_0": 0.08300407871853344}]
+  [gp  ] score  0.9697 small 1.000000 deep 0.9494 bits   0.0 proved False  gp(gp(gp(seed_log_v2:coef):coef):swap)   [{"L0": 1.0142870181869053, "v2_0_1_0": 0.08300407871853344, "m_2_3_0": 0.3}]
+  [gp  ] score  0.9665 small 0.968264 deep 0.8271 bits   5.0 proved False  gp(gp(gp(seed_log_v2:coef):coef):add)    [{"L0": 1.0142870181869053, "v2_0_1_0": 0.08300407871853344, "run_1": 0.5}]
+  [gp  ] score  0.9640 small 1.000000 deep 0.9401 bits   0.0 proved False  gp(gp(seed_log_v2:coef):add)             [{"L0": 1, "v2_0_1_0": 0.08300407871853344, "v3_0_1_0": -0.03}]
+  [gp  ] score  0.9319 small 0.960944 deep 0.7826 bits   4.7 proved False  gp(gp(gp(seed_log_v2:coef):coef):add)    [{"L0": 1.0142870181869053, "v2_0_1_0": 0.08300407871853344, "v2_1_5_-36": 0.5}]
+  [gp  ] score  0.7335 small 0.444440 deep 0.9262 bits   0.0 proved False  gp(gp(gp(seed_log_v2:coef):coef):comp)   [{"m_0_9_0": 1}, {"L0": 1, "v2_0_1_0": 0.09269038013131921}]
+  [gp  ] score  0.6884 small 0.531248 deep 0.7884 bits   0.2 proved False  gp(gp(gp(seed_log_v2:coef):comp):del)    [{"v2_0_1_0": 0.08300407871853344}, {"m_1_8_0": -1}]
+  [gp  ] score  0.3726 small 0.500000 deep 0.2600 bits   1.0 proved False  gp(gp(seed_log_v2:coef):coef)            [{"L0": 1, "v2_0_1_0": 0.027063015348851138}]
+  [gp  ] score  0.3726 small 0.500000 deep 0.2600 bits   1.0 proved False  gp(gp(seed_log_v2:coef):del)             [{"L0": 1}]
+  [gp  ] score  0.2067 small 0.124992 deep 0.2558 bits   0.2 proved False  gp(gp(seed_log_v2:coef):comp)            [{"v2_1_1_0": -1}, {"L0": 1, "v2_0_1_0": 0.08300407871853344}]
+  elite: gp(gp(seed_log_v2:coef):coef) 1.4094 | gp(gp(gp(seed_log_v2:coef):coe 1.3826 | gp(seed_log_v2:coef) 1.2865 | gp(gp(seed_log_v2:coef):coef) 1.2865 | gp(gp(seed_log_v2:coef):comp) 1.2865 | gp(gp(gp(seed_log_v2:coef):com 1.2865
+  best sym: {"proved_frac": 0.9999999850988368, "n_unres": 0, "unres": [], "n_failed": 1, "failed": [[536870900, 30]], "nclass": 126}
+  best failures (small): {"nfail": 0}
+  best failures (deep):  {"nfail": 470, "frac": 0.03995579359007056, "mod8": [[4, 470, 0.1537]], "mod64": [[52, 470, 0.2367]], "mod9": {"0": 463, "1": 1, "2": 1, "3": 1, "5": 3, "6": 1}, "v2_next_hist": {"26": 470}, "branch101_frac": 0.0}
+=== Gb_gp generation 6: 16 candidates (0 llm, 16 gp, 0 seed)
+  [gp  ] score  1.4094 small 1.000000 deep 0.9600 bits  26.0 proved False  gp(gp(gp(seed_log_v2:coef):coef):cross)  [{"L0": 1.3967772842128803, "v2_0_1_0": 0.08300407871853344}]
+  [gp  ] score  1.3826 small 1.000000 deep 0.9594 bits  24.4 proved False  gp(gp(gp(seed_log_v2:coef):coef):coef)   [{"L0": 1.3364440056405005, "v2_0_1_0": 0.08300407871853344}]
+  [gp  ] score  1.3620 small 1.000000 deep 0.9590 bits  23.2 proved False  gp(gp(gp(gp(seed_log_v2:coef):coef):coef [{"L0": 1.3227599104649772, "v2_0_1_0": 0.08300407871853344, "m_0_8_4": -0.1}]
+  [gp  ] score  1.3059 small 1.000000 deep 0.9536 bits  20.0 proved False  gp(gp(seed_log_v2:coef):add)             [{"L0": 1, "v2_0_1_0": 0.08300407871853344, "Ls_0_5_-36": 0.06}]
+  [gp  ] score  1.2865 small 1.000000 deep 0.9494 bits  19.0 proved False  gp(gp(gp(seed_log_v2:coef):coef):cross)  [{"L0": 1, "v2_0_1_0": 0.08300407871853344}]
+  [gp  ] score  1.2865 small 1.000000 deep 0.9494 bits  19.0 proved False  gp(gp(gp(gp(seed_log_v2:coef):coef):coef [{"L0": 1.3227599104649772, "v2_0_1_0": 0.10455999453623933}]
+  [gp  ] score  1.2694 small 1.000000 deep 0.9488 bits  18.0 proved False  gp(gp(seed_log_v2:coef):coef)            [{"L0": 1, "v2_0_1_0": 0.08585559861745957}]
+  [gp  ] score  1.2694 small 1.000000 deep 0.9488 bits  18.0 proved False  gp(gp(gp(seed_log_v2:coef):coef):coef)   [{"L0": 1.0142870181869053, "v2_0_1_0": 0.08900293674189849}]
+  [gp  ] score  1.2694 small 1.000000 deep 0.9488 bits  18.0 proved False  gp(gp(gp(seed_log_v2:coef):coef):swap)   [{"L0": 1.3967772842128803, "v2_0_1_0": 0.08300407871853344, "run_0": 0.1}]
+  [gp  ] score  1.2688 small 1.000000 deep 0.9488 bits  18.0 proved False  gp(gp(seed_log_v2:coef):swap)            [{"L0": 1, "v2_0_1_0": 0.08300407871853344, "L3": 0.3}]
+  [gp  ] score  0.9760 small 1.000000 deep 0.9600 bits   0.0 proved False  gp(gp(gp(seed_log_v2:coef):coef):comp)   [{"L0": 1.3967772842128803, "v2_0_1_0": 0.08300407871853344}, {"v3_1_1_12": 1}]
+  [gp  ] score  0.8453 small 0.781248 deep 0.8271 bits   2.2 proved False  gp(gp(seed_log_v2:coef):swap)            [{"L0": 1, "v2_0_1_0": 0.08300407871853344, "v2_1_1_12": -0.03}]
+  [gp  ] score  0.7912 small 0.946200 deep 0.6879 bits   0.0 proved False  gp(gp(seed_log_v2:coef):add)             [{"L0": 1, "v2_0_1_0": 0.08300407871853344, "ds_0_2": -0.06}]
+  [gp  ] score  0.3749 small 0.500000 deep 0.2637 bits   1.0 proved False  gp(gp(gp(seed_log_v2:coef):coef):comp)   [{"run_1": -1}, {"L0": 1.3967772842128803, "v2_0_1_0": 0.08300407871853344}]
+  [gp  ] score  0.3726 small 0.500000 deep 0.2600 bits   1.0 proved False  gp(gp(gp(gp(seed_log_v2:coef):coef):coef [{"L0": 1.3227599104649772, "v2_0_1_0": 0.04851124169587399}]
+  [gp  ] score  0.3726 small 0.500000 deep 0.2600 bits   1.0 proved False  gp(gp(gp(gp(seed_log_v2:coef):coef):coef [{"L0": 1.3227599104649772}]
+  elite: gp(gp(seed_log_v2:coef):coef) 1.4094 | gp(gp(gp(seed_log_v2:coef):coe 1.3826 | gp(gp(gp(seed_log_v2:coef):coe 1.3826 | gp(gp(gp(gp(seed_log_v2:coef): 1.3620 | gp(gp(seed_log_v2:coef):add) 1.3059 | gp(seed_log_v2:coef) 1.2865
+  best sym: {"proved_frac": 0.9999999850988368, "n_unres": 0, "unres": [], "n_failed": 1, "failed": [[536870900, 30]], "nclass": 126}
+  best failures (small): {"nfail": 0}
+  best failures (deep):  {"nfail": 470, "frac": 0.03995579359007056, "mod8": [[4, 470, 0.1537]], "mod64": [[52, 470, 0.2367]], "mod9": {"0": 463, "1": 1, "2": 1, "3": 1, "5": 3, "6": 1}, "v2_next_hist": {"26": 470}, "branch101_frac": 0.0}
+=== Gb_gp generation 7: 16 candidates (0 llm, 16 gp, 0 seed)
+  [gp  ] score 11.5000 small 1.000000 deep 1.0000 bits  30.0 proved True  gp(gp(gp(gp(seed_log_v2:coef):coef):coef [{"L0": 1.4214899296453043, "v2_0_1_0": 0.08300407871853344}]
+  [gp  ] score  1.2865 small 1.000000 deep 0.9494 bits  19.0 proved False  gp(gp(gp(gp(gp(seed_log_v2:coef):coef):c [{"L0": 1, "v2_0_1_0": 0.08300407871853344}]
+  [gp  ] score  1.2865 small 1.000000 deep 0.9494 bits  19.0 proved False  gp(gp(gp(gp(seed_log_v2:coef):coef):coef [{"L0": 1.0424768265634543, "v2_0_1_0": 0.08300407871853344}]
+  [gp  ] score  1.2865 small 1.000000 deep 0.9494 bits  19.0 proved False  gp(gp(gp(seed_log_v2:coef):coef):cross)  [{"L0": 1, "v2_0_1_0": 0.08300407871853344}]
+  [gp  ] score  1.2314 small 0.999992 deep 0.9413 bits  16.0 proved False  gp(gp(gp(seed_log_v2:coef):coef):coef)   [{"L0": 1.3967772842128803, "v2_0_1_0": 0.1339921167243836}]
+  [gp  ] score  1.2144 small 0.999976 deep 0.9407 bits  15.0 proved False  gp(gp(gp(gp(gp(seed_log_v2:coef):coef):c [{"L0": 0.8364395560654727, "v2_0_1_0": 0.08300407871853344, "m_0_8_4": -0.1}]
+  [gp  ] score  0.9955 small 0.972656 deep 0.8665 bits   5.2 proved False  gp(gp(gp(gp(gp(seed_log_v2:coef):coef):c [{"L0": 1.3227599104649772, "v2_0_1_0": 0.08300407871853344, "m_0_8_4": -0.1, "m_2_8_4": -0.03}]
+  [gp  ] score  0.9760 small 1.000000 deep 0.9600 bits   0.0 proved False  gp(gp(gp(seed_log_v2:coef):coef):add)    [{"L0": 1.3967772842128803, "v2_0_1_0": 0.08300407871853344, "def_0": 0.06}]
+  [gp  ] score  0.9760 small 1.000000 deep 0.9600 bits   0.0 proved False  gp(gp(gp(seed_log_v2:coef):coef):add)    [{"L0": 1.3967772842128803, "v2_0_1_0": 0.08300407871853344, "v3_1_1_12": -0.03}]
+  [gp  ] score  0.8837 small 0.890624 deep 0.7904 bits   3.2 proved False  gp(gp(gp(seed_log_v2:coef):coef):comp)   [{"m_2_8_4": -1}, {"L0": 1.3967772842128803, "v2_0_1_0": 0.08300407871853344}]
+  [gp  ] score  0.8320 small 0.750000 deep 0.8312 bits   2.0 proved False  gp(gp(gp(gp(gp(seed_log_v2:coef):coef):c [{"L0": 0.1, "v2_0_1_0": 0.08300407871853344, "m_0_8_4": -0.1}]
+  [gp  ] score  0.8151 small 0.624992 deep 0.9419 bits   0.0 proved False  gp(gp(gp(seed_log_v2:coef):coef):swap)   [{"L0": 1.3967772842128803, "v2_0_1_0": 0.08300407871853344, "m_2_9_0": -0.03}]
+  [gp  ] score  0.7418 small 0.570312 deep 0.8223 bits   1.2 proved False  gp(gp(gp(seed_log_v2:coef):coef):swap)   [{"L0": 1.3967772842128803, "v2_0_1_0": 0.08300407871853344, "v2_1_1_12": -0.03}]
+  [gp  ] score  0.6440 small 0.500000 deep 0.7400 bits  -0.0 proved False  gp(gp(gp(gp(gp(seed_log_v2:coef):coef):c [{"v2_0_1_0": 0.08300407871853344, "m_0_8_4": -0.1}]
+  [gp  ] score  0.5658 small 0.750000 deep 0.3875 bits   2.0 proved False  gp(gp(gp(seed_log_v2:coef):coef):swap)   [{"L0": 1.3967772842128803, "v2_0_1_0": 0.08300407871853344, "run_1": -0.3}]
+  [gp  ] score  0.3726 small 0.500000 deep 0.2600 bits   1.0 proved False  gp(gp(gp(gp(seed_log_v2:coef):coef):coef [{"L0": 1.3227599104649772}]
+  elite: gp(gp(gp(gp(seed_log_v2:coef): 11.5000 | gp(gp(seed_log_v2:coef):coef) 1.4094 | gp(gp(gp(seed_log_v2:coef):coe 1.3826 | gp(gp(gp(seed_log_v2:coef):coe 1.3826 | gp(gp(gp(gp(seed_log_v2:coef): 1.3620 | gp(gp(seed_log_v2:coef):add) 1.3059
+  best sym: {"proved_frac": 1.0, "n_unres": 0, "unres": [], "n_failed": 0, "failed": [], "nclass": 126}
+  best failures (small): {"nfail": 0}
+  best failures (deep):  {"nfail": 0}
+=== Gb_gp generation 8: 16 candidates (0 llm, 16 gp, 0 seed)
+  [gp  ] score 11.5000 small 1.000000 deep 1.0000 bits  30.0 proved True  gp(gp(gp(gp(gp(seed_log_v2:coef):coef):c [{"L0": 1.4624090089468775, "v2_0_1_0": 0.08300407871853344}]
+  [gp  ] score  1.3826 small 1.000000 deep 0.9594 bits  24.4 proved False  gp(gp(gp(gp(seed_log_v2:coef):coef):coef [{"L0": 1.3364440056405005, "v2_0_1_0": 0.08300407871853344}, {"m_2_8_0": -1}]
+  [gp  ] score  1.3620 small 1.000000 deep 0.9590 bits  23.2 proved False  gp(gp(gp(gp(seed_log_v2:coef):coef):coef [{"L0": 1.280445692080504, "v2_0_1_0": 0.08300407871853344}]
+  [gp  ] score  1.3233 small 1.000000 deep 0.9543 bits  21.0 proved False  gp(gp(gp(seed_log_v2:coef):coef):coef)   [{"L0": 1.1604878511364227, "v2_0_1_0": 0.08300407871853344}]
+  [gp  ] score  1.3059 small 1.000000 deep 0.9536 bits  20.0 proved False  gp(gp(gp(gp(seed_log_v2:coef):coef):coef [{"L0": 1, "v2_0_1_0": 0.08300407871853344, "Ls_0_5_-36": 0.06}]
+  [gp  ] score  1.0416 small 0.992184 deep 0.8800 bits   7.0 proved False  gp(gp(gp(gp(gp(seed_log_v2:coef):coef):c [{"L0": 1.4214899296453043, "v2_0_1_0": 0.08300407871853344, "m_2_8_4": 0.03}]
+  [gp  ] score  0.9828 small 0.966800 deep 0.8570 bits   4.9 proved False  gp(gp(gp(gp(gp(seed_log_v2:coef):coef):c [{"L0": 1.4214899296453043, "v2_0_1_0": 0.08300407871853344, "v2_1_1_0": 0.5}]
+  [gp  ] score  0.9760 small 1.000000 deep 0.9600 bits   0.0 proved False  gp(gp(gp(seed_log_v2:coef):coef):add)    [{"L0": 1.3967772842128803, "v2_0_1_0": 0.08300407871853344, "v3_2_1_12": 1.0}]
+  [gp  ] score  0.9677 small 0.999960 deep 0.9463 bits   0.0 proved False  gp(gp(gp(gp(gp(seed_log_v2:coef):coef):c [{"L0": 1.4214899296453043, "v2_0_1_0": 0.08300407871853344, "nd_0_3": -1.0}]
+  [gp  ] score  0.9503 small 0.945312 deep 0.8371 bits   4.2 proved False  gp(gp(gp(seed_log_v2:coef):coef):add)    [{"L0": 1.3967772842128803, "v2_0_1_0": 0.08300407871853344, "m_2_8_4": -0.03}]
+  [gp  ] score  0.8320 small 0.750000 deep 0.8312 bits   2.0 proved False  gp(gp(gp(gp(gp(seed_log_v2:coef):coef):c [{"run_0": 1}, {"L0": 1.4214899296453043, "v2_0_1_0": 0.08300407871853344}]
+  [gp  ] score  0.3726 small 0.500000 deep 0.2600 bits   1.0 proved False  gp(gp(gp(seed_log_v2:coef):coef):del)    [{"L0": 1.3967772842128803}]
+  [gp  ] score  0.3726 small 0.500000 deep 0.2600 bits   1.0 proved False  gp(gp(gp(gp(seed_log_v2:coef):coef):coef [{"L0": 1.3227599104649772, "v2_0_1_0": 0.04802900835828196}]
+  [gp  ] score  0.3726 small 0.500000 deep 0.2600 bits   1.0 proved False  gp(gp(gp(gp(gp(seed_log_v2:coef):coef):c [{"L0": 1.4214899296453043}]
+  [gp  ] score  0.3726 small 0.500000 deep 0.2600 bits   1.0 proved False  gp(gp(gp(gp(seed_log_v2:coef):coef):coef [{"L0": 1.3227599104649772, "v2_0_1_0": 0.05971176178376189}]
+  [gp  ] score  0.3726 small 0.500000 deep 0.2600 bits   1.0 proved False  gp(gp(gp(gp(seed_log_v2:coef):coef):coef [{"L0": 1.3364440056405005}]
+  elite: gp(gp(gp(gp(seed_log_v2:coef): 11.5000 | gp(gp(gp(gp(gp(seed_log_v2:coe 11.5000 | gp(gp(seed_log_v2:coef):coef) 1.4094 | gp(gp(gp(seed_log_v2:coef):coe 1.3826 | gp(gp(gp(seed_log_v2:coef):coe 1.3826 | gp(gp(gp(gp(seed_log_v2:coef): 1.3826
+  best sym: {"proved_frac": 1.0, "n_unres": 0, "unres": [], "n_failed": 0, "failed": [], "nclass": 126}
+  best failures (small): {"nfail": 0}
+  best failures (deep):  {"nfail": 0}

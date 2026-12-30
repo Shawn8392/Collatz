@@ -1,0 +1,17 @@
+[1] conjugacy F'(n) <-> F((n-1)/2) for odd n < 2000000: mismatches = 0
+[1] every 2 <= n < 1000000 drops below itself; longest drop time 26 at n = 786431
+[2] run-cancellation lemma on first 60 steps of n < 100000: 268724 complete blocks B^k H A^K checked, violations = 0, longest B-run k = 16
+[3] periodic itineraries of F on Z_(6), period <= 12: 569 cycles; top 6 by mean log2-growth/step:
+      growth +0.5850 bits/step  word BBBBBBBBBBBB  point -1
+      growth +0.5850 bits/step  word BBBBBBBBBBB  point -1
+      growth +0.5850 bits/step  word BBBBBBBBBB  point -1
+      growth +0.5850 bits/step  word BBBBBBBBB  point -1
+      growth +0.5850 bits/step  word BBBBBBBB  point -1
+      growth +0.5850 bits/step  word BBBBBBB  point -1
+    cycles with growth >= 0: [('BBBBBBBBBBBB', '-1'), ('BBBBBBBBBBB', '-1'), ('BBBBBBBBBB', '-1'), ('BBBBBBBBB', '-1'), ('BBBBBBBB', '-1'), ('BBBBBBB', '-1'), ('BBBBBB', '-1'), ('BBBBB', '-1'), ('BBBB', '-1'), ('BBB', '-1'), ('BB', '-1'), ('B', '-1')]
+[4] exact itinerary language on Z_2 x Z_3: #words of length n (n=0..22): [1, 3, 8, 18, 39, 79, 158, 310, 607, 1181, 2296, 4454, 8639, 16745, 32456, 62894, 121877, 236159, 457602, 886670, 1718053, 3328957, 6450302]
+    growth ratios log2(N(n)/N(n-1)) at n=12..22: [0.9558, 0.9548, 0.9544, 0.9543, 0.9543, 0.9543]  (total itinerary entropy, bits/step)
+[5] window-4 SFT approximation: SCCs (size, h, gmax, h+) = [(18, 1.1235, 0.585, 0.7292)] -> h+ = 0.7292
+[5] window-6 SFT approximation: SCCs (size, h, gmax, h+) = [(79, 1.023, 0.585, 0.5847)] -> h+ = 0.5847
+[5] window-8 SFT approximation: SCCs (size, h, gmax, h+) = [(310, 0.9771, 0.585, 0.5051)] -> h+ = 0.5051
+[5] window-10 SFT approximation: SCCs (size, h, gmax, h+) = [(1181, 0.9625, 0.585, 0.4548)] -> h+ = 0.4548

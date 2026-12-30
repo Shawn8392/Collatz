@@ -1,0 +1,16 @@
+Lemma 9 with the best split; M_2 snapshot (1339 pts), M_3 109 pts
+m = 113: base: sum             sum/K   1.6171 ->   0.9377 (3 rd) | plain: sum             sum/K   0.0407 ->   0.0407 (1 rd) | joint: sum             sum/K   0.0407 ->   0.0407 (1 rd)
+m = 114: base: none(stuck)     sum/K   2.5631 ->   1.9259 (3 rd, n0 < 15.4 2^71, moved 1) | plain: sum             sum/K   0.0645 ->   0.0645 (1 rd) | joint: sum             sum/K   0.0644 ->   0.0644 (1 rd)
+m = 115: base: none(stuck)     sum/K   4.0624 ->   3.3038 (3 rd, n0 < 25.7 2^71, moved 1) | plain: sum             sum/K   0.1022 ->   0.1022 (1 rd) | joint: sum             sum/K   0.1021 ->   0.1021 (1 rd)
+m = 116: base: none(stuck)     sum/K   6.4387 ->   5.9143 (3 rd, n0 < 36 2^71, moved 1) | plain: sum             sum/K   0.1619 ->   0.1619 (1 rd) | joint: sum             sum/K   0.1619 ->   0.1619 (1 rd)
+m = 117: base: none(stuck)     sum/K  10.2051 ->   9.3783 (3 rd, n0 < 46.3 2^71, moved 1) | plain: sum             sum/K   0.2566 ->   0.2566 (1 rd) | joint: sum             sum/K   0.2566 ->   0.2566 (1 rd)
+m = 118: base: none(stuck)     sum/K  16.1760 ->  14.8642 (3 rd, n0 < 56.5 2^71, moved 1) | plain: sum             sum/K   0.4097 ->   0.4097 (1 rd) | joint: sum             sum/K   0.4066 ->   0.4066 (1 rd)
+m = 119: base: none(stuck)     sum/K  25.6383 ->  23.5592 (3 rd, n0 < 66.6 2^71, moved 2) | plain: sum             sum/K   0.6494 ->   0.6494 (1 rd) | joint: sum             sum/K   0.6445 ->   0.6445 (1 rd)
+m = 120: base: none(stuck)     sum/K  40.6357 ->  37.3405 (3 rd, n0 < 76.1 2^71, moved 2) | plain: sum             sum/K   1.0293 ->   0.5916 (2 rd) | joint: sum             sum/K   1.0215 ->   0.5914 (2 rd)
+m = 121: base: none(stuck)     sum/K  64.4061 ->  59.1832 (3 rd, n0 < 85.6 2^71, moved 2) | plain: none(stuck)     sum/K   1.6314 ->   1.6176 (2 rd, n0 < 14.3 2^71, moved 1) | joint: none(stuck)     sum/K   1.6190 ->   1.6165 (2 rd, n0 < 14.3 2^71, moved 1)
+m = 122: base: none(stuck)     sum/K 102.0813 ->  93.8032 (3 rd, n0 < 95.2 2^71, moved 2) | plain: none(stuck)     sum/K   2.5858 ->   2.5639 (2 rd, n0 < 23.8 2^71, moved 2) | joint: none(stuck)     sum/K   2.5661 ->   2.5621 (2 rd, n0 < 23.8 2^71, moved 2)
+m = 123: base: none(stuck)     sum/K 161.7950 -> 148.6746 (3 rd, n0 < 105 2^71, moved 2) | plain: none(stuck)     sum/K   4.0983 ->   4.0636 (2 rd, n0 < 33.3 2^71, moved 2) | joint: none(stuck)     sum/K   4.0672 ->   4.0608 (2 rd, n0 < 33.3 2^71, moved 2)
+m = 124: base: none(stuck)     sum/K 256.4390 -> 256.2920 (2 rd, n0 < 119 2^71, moved 2) | plain: none(stuck)     sum/K   6.4957 ->   6.4407 (2 rd, n0 < 42.8 2^71, moved 2) | joint: none(stuck)     sum/K   6.4464 ->   6.4392 (2 rd, n0 < 42.8 2^71, moved 2)
+Lemma 9 with the best split; M_2 snapshot (1339 pts), M_3 113 pts
+m = 121: plain: sum             sum/K   1.0217 ->   0.9376 (2 rd) | joint: sum             sum/K   1.0217 ->   0.9374 (2 rd)
+m = 122: plain: none(stuck)     sum/K   1.6193 ->   1.6174 (2 rd, n0 < 14.4 2^71, moved 1) | joint: none(stuck)     sum/K   1.6193 ->   1.6169 (2 rd, n0 < 14.4 2^71, moved 1)

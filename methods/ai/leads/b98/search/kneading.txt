@@ -1,0 +1,25 @@
+c* = pi(Thue-Morse 0110100110010110...)/64 = 0.0624692535712157  (referee: 0.062469253571, ninebyeight: threshold in (0.06246925, 0.0624693))
+sigma = 0.062469253: alpha agrees with Thue-Morse for the first 104 digits; next digit alpha=0 vs t=1  (alpha < t)
+sigma = 0.0624692536: alpha agrees with Thue-Morse for the first 136 digits; next digit alpha=1 vs t=0  (alpha > t)
+sigma = 0.06246925357: alpha agrees with Thue-Morse for the first 152 digits; next digit alpha=0 vs t=1  (alpha < t)
+sigma = 0.062469253572: alpha agrees with Thue-Morse for the first 160 digits; next digit alpha=1 vs t=0  (alpha > t)
+
+cascade levels: sigma where the period-2^m TM orbit appears = max over 0-positions of pi(rotation)/64
+  period   1: TM prefix: 0.0; TM prefix, last flipped: -
+  period   2: TM prefix: 0.0588235294118; TM prefix, last flipped: 0.0
+  period   4: TM prefix: 0.0620689655172; TM prefix, last flipped: 0.0880324543611
+  period   8: TM prefix: 0.0624003002721; TM prefix, last flipped: 0.0524212770663
+  period  16: TM prefix: 0.0624562204925; TM prefix, last flipped: 0.0738124579239
+  period  32: TM prefix: 0.0624677668628; TM prefix, last flipped: 0.062098723368
+  period  64: TM prefix: 0.0624692207975; TM prefix, last flipped: 0.0720786496232
+
+renormalized full shifts: alpha_n = theta^n(0 1^inf); sigma_n = pi(alpha_n)/64 (valid iff a_n <= 4, i.e. sigma_n <= 1/16)
+  n=0: sigma_n = 0.1111111111111111  (a_n = 7.11111111111; sigma_n - c* = 0.0486419); itinerary of a_n matches theta^n(01^inf) for None digits  [a_n > 4: outside deterministic regime]
+  n=1: sigma_n = 0.06463326071169208  (a_n = 4.13652868555; sigma_n - c* = 0.00216401); itinerary of a_n matches theta^n(01^inf) for None digits  [a_n > 4: outside deterministic regime]
+  n=2: sigma_n = 0.06260715092842239  (a_n = 4.00685765942; sigma_n - c* = 0.000137897); itinerary of a_n matches theta^n(01^inf) for None digits  [a_n > 4: outside deterministic regime]
+  n=3: sigma_n = 0.06247801508202581  (a_n = 3.99859296525; sigma_n - c* = 8.76151e-6); itinerary of a_n matches theta^n(01^inf) for 200 digits
+  n=4: sigma_n = 0.062469520764038  (a_n = 3.9980493289; sigma_n - c* = 2.67193e-7); itinerary of a_n matches theta^n(01^inf) for 200 digits
+  n=5: sigma_n = 0.06246925434530071  (a_n = 3.9980322781; sigma_n - c* = 7.74085e-10); itinerary of a_n matches theta^n(01^inf) for 200 digits
+  n=6: sigma_n = 0.06246925357122498  (a_n = 3.99803222856; sigma_n - c* = 9.28479e-15); itinerary of a_n matches theta^n(01^inf) for 200 digits
+  n=7: sigma_n = 0.0624692535712157  (a_n = 3.99803222856; sigma_n - c* = 1.40041e-24); itinerary of a_n matches theta^n(01^inf) for 200 digits
+  n=8: sigma_n = 0.0624692535712157  (a_n = 3.99803222856; sigma_n - c* = 3.18924e-44); itinerary of a_n matches theta^n(01^inf) for 200 digits

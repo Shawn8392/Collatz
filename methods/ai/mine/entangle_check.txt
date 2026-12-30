@@ -1,0 +1,32 @@
+# Calibration: OPEN statements (expected entangled; frontier.md values per T-step: 0.703, 0.694, 0.359, 0.321, 0.1436)
+YAH 4.11 avoid 1 mod 8 [open]                                  k= 3 conv=C |F|=    1 SCCs=   1  ENTANGLED (h+>0)                         h+=0.7029
+YAH 4.12 avoid 5 mod 8 [open]                                  k= 3 conv=C |F|=    1 SCCs=   2  ENTANGLED (h+>0)                         h+=0.6942
+YAH 4.13 avoid 7 mod 8 [open]                                  k= 3 conv=C |F|=    1 SCCs=   1  ENTANGLED (h+>0)                         h+=0.3592
+YAH 4.14 avoid 5,7 mod 8 [open]                                k= 3 conv=C |F|=    2 SCCs=   2  ENTANGLED (h+>0)                         h+=0.3209
+test (a) as labelled in BRIEF: T avoids 4,7,13 mod 16          k= 4 conv=T |F|=    3 SCCs=   2  ENTANGLED (h+>0)                         h+=0.3256
+test (a) C-convention: C avoids 4,7,13 mod 16                  k= 4 conv=C |F|=    4 SCCs=   2  ENTANGLED (h+>0)                         h+=0.1436
+test (a) same, T-form: T avoids 1,4,7,13 mod 16                k= 4 conv=T |F|=    4 SCCs=   2  ENTANGLED (h+>0)                         h+=0.1436
+SAT toy: avoid 1,7,13 mod 16 (all odd, T=C)                    k= 4 conv=T |F|=    3 SCCs=   2  ENTANGLED (h+>0)                         h+=0.1566
+# Calibration: PROVED by YAH (expected not entangled)
+YAH 4.9 avoid 0 mod 4 [proved]                                 k= 2 conv=C |F|=    2 SCCs=   1  h+=0: growing SCCs are single cycles     h+=0.0000
+YAH 4.9 avoid 1 mod 4 [proved]                                 k= 2 conv=C |F|=    1 SCCs=   2  h+=0: growing SCCs are single cycles     h+=0.0000
+YAH 4.9 avoid 2 mod 4 [proved]                                 k= 2 conv=C |F|=    2 SCCs=   1  no growing SCC                           h+=0.0000
+YAH 4.9 avoid 3 mod 4 [proved]                                 k= 2 conv=C |F|=    1 SCCs=   1  no growing SCC                           h+=0.0000
+YAH 4.10 avoid 2 mod 8 [proved]                                k= 3 conv=C |F|=    2 SCCs=   2  h+=0: growing SCCs are single cycles     h+=0.0000
+YAH 4.10 avoid 3 mod 8 [proved]                                k= 3 conv=C |F|=    1 SCCs=   2  h+=0: growing SCCs are single cycles     h+=0.0000
+YAH 4.10 avoid 4 mod 8 [proved]                                k= 3 conv=C |F|=    2 SCCs=   2  h+=0: growing SCCs are single cycles     h+=0.0000
+YAH 4.10 avoid 6 mod 8 [proved]                                k= 3 conv=C |F|=    2 SCCs=   1  no growing SCC                           h+=0.0000
+YAH avoid 1,5 mod 8 [proved]                                   k= 3 conv=C |F|=    2 SCCs=   2  h+=0: growing SCCs are single cycles     h+=0.0000
+YAH avoid 1,7 mod 8 [proved]                                   k= 3 conv=C |F|=    2 SCCs=   1  no growing SCC                           h+=0.0000
+# Nashida Part II Thm 8.2 (Lean-checked, T-orbits): expected not entangled if the frontier holds
+411a: 1 mod 8 or 15 mod 64                                     k= 6 conv=T |F|=    9 SCCs=   2  h+=0: growing SCCs are single cycles     h+=0.0000
+411b: 1 mod 8 or 60 mod 64                                     k= 6 conv=T |F|=    9 SCCs=   2  h+=0: growing SCCs are single cycles     h+=0.0000
+412a: 5 mod 8 or 9 mod 16                                      k= 4 conv=T |F|=    3 SCCs=   3  h+=0: growing SCCs are single cycles     h+=0.0000
+412b: 5 mod 8 or 11 mod 16                                     k= 4 conv=T |F|=    3 SCCs=   3  h+=0: growing SCCs are single cycles     h+=0.0000
+413: 7 mod 8 or 4089 mod 4096                                  k=12 conv=T |F|=  513 SCCs=   1  no growing SCC                           h+=0.0000
+414a: 5,7 mod 8 or 4089 mod 2^14                               k=14 conv=T |F|= 4097 SCCs=   3  h+=0: growing SCCs are single cycles     h+=0.0000
+414b: 5,7 mod 8 or 10913 mod 2^14                              k=14 conv=T |F|= 4097 SCCs=   3  h+=0: growing SCCs are single cycles     h+=0.0000
+# fourier_wren (rStation paper 32) "closure-new" certified sets, C-trajectories
+avoid 9,15 mod 16                                              k= 4 conv=C |F|=    2 SCCs=   1  no growing SCC                           h+=0.0000
+avoid 11,15 mod 16                                             k= 4 conv=C |F|=    2 SCCs=   1  no growing SCC                           h+=0.0000
+avoid 27,28 mod 32                                             k= 5 conv=C |F|=    3 SCCs=   2  h+=0: growing SCCs are single cycles     h+=0.0000

@@ -1,0 +1,230 @@
+Rewriting system (reversed):
+  da |-> d
+  dbbaa |-> dbabe
+  dbbba |-> dbbaf
+  dbbab |-> dbaag
+  dbbbb |-> dbbbg
+  ea ->= ae
+  fa ->= be
+  ga ->= af
+  eb ->= bf
+  fb ->= ag
+  gb ->= bg
+  ec ->= bc
+  fc ->= aac
+  gc ->= bac
+CNF: 8387 variables, 88669 clauses (0.066 s)
+Timeout: None
+Workers: 1
+SAT (Attempt 1, 0.090 s)
+
+Natural: dimension 2, input width 12, result width 12
+[a]: /     \       /  \
+     \ 1  1/ x  +  \ 1/
+
+[b]: / 1  1\       /  \
+     \     / x  +  \  /
+
+[c]: /     \       /  \
+     \     / x  +  \  /
+
+[d]: /    1\       /  \
+     \     / x  +  \  /
+
+[e]: / 3   \       / 2\
+     \    3/ x  +  \  /
+
+[f]: /    3\       /  \
+     \ 3   / x  +  \ 2/
+
+[g]: / 3   \       / 1\
+     \    3/ x  +  \  /
+
+[da]  >  [d]:        / 1  1\       / 1\         /    1\       /  \
+                     \     / x  +  \  /    >    \     / x  +  \  /
+
+[dbbaa]  >= [dbabe]: /     \       /  \         /     \       /  \
+                     \     / x  +  \  /    >=   \     / x  +  \  /
+
+[dbbba]  >= [dbbaf]: /     \       /  \         /     \       /  \
+                     \     / x  +  \  /    >=   \     / x  +  \  /
+
+[dbbab]  >= [dbaag]: /     \       /  \         /     \       /  \
+                     \     / x  +  \  /    >=   \     / x  +  \  /
+
+[dbbbb]  >= [dbbbg]: /     \       /  \         /     \       /  \
+                     \     / x  +  \  /    >=   \     / x  +  \  /
+
+[ea]  >  [ae]:       /     \       / 2\         /     \       /  \
+                     \ 3  3/ x  +  \ 3/    >    \ 3  3/ x  +  \ 3/
+
+[fa]  >  [be]:       / 3  3\       / 3\         / 3  3\       / 2\
+                     \     / x  +  \ 2/    >    \     / x  +  \  /
+
+[ga]  >  [af]:       /     \       / 1\         /     \       /  \
+                     \ 3  3/ x  +  \ 3/    >    \ 3  3/ x  +  \ 3/
+
+[eb]  >= [bf]:       / 3  3\       / 2\         / 3  3\       / 2\
+                     \     / x  +  \  /    >=   \     / x  +  \  /
+
+[fb]  >= [ag]:       /     \       /  \         /     \       /  \
+                     \ 3  3/ x  +  \ 2/    >=   \ 3  3/ x  +  \ 2/
+
+[gb]  >= [bg]:       / 3  3\       / 1\         / 3  3\       / 1\
+                     \     / x  +  \  /    >=   \     / x  +  \  /
+
+[ec]  >  [bc]:       /     \       / 2\         /     \       /  \
+                     \     / x  +  \  /    >    \     / x  +  \  /
+
+[fc]  >= [aac]:      /     \       /  \         /     \       /  \
+                     \     / x  +  \ 2/    >=   \     / x  +  \ 2/
+
+[gc]  >= [bac]:      /     \       / 1\         /     \       / 1\
+                     \     / x  +  \  /    >=   \     / x  +  \  /
+
+Relatively top-terminating rules:
+  da -> d
+
+Remaining strict rules:
+  dbbaa |-> dbabe
+  dbbba |-> dbbaf
+  dbbab |-> dbaag
+  dbbbb |-> dbbbg
+CNF: 8166 variables, 86167 clauses (0.092 s)
+Timeout: None
+Workers: 1
+SAT (Attempt 1, 0.043 s)
+
+Natural: dimension 2, input width 12, result width 12
+[a]: /     \       /  \
+     \     / x  +  \  /
+
+[b]: /     \       / 1\
+     \ 1   / x  +  \  /
+
+[c]: /     \       /  \
+     \     / x  +  \  /
+
+[d]: /    1\       /  \
+     \     / x  +  \  /
+
+[e]: /     \       / 1\
+     \ 1   / x  +  \  /
+
+[f]: /     \       / 1\
+     \     / x  +  \ 1/
+
+[g]: /     \       / 1\
+     \ 1   / x  +  \  /
+
+[dbbaa]  >  [dbabe]: /     \       / 1\         /     \       /  \
+                     \     / x  +  \  /    >    \     / x  +  \  /
+
+[dbbba]  >= [dbbaf]: /     \       / 1\         /     \       / 1\
+                     \     / x  +  \  /    >=   \     / x  +  \  /
+
+[dbbab]  >  [dbaag]: /     \       / 1\         /     \       /  \
+                     \     / x  +  \  /    >    \     / x  +  \  /
+
+[dbbbb]  >= [dbbbg]: /     \       / 1\         /     \       / 1\
+                     \     / x  +  \  /    >=   \     / x  +  \  /
+
+[ea]  >  [ae]:       /     \       / 1\         /     \       /  \
+                     \     / x  +  \  /    >    \     / x  +  \  /
+
+[fa]  >= [be]:       /     \       / 1\         /     \       / 1\
+                     \     / x  +  \ 1/    >=   \     / x  +  \ 1/
+
+[ga]  >  [af]:       /     \       / 1\         /     \       /  \
+                     \     / x  +  \  /    >    \     / x  +  \  /
+
+[eb]  >= [bf]:       /     \       / 1\         /     \       / 1\
+                     \     / x  +  \ 1/    >=   \     / x  +  \ 1/
+
+[fb]  >  [ag]:       /     \       / 1\         /     \       /  \
+                     \     / x  +  \ 1/    >    \     / x  +  \  /
+
+[gb]  >= [bg]:       /     \       / 1\         /     \       / 1\
+                     \     / x  +  \ 1/    >=   \     / x  +  \ 1/
+
+[ec]  >= [bc]:       /     \       / 1\         /     \       / 1\
+                     \     / x  +  \  /    >=   \     / x  +  \  /
+
+[fc]  >  [aac]:      /     \       / 1\         /     \       /  \
+                     \     / x  +  \ 1/    >    \     / x  +  \  /
+
+[gc]  >= [bac]:      /     \       / 1\         /     \       / 1\
+                     \     / x  +  \  /    >=   \     / x  +  \  /
+
+Relatively top-terminating rules:
+  dbbaa -> dbabe
+  dbbab -> dbaag
+
+Remaining strict rules:
+  dbbba |-> dbbaf
+  dbbbb |-> dbbbg
+CNF: 6624 variables, 69043 clauses (0.093 s)
+Timeout: None
+Workers: 1
+SAT (Attempt 1, 0.479 s)
+
+Natural: dimension 2, input width 12, result width 12
+[a]: / 1   \       /  \
+     \     / x  +  \  /
+
+[b]: / 1   \       / 1\
+     \    1/ x  +  \ 1/
+
+[c]: /     \       / 1\
+     \     / x  +  \ 1/
+
+[d]: /    1\       /  \
+     \     / x  +  \  /
+
+[e]: / 2   \       /  \
+     \ 2   / x  +  \  /
+
+[f]: / 2   \       / 1\
+     \ 2   / x  +  \ 1/
+
+[g]: / 2   \       / 1\
+     \    1/ x  +  \  /
+
+[dbbba]  >  [dbbaf]: /     \       / 3\         /     \       / 2\
+                     \     / x  +  \  /    >    \     / x  +  \  /
+
+[dbbbb]  >  [dbbbg]: /    1\       / 4\         /    1\       / 3\
+                     \     / x  +  \  /    >    \     / x  +  \  /
+
+[ea]  >= [ae]:       / 2   \       /  \         / 2   \       /  \
+                     \ 2   / x  +  \  /    >=   \     / x  +  \  /
+
+[fa]  >= [be]:       / 2   \       / 1\         / 2   \       / 1\
+                     \ 2   / x  +  \ 1/    >=   \ 2   / x  +  \ 1/
+
+[ga]  >= [af]:       / 2   \       / 1\         / 2   \       / 1\
+                     \     / x  +  \  /    >=   \     / x  +  \  /
+
+[eb]  >= [bf]:       / 2   \       / 2\         / 2   \       / 2\
+                     \ 2   / x  +  \ 2/    >=   \ 2   / x  +  \ 2/
+
+[fb]  >  [ag]:       / 2   \       / 3\         / 2   \       / 1\
+                     \ 2   / x  +  \ 3/    >    \     / x  +  \  /
+
+[gb]  >  [bg]:       / 2   \       / 3\         / 2   \       / 2\
+                     \    1/ x  +  \ 1/    >    \    1/ x  +  \ 1/
+
+[ec]  >= [bc]:       /     \       / 2\         /     \       / 2\
+                     \     / x  +  \ 2/    >=   \     / x  +  \ 2/
+
+[fc]  >  [aac]:      /     \       / 3\         /     \       / 1\
+                     \     / x  +  \ 3/    >    \     / x  +  \  /
+
+[gc]  >  [bac]:      /     \       / 3\         /     \       / 2\
+                     \     / x  +  \ 1/    >    \     / x  +  \ 1/
+
+Relatively top-terminating rules:
+  dbbba -> dbbaf
+  dbbbb -> dbbbg
+
+QED

@@ -1,0 +1,38 @@
+=== Ta_llm generation 0: 12 candidates (0 llm, 0 gp, 12 seed)
+  [seed] score  0.7360 small 0.411765 deep 0.9256 bits   0.8 proved False  seed_neglog                              [{"L0": -1}]
+  [seed] score  0.4667 small 0.474474 deep 0.4616 bits   0.0 proved False  seed_ds6                                 [{"ds_0_6": 1}]
+  [seed] score  0.4402 small 0.823529 deep 0.0977 bits   2.5 proved False  seed_L0L1                                [{"L0": 1, "L1": 1}]
+  [seed] score  0.3761 small 0.408680 deep 0.3543 bits   0.0 proved False  seed_ds3                                 [{"ds_0_3": 1}]
+  [seed] score  0.3407 small 0.193657 deep 0.4387 bits   0.0 proved False  seed_ds2                                 [{"ds_0_2": 1}]
+  [seed] score  0.3066 small 0.588235 deep 0.0744 bits   1.3 proved False  seed_log                                 [{"L0": 1}]
+  [seed] score  0.3066 small 0.588235 deep 0.0744 bits   1.3 proved False  seed_log_v2                              [{"L0": 1, "v2_0_1_0": 0.1}]
+  [seed] score  0.2801 small 0.588800 deep 0.0744 bits   0.0 proved False  seed_log_v3                              [{"L0": 1, "v3_0_1_0": 0.1}]
+  [seed] score  0.2799 small 0.588235 deep 0.0744 bits  -0.0 proved False  seed_v2                                  [{"v2_0_1_0": 1}]
+  [seed] score  0.2736 small 0.529412 deep 0.0653 bits   1.1 proved False  seed_L1                                  [{"L1": 1}]
+  [seed] score  0.1698 small 0.353773 deep 0.0472 bits   0.0 proved False  seed_nd3                                 [{"nd_0_3": 1}]
+  [seed] score  0.1162 small 0.235294 deep 0.0233 bits   0.4 proved False  seed_lex_v2_log                          [{"v2_0_1_0": -1}, {"L0": 1}]
+  elite: seed_neglog 0.7360 | seed_ds6 0.4667 | seed_L0L1 0.4402 | seed_ds3 0.3761 | seed_ds2 0.3407 | seed_log 0.3066
+  best sym: {"proved_frac": 0.4117647058823529, "n_unres": 0, "unres": [], "n_failed": 10, "failed": [[30, 5], [28, 5], [12, 5], [10, 5], [24, 5], [22, 5]], "nclass": 40}
+  best failures (small): {"nfail": 625000, "frac": 0.5882352941176471, "mod8": [[6, 187500, 1.0], [0, 187500, 1.0], [4, 125000, 1.0], [2, 125000, 1.0]], "mod64": [[62, 31250, 1.0], [60, 31250, 1.0], [56, 31250, 1.0], [54, 31250, 1.0]], "mod9": {"0": 69444, "1": 69445, "2": 69445, "3": 69445, "4": 69444, "5": 69443, "6": 69446, "7": 69445, "8": 69443}, "v2(n+1)_hist": {"0": 20000}}
+  best failures (deep):  {"nfail": 1260, "frac": 0.0743801652892562, "mod8": [[6, 517, 1.0], [0, 445, 1.0], [4, 266, 1.0], [2, 32, 1.0]], "mod64": [[62, 268, 1.0], [60, 132, 1.0], [54, 125, 1.0], [6, 124, 1.0]], "mod9": {"0": 32, "1": 124, "2": 250, "3": 42, "4": 203, "5": 119, "6": 46, "7": 69, "8": 375}, "v2(n+1)_hist": {"0": 1260}}
+=== Ta_llm generation 1: 16 candidates (8 llm, 8 gp, 0 seed)
+  [llm ] score  0.9632 small 0.823528 deep 0.9695 bits   2.5 proved False  log + v2(n+1) (1-runs)                   [{"L0": 1, "v2_0_1_1": 0.7}]
+  [llm ] score  0.9382 small 0.764706 deep 0.9814 bits   2.1 proved False  phase(1-run) then log + v2(n+7)          [{"m_0_4_3": -1}, {"L0": 1, "v2_0_1_7": 0.06, "v2_0_1_1": 1}]
+  [llm ] score  0.8325 small 0.588234 deep 0.9509 bits   1.3 proved False  log + v2(n+7)/3*log2(9/8) + 0.3 odd + v2 [{"L0": 1, "v2_0_1_7": "log2(9/8)/3", "m_0_2_1": 0.3, "v2_0_1_1": 0.6}]
+  [gp  ] score  0.4667 small 0.474474 deep 0.4616 bits   0.0 proved False  gp(seed_ds6:cross)                       [{"ds_0_6": 1}]
+  [gp  ] score  0.4667 small 0.474474 deep 0.4616 bits   0.0 proved False  gp(seed_ds6:add)                         [{"ds_0_6": 1, "v3_2_1_0": -0.01}]
+  [llm ] score  0.4402 small 0.823529 deep 0.0977 bits   2.5 proved False  log + odd correction                     [{"L0": 1, "m_0_2_1": 0.8}]
+  [gp  ] score  0.4402 small 0.823529 deep 0.0977 bits   2.5 proved False  gp(seed_neglog:cross)                    [{"L0": 1, "L1": 1}]
+  [gp  ] score  0.4402 small 0.823529 deep 0.0977 bits   2.5 proved False  gp(seed_L0L1:add)                        [{"L0": 1, "L1": 1, "gate_0_4_3*v2_0_1_1": -0.1}]
+  [gp  ] score  0.4402 small 0.823529 deep 0.0977 bits   2.5 proved False  gp(seed_L0L1:cross)                      [{"L0": 1, "L1": 1}]
+  [llm ] score  0.4390 small 0.821690 deep 0.0976 bits   2.5 proved False  log + v2(n+7) + odd                      [{"L0": 1, "v2_0_1_7": 0.06, "m_0_2_1": 0.5}]
+  [llm ] score  0.4075 small 0.764706 deep 0.0969 bits   2.1 proved False  lookahead average + v2(n+7)              [{"L0": 0.5, "L1": 0.5, "v2_0_1_7": 0.06}]
+  [gp  ] score  0.3761 small 0.408680 deep 0.3543 bits   0.0 proved False  gp(seed_L0L1:cross)                      [{"ds_0_3": 1}]
+  [gp  ] score  0.3407 small 0.193657 deep 0.4387 bits   0.0 proved False  gp(seed_neglog:cross)                    [{"ds_0_2": 1}]
+  [llm ] score  0.3074 small 0.589151 deep 0.0750 bits   1.3 proved False  log + v2(n+7) (-5 cycle anticipation: 10 [{"L0": 1, "v2_0_1_7": "log2(9/8)/3"}]
+  [gp  ] score  0.2736 small 0.529412 deep 0.0653 bits   1.1 proved False  gp(seed_L0L1:del)                        [{"L1": 1}]
+  [llm ] score  0.2645 small 0.515165 deep 0.0645 bits   0.9 proved False  L3 + v2 at P^3 of n+7                    [{"L3": 1, "v2_3_1_7": 0.06}]
+  elite: log + v2(n+1) (1-runs) 0.9632 | phase(1-run) then log + v2(n+7 0.9382 | log + v2(n+7)/3*log2(9/8) + 0. 0.8325 | seed_neglog 0.7360 | seed_ds6 0.4667 | gp(seed_ds6:add) 0.4667
+  best sym: {"proved_frac": 0.8235294117647058, "n_unres": 1, "unres": [[16777214, 24, "undecided"]], "n_failed": 21, "failed": [[8388606, 24], [4194302, 23], [2097150, 22], [1048574, 21], [524286, 20], [262142, 19]], "nclass": 78}
+  best failures (small): {"nfail": 187501, "frac": 0.1764715294117647, "mod8": [[6, 187500, 1.0], [3, 1, 0.0]], "mod64": [[62, 31250, 1.0], [54, 31250, 1.0], [38, 31250, 1.0], [30, 31250, 1.0]], "mod9": {"0": 20834, "1": 20833, "2": 20833, "3": 20835, "4": 20834, "5": 20833, "6": 20833, "7": 20833, "8": 20833}, "v2(n+1)_hist": {"0": 19999, "2": 1}}
+  best failures (deep):  {"nfail": 517, "frac": 0.03051948051948052, "mod8": [[6, 517, 1.0]], "mod64": [[62, 268, 1.0], [54, 125, 1.0], [6, 124, 1.0]], "mod9": {"0": 13, "1": 48, "2": 137, "3": 11, "4": 17, "5": 59, "6": 18, "7": 28, "8": 186}, "v2(n+1)_hist": {"0": 517}}

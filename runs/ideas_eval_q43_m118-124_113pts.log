@@ -1,0 +1,8 @@
+M_2: 1339 points, N <= 2831830;  M_3: 113 points, N in [74, 3490]
+m = 118: base: none(E>=Lambda) sum/K  16.1760 ->  16.1760 (1 rd, x0 80.13, 0s) | plain: sum             sum/K   0.2566 ->   0.2566 (1 rd, x0 80.13, 0s) | joint: sum             sum/K   0.2566 ->   0.2566 (1 rd, x0 80.13, 0s)
+m = 119: base: none(E>=Lambda) sum/K  25.6383 ->  25.6383 (1 rd, x0 80.15, 0s) | plain: sum             sum/K   0.4067 ->   0.4067 (1 rd, x0 80.15, 0s) | joint: sum             sum/K   0.4067 ->   0.4067 (1 rd, x0 80.15, 0s)
+m = 120: base: none(E>=Lambda) sum/K  40.6357 ->  40.6357 (1 rd, x0 80.16, 0s) | plain: sum             sum/K   0.6446 ->   0.6446 (1 rd, x0 80.16, 0s) | joint: sum             sum/K   0.6446 ->   0.6446 (1 rd, x0 80.16, 0s)
+m = 121: base: none(E>=Lambda) sum/K  64.4061 ->  64.4061 (1 rd, x0 80.17, 0s) | plain: sum             sum/K   1.0217 ->   0.9376 (2 rd, x0 73.26, 0s) | joint: sum             sum/K   1.0217 ->   0.9374 (2 rd, x0 73.26, 1s)
+m = 122: base: none(E>=Lambda) sum/K 102.0813 -> 102.0813 (1 rd, x0 80.18, 0s) | plain: none(E>=Lambda) sum/K   1.6193 ->   1.6193 (1 rd, x0 80.18, 0s) | joint: none(E>=Lambda) sum/K   1.6193 ->   1.6193 (1 rd, x0 80.18, 1s)
+m = 123: base: none(E>=Lambda) sum/K 161.7950 -> 161.7950 (1 rd, x0 80.19, 0s) | plain: none(E>=Lambda) sum/K   2.5666 ->   2.5666 (1 rd, x0 80.19, 0s) | joint: none(E>=Lambda) sum/K   2.5665 ->   2.5665 (1 rd, x0 80.19, 1s)
+m = 124: base: none(E>=Lambda) sum/K 256.4390 -> 256.4390 (1 rd, x0 80.21, 0s) | plain: none(E>=Lambda) sum/K   4.0679 ->   4.0679 (1 rd, x0 80.21, 0s) | joint: none(E>=Lambda) sum/K   4.0679 ->   4.0679 (1 rd, x0 80.21, 1s)

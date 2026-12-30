@@ -1,0 +1,9 @@
+Cross-check of the 9 points added for m = 111-113 (N = 1,122,799 .. 2,831,830) with the independent engine indepM.
+Values: all 9 agree with two_rise_extra.json (runs/audit_points.log for 1122799, 1128983, 1257043;
+runs/audit_points_g1.log, _g2.log, _g3.log for the other 6).
+Witnesses: the "witness FAILED ... DISAGREE" lines in the _g*.log files came from running audit_points.py from
+/home/user/audit_build/ instead of /home/user/audit_build/src/, so the witness checker was not found. All 9
+witness files were re-checked by hand with proof/audit/check_witness.py (Dec 23 23:3x and Dec 24 01:17 UTC): all OK.
+  1122799 1122816 AGREE | 1128983 1128999 AGREE | 1257043 1257062 AGREE | 1264391 1264409 AGREE
+  1779602 1779620 AGREE | 1787366 1787385 AGREE | 1787367 1787389 AGREE | 1999090 1999111 AGREE
+  2831830 2831852 AGREE

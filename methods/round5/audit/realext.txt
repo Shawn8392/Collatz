@@ -1,0 +1,25 @@
+== (1) multipliers q^a/2^L of integer cycles (|n|<=2000)
+  3x+1 cycle min   -136  L= 11 a=  7  multiplier 1.06787  REPELLING
+  3x+1 cycle min    -10  L=  3 a=  2  multiplier 1.12500  REPELLING
+  3x+1 cycle min     -1  L=  1 a=  1  multiplier 1.50000  REPELLING
+  3x+1 cycle min      1  L=  2 a=  1  multiplier 0.75000  attracting
+  5x+1 cycle min     -2  L=  2 a=  1  multiplier 1.25000  REPELLING
+  5x+1 cycle min      1  L=  5 a=  2  multiplier 0.78125  attracting
+  5x+1 cycle min     13  L=  7 a=  3  multiplier 0.97656  attracting
+  5x+1 cycle min     17  L=  7 a=  3  multiplier 0.97656  attracting
+  3x-1 cycle min     -2  L=  2 a=  1  multiplier 0.75000  attracting
+  3x-1 cycle min      1  L=  1 a=  1  multiplier 1.50000  REPELLING
+  3x-1 cycle min      5  L=  3 a=  2  multiplier 1.12500  REPELLING
+  3x-1 cycle min     17  L= 11 a=  7  multiplier 1.06787  REPELLING
+
+== (2) fates of critical points c_n, n = 3..400
+  3x+1 attractors: A1 = ['1.0', '2.0']  A2 = ['1.1925319', '2.1386563']
+    |c_n - n|*|n| ranges over [0.0908, 0.3036]
+  3x+1 positive: fates {'A2': 2, 'A1': 396} | c_n shadows n's integer orbit all the way: 387 of 398
+   5:1-cycle ['1.0', '3.0', '8.0', '4.0', '2.0']
+   5:13-cycle ['104.0', '52.0', '26.0', '13.0', '33.0', '83.0', '208.0']
+   5:17-cycle ['27.0', '68.0', '34.0', '17.0', '43.0', '108.0', '54.0']
+    |c_n - n|*|n| ranges over [0.0479, 0.2531]
+  5x+1 positive: fates {'escape': 350, '5:1-cycle': 31, '5:17-cycle': 9, '5:13-cycle': 8} | shadow all the way: 47 of 398
+    |c_n - n|*|n| ranges over [0.1014, 0.3486]
+  3x+1 negative side: fates {'neg-int-cycles': 65, 'visits neg-int-cycles then leaves': 118, 'other': 151, 'zero': 64} | shadow: 248 of 398

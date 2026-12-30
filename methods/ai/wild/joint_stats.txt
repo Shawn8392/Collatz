@@ -1,0 +1,29 @@
+(A) real orbits: 60 random 3000-bit n, values while x > 2^300 (descending phase, typical = MME statistics)
+  real orbits (descending phase)                             n= 778224 odd density 0.4996; x mod 3 = (0,1,2): [0.0, 0.3337, 0.6663]; Bernoulli(0.500) prediction P(=2 mod 3) = 1/(2-p) = 0.6665; I(x mod 8 [future]; x mod 9 [past]) = 0.00007 (shuffled 0.00006)
+(B) genuine integer segments n = r_w following model growing words (K = 12000 steps each)
+  Bernoulli(0.65) words [follows word: OK]                   n=  11799 odd density 0.6484; x mod 3 = (0,1,2): [0.0, 0.2582, 0.7418]; Bernoulli(0.648) prediction P(=2 mod 3) = 1/(2-p) = 0.7399; I(x mod 8 [future]; x mod 9 [past]) = 0.00200 (shuffled 0.00227)
+     2-adic model + IFS 3-adic coordinate                    x mod 3 = [0.0, 0.2582, 0.7418] (identical by the exact identity)
+  full Collatz h+ measure (E[g] >= 0.01) [follows word: OK]  n=  11799 odd density 0.6291; x mod 3 = (0,1,2): [0.0, 0.2705, 0.7295]; Bernoulli(0.629) prediction P(=2 mod 3) = 1/(2-p) = 0.7295; I(x mod 8 [future]; x mod 9 [past]) = 0.00148 (shuffled 0.00345)
+     2-adic model + IFS 3-adic coordinate                    x mod 3 = [0.0, 0.2705, 0.7295] (identical by the exact identity)
+  YAH 4.14 h+ measure [follows word: OK]                     n=  11799 odd density 0.6372; x mod 3 = (0,1,2): [0.0, 0.3627, 0.6373]; Bernoulli(0.637) prediction P(=2 mod 3) = 1/(2-p) = 0.7338; I(x mod 8 [future]; x mod 9 [past]) = 0.99260 (shuffled 0.00138)
+     2-adic model + IFS 3-adic coordinate                    x mod 3 = [0.0, 0.3627, 0.6373] (identical by the exact identity)
+  test (a) {4,7,13} mod 16 h+ measure [follows word: OK]     n=  11799 odd density 0.6377; x mod 3 = (0,1,2): [0.0, 0.3388, 0.6612]; Bernoulli(0.638) prediction P(=2 mod 3) = 1/(2-p) = 0.7340; I(x mod 8 [future]; x mod 9 [past]) = 1.41565 (shuffled 0.00166)
+     2-adic model + IFS 3-adic coordinate                    x mod 3 = [0.0, 0.3388, 0.6612] (identical by the exact identity)
+  test (b) {101,100} h+ measure [follows word: OK]           n=  11799 odd density 0.6353; x mod 3 = (0,1,2): [0.0, 0.3333, 0.6667]; Bernoulli(0.635) prediction P(=2 mod 3) = 1/(2-p) = 0.7328; I(x mod 8 [future]; x mod 9 [past]) = 1.58496 (shuffled 0.00075)
+     2-adic model + IFS 3-adic coordinate                    x mod 3 = [0.0, 0.3333, 0.6667] (identical by the exact identity)
+(C) ensemble of all x in [2^(L-1), 2^L), L = 20: I(future word of length Hf ; x mod 3^s) -- integrality couples
+    2-adic future and 3-adic past only once Hf + s*log2(3) approaches the bit length L
+   Hf= 4: s=1: 0.0000/1.585  s=2: 0.0000/3.170  s=3: 0.0000/4.755
+   Hf= 8: s=1: 0.0000/1.585  s=2: 0.0000/3.170  s=3: 0.0000/4.755
+   Hf=12: s=1: 0.0001/1.585  s=2: 0.0006/3.170  s=3: 0.0064/4.755
+   Hf=14: s=1: 0.0014/1.585  s=2: 0.0143/3.170  s=3: 0.0674/4.755
+   Hf=16: s=1: 0.0237/1.585  s=2: 0.1699/3.170  s=3: 1.7549/4.755
+   Hf=17: s=1: 0.0850/1.585  s=2: 1.1699/3.170  s=3: 2.7549/4.755
+   Hf=18: s=1: 0.5850/1.585  s=2: 2.1699/3.170  s=3: 3.7549/4.755
+   Hf=19: s=1: 1.5850/1.585  s=2: 3.1699/3.170  s=3: 4.7549/4.755
+   Hf=20: s=1: 1.5850/1.585  s=2: 3.1699/3.170  s=3: 4.7549/4.755
+   Hf=21: s=1: 1.5850/1.585  s=2: 3.1699/3.170  s=3: 4.7549/4.755
+   Hf=22: s=1: 1.5850/1.585  s=2: 3.1699/3.170  s=3: 4.7549/4.755
+   Hf=24: s=1: 1.5850/1.585  s=2: 3.1699/3.170  s=3: 4.7549/4.755
+   Hf=26: s=1: 1.5850/1.585  s=2: 3.1699/3.170  s=3: 4.7549/4.755
+   Hf=30: s=1: 1.5850/1.585  s=2: 3.1699/3.170  s=3: 4.7549/4.755

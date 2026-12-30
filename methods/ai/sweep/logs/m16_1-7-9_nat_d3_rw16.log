@@ -1,0 +1,122 @@
+Rewriting system (reversed):
+  da |-> d
+  dbbaa |-> dbabe
+  dbaba |-> daaaf
+  dbbab |-> dbaag
+  dbabb |-> daabg
+  dbbbb |-> dbbbg
+  ea ->= ae
+  fa ->= be
+  ga ->= af
+  eb ->= bf
+  fb ->= ag
+  gb ->= bg
+  ec ->= bc
+  fc ->= aac
+  gc ->= bac
+CNF: 40011 variables, 522787 clauses (1.038 s)
+Timeout: None
+Workers: 1
+SAT (Attempt 1, 15.081 s)
+
+Natural: dimension 3, input width 16, result width 16
+[a]: / 1      \       /  \
+     |        | x  +  |  |
+     \    1   /       \  /
+
+[b]: /       1\       /  \
+     |        | x  +  | 1|
+     \        /       \ 1/
+
+[c]: /        \       /  \
+     |        | x  +  |  |
+     \        /       \  /
+
+[d]: / 1      \       /  \
+     |        | x  +  |  |
+     \        /       \  /
+
+[e]: /        \       / 1\
+     |        | x  +  | 1|
+     \        /       \ 1/
+
+[f]: /        \       / 1\
+     |        | x  +  | 1|
+     \        /       \ 1/
+
+[g]: /        \       / 1\
+     |        | x  +  | 1|
+     \        /       \ 1/
+
+[da]  >= [d]:        / 1      \       /  \         / 1      \       /  \
+                     |        | x  +  |  |    >=   |        | x  +  |  |
+                     \        /       \  /         \        /       \  /
+
+[dbbaa]  >= [dbabe]: /        \       / 1\         /        \       / 1\
+                     |        | x  +  |  |    >=   |        | x  +  |  |
+                     \        /       \  /         \        /       \  /
+
+[dbaba]  >= [daaaf]: /        \       / 1\         /        \       / 1\
+                     |        | x  +  |  |    >=   |        | x  +  |  |
+                     \        /       \  /         \        /       \  /
+
+[dbbab]  >  [dbaag]: /        \       / 1\         /        \       /  \
+                     |        | x  +  |  |    >    |        | x  +  |  |
+                     \        /       \  /         \        /       \  /
+
+[dbabb]  >= [daabg]: /        \       / 1\         /        \       / 1\
+                     |        | x  +  |  |    >=   |        | x  +  |  |
+                     \        /       \  /         \        /       \  /
+
+[dbbbb]  >= [dbbbg]: /        \       / 1\         /        \       / 1\
+                     |        | x  +  |  |    >=   |        | x  +  |  |
+                     \        /       \  /         \        /       \  /
+
+[ea]  >= [ae]:       /        \       / 1\         /        \       / 1\
+                     |        | x  +  | 1|    >=   |        | x  +  |  |
+                     \        /       \ 1/         \        /       \ 1/
+
+[fa]  >= [be]:       /        \       / 1\         /        \       / 1\
+                     |        | x  +  | 1|    >=   |        | x  +  | 1|
+                     \        /       \ 1/         \        /       \ 1/
+
+[ga]  >= [af]:       /        \       / 1\         /        \       / 1\
+                     |        | x  +  | 1|    >=   |        | x  +  |  |
+                     \        /       \ 1/         \        /       \ 1/
+
+[eb]  >= [bf]:       /        \       / 1\         /        \       / 1\
+                     |        | x  +  | 1|    >=   |        | x  +  | 1|
+                     \        /       \ 1/         \        /       \ 1/
+
+[fb]  >= [ag]:       /        \       / 1\         /        \       / 1\
+                     |        | x  +  | 1|    >=   |        | x  +  |  |
+                     \        /       \ 1/         \        /       \ 1/
+
+[gb]  >= [bg]:       /        \       / 1\         /        \       / 1\
+                     |        | x  +  | 1|    >=   |        | x  +  | 1|
+                     \        /       \ 1/         \        /       \ 1/
+
+[ec]  >  [bc]:       /        \       / 1\         /        \       /  \
+                     |        | x  +  | 1|    >    |        | x  +  | 1|
+                     \        /       \ 1/         \        /       \ 1/
+
+[fc]  >  [aac]:      /        \       / 1\         /        \       /  \
+                     |        | x  +  | 1|    >    |        | x  +  |  |
+                     \        /       \ 1/         \        /       \  /
+
+[gc]  >  [bac]:      /        \       / 1\         /        \       /  \
+                     |        | x  +  | 1|    >    |        | x  +  | 1|
+                     \        /       \ 1/         \        /       \ 1/
+
+Relatively top-terminating rules:
+  dbbab -> dbaag
+
+Remaining strict rules:
+  da |-> d
+  dbbaa |-> dbabe
+  dbaba |-> daaaf
+  dbabb |-> daabg
+  dbbbb |-> dbbbg
+CNF: 37175 variables, 484629 clauses (0.851 s)
+Timeout: None
+Workers: 1

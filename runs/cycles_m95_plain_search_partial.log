@@ -1,0 +1,13 @@
+self-checks: PASS (next_min vs T, Lemmas 8 and 20, parity tree residues, search = brute force)
+
+X0 = 2^71 - 1; candidates come from the exact check in hercher_bootstrap.py
+m = 95: 4 cycle size(s) survive [H] below U(95)
+  K = 822,528,875,493,594,385,024 (4.000 q43): eta = 5.1364e-22, n_0 < 3.0113e+21 = 2^71.35 (Thm 21 with m2 = 94)
+    targets x(n_J) >= 75.9, 120.4, 190.8, 302.4, 479.3, 759.6
+    10,757 tree nodes, 10,337 n_0 followed, survivors 0, undecided 0 -> RULED OUT (0.1 s)
+  K = 616,896,656,620,195,788,768 (3.000 q43): eta = 3.8523e-22, n_0 < 7.4901e+21 = 2^72.67 (Thm 21 with m2 = 93)
+    targets x(n_J) >= 57.0, 90.3, 143.1, 226.8, 359.4, 569.7
+    440,118 tree nodes, 931,195 n_0 followed, survivors 0, undecided 0 -> RULED OUT (2.2 s)
+  K = 411,264,437,746,797,192,512 (2.000 q43): eta = 2.5682e-22, n_0 < 1.6853e+22 = 2^73.84 (Thm 21 with m2 = 92)
+    targets x(n_J) >= 38.0, 60.2, 95.4, 151.2, 239.6, 379.8
+    16,471,870 tree nodes, 62,158,542 n_0 followed, survivors 0, undecided 0 -> RULED OUT (142.5 s)

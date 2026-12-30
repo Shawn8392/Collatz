@@ -1,0 +1,6 @@
+[
+ {"name": "wild: ternary digit-sum deviation (Mahler-type 3-adic/real mixing)", "comps": [{"L0": 1, "run_0": "log2(9/8)", "ds_0_3": 0.01, "nd_0_3": -0.01}, {"run_0": 1}]},
+ {"name": "wild: binary popcount deviation", "comps": [{"L0": 1, "run_0": "log2(9/8)", "ds_0_2": 0.01, "L0": 0.995}, {"run_0": 1}]},
+ {"name": "wild: base-6 digit sum + Lend", "comps": [{"L0": 1, "run_0": "log2(9/8)", "ds_0_6": 0.005}, {"run_0": 1}]},
+ {"name": "wild: 3-adic valuation of u+12 (100-step resets v3)", "comps": [{"L0": 1, "run_0": "log2(9/8)", "v3_0_1_12": -0.02}, {"run_0": 1}]}
+]

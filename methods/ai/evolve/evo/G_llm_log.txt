@@ -1,0 +1,155 @@
+=== G_llm generation 0: 12 candidates (0 llm, 0 gp, 12 seed)
+  [seed] score  1.2479 small 0.999992 deep 0.9688 bits  16.0 proved False  seed_log_v2                              [{"L0": 1, "v2_0_1_0": 0.1}]
+  [seed] score  0.6841 small 0.500000 deep 0.7791 bits   1.0 proved False  seed_neglog                              [{"L0": -1}]
+  [seed] score  0.6674 small 0.500000 deep 0.7791 bits  -0.0 proved False  seed_v2                                  [{"v2_0_1_0": 1}]
+  [seed] score  0.5947 small 0.736544 deep 0.5001 bits   0.0 proved False  seed_ds6                                 [{"ds_0_6": 1}]
+  [seed] score  0.5458 small 0.750000 deep 0.3541 bits   2.0 proved False  seed_L0L1                                [{"L0": 1, "L1": 1}]
+  [seed] score  0.5384 small 0.597128 deep 0.4992 bits   0.0 proved False  seed_ds3                                 [{"ds_0_3": 1}]
+  [seed] score  0.4281 small 0.411152 deep 0.4394 bits   0.0 proved False  seed_ds2                                 [{"ds_0_2": 1}]
+  [seed] score  0.3504 small 0.500000 deep 0.2229 bits   1.0 proved False  seed_L1                                  [{"L1": 1}]
+  [seed] score  0.3492 small 0.500000 deep 0.2209 bits   1.0 proved False  seed_log                                 [{"L0": 1}]
+  [seed] score  0.3492 small 0.500000 deep 0.2209 bits   1.0 proved False  seed_lex_v2_log                          [{"v2_0_1_0": -1}, {"L0": 1}]
+  [seed] score  0.3326 small 0.500000 deep 0.2209 bits   0.0 proved False  seed_log_v3                              [{"L0": 1, "v3_0_1_0": 0.1}]
+  [seed] score  0.2913 small 0.433544 deep 0.1965 bits   0.0 proved False  seed_nd3                                 [{"nd_0_3": 1}]
+  elite: seed_log_v2 1.2479 | seed_neglog 0.6841 | seed_v2 0.6674 | seed_ds6 0.5947 | seed_L0L1 0.5458 | seed_ds3 0.5384
+  best sym: {"proved_frac": 0.9999847412109375, "n_unres": 1, "unres": [[1073741812, 30, "undecided"]], "n_failed": 10, "failed": [[536870900, 30], [268435444, 29], [134217716, 28], [67108852, 27], [33554420, 26], [16777204, 25]], "nclass": 84}
+  best failures (small): {"nfail": 1, "frac": 8e-06, "mod8": [[4, 1, 0.0]], "mod64": [[52, 1, 0.0]], "mod9": {"1": 1}, "v2_next_hist": {"17": 1}, "branch101_frac": 0.0}
+  best failures (deep):  {"nfail": 368, "frac": 0.031220836514804444, "mod8": [[4, 368, 0.1413]], "mod64": [[52, 368, 0.2379]], "mod9": {"0": 358, "1": 3, "4": 2, "5": 1, "6": 2, "7": 1, "8": 1}, "v2_next_hist": {"17": 59, "18": 4, "19": 6, "20": 34, "21": 3, "22": 1, "23": 20, "24": 5, "25": 1, "26": 24, "27": 2, "28": 4, "29": 14, "31": 1, "32": 12, "33": 6, "35": 15, "36": 6, "37": 3, "38": 6, "39": 3, "40": 1, "41": 18, "42": 3, "43": 1, "44": 4, "45": 2, "46": 1, "47": 11, "48": 2, "49": 2, "50": 6, "51": 4, "52": 
+=== G_llm generation 1: 18 candidates (10 llm, 8 gp, 0 seed)
+  [llm ] score  1.4226 small 1.000000 deep 0.9821 bits  26.0 proved False  logv2_tight (window c in (log2(9/8)/3, 1 [{"L0": 1, "v2_0_1_0": 0.057}]
+  [llm ] score  1.4226 small 1.000000 deep 0.9821 bits  26.0 proved False  Lend: log of value at end of current 101 [{"L0": 1, "run_0": "log2(9/8)"}, {"run_0": 1}]
+  [llm ] score  1.3900 small 1.000000 deep 0.9833 bits  24.0 proved False  L2 + v2 at P^2                           [{"L2": 1, "v2_2_1_0": 0.058}]
+  [llm ] score  1.2676 small 1.000000 deep 0.9738 bits  17.0 proved False  Lend + phase penalty at 100-steps        [{"L0": 1, "run_0": "log2(9/8)", "m_0_8_4": -0.5}, {"run_0": 1}]
+  [gp  ] score  1.2311 small 0.999976 deep 0.9684 bits  15.0 proved False  gp(seed_log_v2:coef)                     [{"L0": 0.9516628595134484, "v2_0_1_0": 0.1}]
+  [llm ] score  1.2301 small 0.999968 deep 0.9668 bits  15.0 proved False  lookahead average                        [{"L0": 0.5, "L1": 0.5, "v2_1_1_0": 0.058}]
+  [gp  ] score  1.0622 small 0.996064 deep 0.8844 bits   8.0 proved False  gp(seed_log_v2:swap)                     [{"L0": 1, "v2_0_1_0": 0.1, "v2_2_5_-36": 0.1}]
+  [gp  ] score  1.0048 small 0.968752 deep 0.8899 bits   5.0 proved False  gp(seed_log_v2:add)                      [{"L0": 1, "v2_0_1_0": 0.1, "run_1": 0.2}]
+  [llm ] score  0.9884 small 1.000000 deep 0.9807 bits   0.0 proved False  3-adic past: v3 counts 101-steps since l [{"L0": 1, "v3_0_1_0": -0.09}]
+  [llm ] score  0.9845 small 1.000000 deep 0.9742 bits   0.0 proved False  past+future                              [{"L0": 1, "v2_0_1_0": 0.058, "v3_0_1_0": -0.03}]
+  [gp  ] score  0.9814 small 1.000000 deep 0.9690 bits   0.0 proved False  gp(seed_log_v2:swap)                     [{"L0": 1, "v2_0_1_0": 0.1, "m_1_9_0": -0.3}]
+  [llm ] score  0.8522 small 0.750000 deep 0.8648 bits   2.0 proved False  telescope v2(u)+v2(u+12)                 [{"L0": 1, "v2_0_1_0": 0.058, "v2_0_1_12": 0.058}]
+  [llm ] score  0.8472 small 0.750000 deep 0.8565 bits   2.0 proved False  Lend + anticipate at 100-step via v2(u+1 [{"L0": 1, "run_0": "log2(9/8)", "v2_0_1_12": 0.02}, {"run_0": 1}]
+  [llm ] score  0.8108 small 0.750000 deep 0.8514 bits  -0.0 proved False  Lend of next segment                     [{"L1": 1, "run_1": "log2(9/8)"}, {"run_0": 1}]
+  [gp  ] score  0.6674 small 0.500000 deep 0.7791 bits  -0.0 proved False  gp(seed_log_v2:del)                      [{"v2_0_1_0": 0.1}]
+  [gp  ] score  0.6674 small 0.500000 deep 0.7791 bits  -0.0 proved False  gp(seed_log_v2:del)                      [{"v2_0_1_0": 0.1}]
+  [gp  ] score  0.6674 small 0.500000 deep 0.7791 bits  -0.0 proved False  gp(seed_v2:coef)                         [{"v2_0_1_0": 1.3115724634428407}]
+  [gp  ] score  0.5947 small 0.736544 deep 0.5001 bits   0.0 proved False  gp(seed_neglog:cross)                    [{"ds_0_6": 1}]
+  elite: logv2_tight (window c in (log2 1.4226 | Lend: log of value at end of c 1.4226 | L2 + v2 at P^2 1.3900 | Lend + phase penalty at 100-st 1.2676 | seed_log_v2 1.2479 | gp(seed_log_v2:coef) 1.2311
+  best sym: {"proved_frac": 0.9999999850988388, "n_unres": 1, "unres": [[1073741812, 30, "undecided"]], "n_failed": 0, "failed": [], "nclass": 84}
+  best failures (small): {"nfail": 0}
+  best failures (deep):  {"nfail": 211, "frac": 0.017901077458216678, "mod8": [[4, 211, 0.081]], "mod64": [[52, 211, 0.1364]], "mod9": {"0": 205, "1": 2, "4": 1, "6": 2, "8": 1}, "v2_next_hist": {"27": 2, "28": 4, "29": 14, "31": 1, "32": 12, "33": 6, "35": 15, "36": 6, "37": 3, "38": 6, "39": 3, "40": 1, "41": 18, "42": 3, "43": 1, "44": 4, "45": 2, "46": 1, "47": 11, "48": 2, "49": 2, "50": 6, "51": 4, "52": 5, "53": 8, "56": 10, "57": 1, "59": 6, "61": 1, "62": 9, "65": 4, "67": 1, "68": 3, "69": 1, "71": 1, "74": 2,
+=== G_llm generation 2: 18 candidates (10 llm, 8 gp, 0 seed)
+  [llm ] score  1.4226 small 1.000000 deep 0.9821 bits  26.0 proved False  log with weight 0.9 + run                [{"L0": 0.9, "run_0": "0.9*log2(9/8)", "one": 0}, {"run_0": 1}]
+  [gp  ] score  1.4226 small 1.000000 deep 0.9821 bits  26.0 proved False  gp(logv2_tight (window c in (log2(9/8)/3 [{"L0": 0.9977296328679638, "v2_0_1_0": 0.057}]
+  [llm ] score  1.4225 small 0.999736 deep 0.9821 bits  26.0 proved False  real distance to 100-cycle 36/5 + v2     [{"Ls_0_5_-36": 1, "v2_0_1_0": 0.057}]
+  [gp  ] score  1.3900 small 1.000000 deep 0.9833 bits  24.0 proved False  gp(Lend + phase penalty at 100-steps:cro [{"L2": 1, "v2_2_1_0": 0.058}, {"run_0": 1}]
+  [gp  ] score  1.3880 small 1.000000 deep 0.9800 bits  24.0 proved False  gp(logv2_tight (window c in (log2(9/8)/3 [{"L0": 1, "v2_0_1_0": 0.057, "Ls_0_1_12": -0.1}]
+  [gp  ] score  1.3534 small 1.000000 deep 0.9779 bits  22.0 proved False  gp(gp(seed_log_v2:coef):coef)            [{"L0": 0.9516628595134484, "v2_0_1_0": 0.06526922484211772}]
+  [llm ] score  1.3312 small 1.000000 deep 0.9383 bits  22.1 proved False  average of Lend over 3 lookahead points  [{"L0": 0.25, "run_0": "0.25*log2(9/8)", "L1": 0.25, "run_1": "0.25*log2(9/8)", "L2": 0.25, "run_2": "0.25*log2(9/8)", "L3": 0.25, "run_3": "0.25*log2
+  [gp  ] score  1.2142 small 0.999944 deep 0.9681 bits  14.0 proved False  gp(Lend + phase penalty at 100-steps:coe [{"L0": 1, "run_0": "log2(9/8)", "m_0_8_4": -0.6753797853577451}, {"run_0": 1}]
+  [llm ] score  1.0273 small 0.991696 deep 0.8591 bits   6.9 proved False  telescoping v2 sum over 3 lookahead poin [{"L0": 1, "v2_0_1_0": 0.057, "v2_1_1_0": 0.057, "v2_2_1_0": 0.057}]
+  [gp  ] score  1.0072 small 0.984376 deep 0.8557 bits   6.0 proved False  gp(logv2_tight (window c in (log2(9/8)/3 [{"v2_2_5_-36": 1}, {"L0": 1, "v2_0_1_0": 0.057}]
+  [gp  ] score  0.9893 small 1.000000 deep 0.9821 bits   0.0 proved False  gp(logv2_tight (window c in (log2(9/8)/3 [{"L0": 1, "v2_0_1_0": 0.057, "v3_2_1_12": 0.03}]
+  [llm ] score  0.9813 small 1.000000 deep 0.9689 bits   0.0 proved False  Lend - 3-adic (-c v3)                    [{"L0": 1, "run_0": "log2(9/8)", "v3_0_1_0": -0.05}, {"run_0": 1}]
+  [llm ] score  0.9796 small 1.000000 deep 0.9661 bits  -0.0 proved False  Lend with max lookahead L3               [{"L3": 1, "run_3": "log2(9/8)"}, {"L0": 1, "run_0": "log2(9/8)"}, {"run_0": 1}]
+  [llm ] score  0.8523 small 0.750000 deep 0.8650 bits   2.0 proved False  Lend + mild 2-adic closeness to -12 (gat [{"L0": 1, "run_0": "log2(9/8)", "gate_0_8_4*v2_0_1_12": 0.05}, {"run_0": 1}]
+  [llm ] score  0.8522 small 0.750000 deep 0.8648 bits   2.0 proved False  gated anticipation v2(u+12) at 100-steps [{"L0": 1, "v2_0_1_0": 0.057, "gate_0_8_4*v2_0_1_12": 0.057}]
+  [llm ] score  0.8108 small 0.750000 deep 0.8514 bits  -0.0 proved False  Lend at 100-steps replaced by Lend(G u)  [{"L0": 1, "run_0": "log2(9/8)", "gate_0_8_4*L1": 1, "gate_0_8_4*run_1": "log2(9/8)", "gate_0_8_4*L0": -1}, {"run_0": 1, "m_0_8_4": 1}]
+  [gp  ] score  0.3422 small 0.500000 deep 0.2092 bits   1.0 proved False  gp(logv2_tight (window c in (log2(9/8)/3 [{"L0": 1.5386129949511962, "v2_0_1_0": 0.057}]
+  [llm ] score  0.3248 small 0.500000 deep 0.2079 bits   0.0 proved False  Lend + 3-adic past credit (+c v3)        [{"L0": 1, "run_0": "log2(9/8)", "v3_0_1_0": 0.05}, {"run_0": 1}]
+  elite: logv2_tight (window c in (log2 1.4226 | Lend: log of value at end of c 1.4226 | log with weight 0.9 + run 1.4226 | gp(logv2_tight (window c in (l 1.4226 | real distance to 100-cycle 36/ 1.4225 | L2 + v2 at P^2 1.3900
+  best sym: {"proved_frac": 0.9999999850988388, "n_unres": 1, "unres": [[1073741812, 30, "undecided"]], "n_failed": 0, "failed": [], "nclass": 84}
+  best failures (small): {"nfail": 0}
+  best failures (deep):  {"nfail": 211, "frac": 0.017901077458216678, "mod8": [[4, 211, 0.081]], "mod64": [[52, 211, 0.1364]], "mod9": {"0": 205, "1": 2, "4": 1, "6": 2, "8": 1}, "v2_next_hist": {"27": 2, "28": 4, "29": 14, "31": 1, "32": 12, "33": 6, "35": 15, "36": 6, "37": 3, "38": 6, "39": 3, "40": 1, "41": 18, "42": 3, "43": 1, "44": 4, "45": 2, "46": 1, "47": 11, "48": 2, "49": 2, "50": 6, "51": 4, "52": 5, "53": 8, "56": 10, "57": 1, "59": 6, "61": 1, "62": 9, "65": 4, "67": 1, "68": 3, "69": 1, "71": 1, "74": 2,
+=== G_llm generation 3: 18 candidates (10 llm, 8 gp, 0 seed)
+  [llm ] score  1.4226 small 1.000000 deep 0.9821 bits  26.0 proved False  Lend - closeness to contracting cycle    [{"L0": 1, "v2_0_1_0": "log2(9/8)/3", "v2_0_5_-36": -0.01}, {"run_0": 1}]
+  [gp  ] score  1.4226 small 1.000000 deep 0.9821 bits  26.0 proved False  gp(Lend: log of value at end of current  [{"L0": 1, "run_0": "log2(9/8)"}, {"run_0": 0.9190072540473333}]
+  [gp  ] score  1.1760 small 0.999760 deep 0.9602 bits  12.0 proved False  gp(logv2_tight (window c in (log2(9/8)/3 [{"L0": 1, "v2_0_1_0": 0.1330949072570864}]
+  [gp  ] score  1.0446 small 0.984376 deep 0.9181 bits   6.0 proved False  gp(logv2_tight (window c in (log2(9/8)/3 [{"L0": 1, "v2_0_1_0": 0.3}]
+  [gp  ] score  0.9893 small 1.000000 deep 0.9821 bits   0.0 proved False  gp(logv2_tight (window c in (log2(9/8)/3 [{"L0": 1, "v2_0_1_0": 0.057, "v3_1_1_12": 0.03}]
+  [llm ] score  0.9807 small 1.000000 deep 0.9678 bits   0.0 proved False  horizon-3 record potential               [{"maxLend_3": 1}, {"run_0": 1}]
+  [llm ] score  0.9807 small 1.000000 deep 0.9678 bits   0.0 proved False  horizon-3 record + 2-adic tie-break      [{"maxLend_3": 1, "v2_0_1_0": 0.001}, {"run_0": 1}]
+  [llm ] score  0.9801 small 1.000000 deep 0.9669 bits   0.0 proved False  horizon-2 record potential               [{"maxLend_2": 1}, {"run_0": 1}]
+  [llm ] score  0.9797 small 1.000000 deep 0.9662 bits   0.0 proved False  horizon-1 record potential: max(Lend_0,  [{"maxLend_1": 1}, {"run_0": 1}]
+  [llm ] score  0.9793 small 1.000000 deep 0.9656 bits   0.0 proved False  record potential horizon 3 minus 3-adic  [{"maxLend_3": 1, "v3_0_1_0": -0.01}, {"run_0": 1}]
+  [llm ] score  0.9782 small 1.000000 deep 0.9637 bits   0.0 proved False  Lend with 3-adic memory of previous run  [{"L0": 1, "run_0": "log2(9/8)", "v3_0_1_0": "-log2(9/8)/2", "m_0_8_4": 0.0}, {"run_0": 1, "v3_0_1_0": -0.5}]
+  [gp  ] score  0.8523 small 0.625296 deep 0.9643 bits   1.4 proved False  gp(log with weight 0.9 + run:del)        [{"L0": 0.9, "run_0": "0.9*log2(9/8)", "one": 0}, {"run_0": 1, "L2": -0.1}]
+  [gp  ] score  0.8286 small 0.624992 deep 0.9643 bits   0.0 proved False  gp(log with weight 0.9 + run:add)        [{"L0": 0.9, "run_0": "0.9*log2(9/8)", "one": 0, "v3_2_1_12": -0.2}, {"run_0": 1}]
+  [llm ] score  0.7652 small 0.897352 deep 0.6770 bits   0.0 proved False  Mahler-style: log + ternary digit sum    [{"L0": 1, "run_0": "log2(9/8)", "ds_0_3": 0.02}, {"run_0": 1}]
+  [llm ] score  0.6674 small 0.500000 deep 0.7791 bits  -0.0 proved False  two-sided Lend: anticipate 100-run contr [{"L0": 1, "run_0": "log2(9/8)", "v2_0_5_-36": "log2(3/8)/3"}, {"run_0": 1}]
+  [llm ] score  0.5947 small 0.736544 deep 0.5001 bits   0.0 proved False  base-6 digit sum potential               [{"ds_0_6": 1, "L0": 0.5}]
+  [gp  ] score  0.3492 small 0.500000 deep 0.2209 bits   1.0 proved False  gp(logv2_tight (window c in (log2(9/8)/3 [{"L0": 1}]
+  [gp  ] score  0.3388 small 0.500000 deep 0.2035 bits   1.0 proved False  gp(logv2_tight (window c in (log2(9/8)/3 [{"L0": 1.052886438794475, "v2_0_1_0": 0.057}]
+  elite: logv2_tight (window c in (log2 1.4226 | Lend: log of value at end of c 1.4226 | log with weight 0.9 + run 1.4226 | gp(logv2_tight (window c in (l 1.4226 | Lend - closeness to contractin 1.4226 | gp(Lend: log of value at end o 1.4226
+  best sym: {"proved_frac": 0.9999999850988388, "n_unres": 1, "unres": [[1073741812, 30, "undecided"]], "n_failed": 0, "failed": [], "nclass": 84}
+  best failures (small): {"nfail": 0}
+  best failures (deep):  {"nfail": 211, "frac": 0.017901077458216678, "mod8": [[4, 211, 0.081]], "mod64": [[52, 211, 0.1364]], "mod9": {"0": 205, "1": 2, "4": 1, "6": 2, "8": 1}, "v2_next_hist": {"27": 2, "28": 4, "29": 14, "31": 1, "32": 12, "33": 6, "35": 15, "36": 6, "37": 3, "38": 6, "39": 3, "40": 1, "41": 18, "42": 3, "43": 1, "44": 4, "45": 2, "46": 1, "47": 11, "48": 2, "49": 2, "50": 6, "51": 4, "52": 5, "53": 8, "56": 10, "57": 1, "59": 6, "61": 1, "62": 9, "65": 4, "67": 1, "68": 3, "69": 1, "71": 1, "74": 2,
+=== G_llm generation 4: 18 candidates (10 llm, 8 gp, 0 seed)
+  [llm ] score  1.4225 small 0.999744 deep 0.9821 bits  26.0 proved False  x-view: log2(u-7) + v2                   [{"Ls_0_1_-7": 1, "v2_0_1_0": 0.057}]
+  [gp  ] score  1.4047 small 1.000000 deep 0.9801 bits  25.0 proved False  gp(logv2_tight (window c in (log2(9/8)/3 [{"L0": 0.9479960315295028, "v2_0_1_0": 0.057}]
+  [llm ] score  0.9921 small 1.000000 deep 0.9868 bits   0.0 proved False  record potential + distance-to-record ti [{"maxLend_3": 1}, {"argmaxLend_3": 1}, {"run_0": 1}]
+  [llm ] score  0.9912 small 1.000000 deep 0.9853 bits   0.0 proved False  record potential + distance-to-record ti [{"maxLend_2": 1}, {"argmaxLend_2": 1}, {"run_0": 1}]
+  [llm ] score  0.9905 small 1.000000 deep 0.9841 bits   0.0 proved False  record potential + distance-to-record ti [{"maxLend_1": 1}, {"argmaxLend_1": 1}, {"run_0": 1}]
+  [llm ] score  0.9895 small 1.000000 deep 0.9824 bits   0.0 proved False  2-adic future vs 3-adic past trade-off a [{"L0": 1, "v2_0_1_0": 0.05, "v3_0_1_0": -0.01}]
+  [llm ] score  0.9893 small 1.000000 deep 0.9821 bits   0.0 proved False  2-adic future vs 3-adic past trade-off a [{"L0": 1, "v2_0_1_0": 0.04, "v3_0_1_0": -0.025}]
+  [gp  ] score  0.9893 small 1.000000 deep 0.9821 bits   0.0 proved False  gp(log with weight 0.9 + run:comp)       [{"L0": 0.9, "run_0": "0.9*log2(9/8)", "one": 0}, {"run_0": 1}, {"m_2_9_0": -1}]
+  [gp  ] score  0.9893 small 1.000000 deep 0.9821 bits   0.0 proved False  gp(Lend: log of value at end of current  [{"L0": 1, "run_0": "log2(9/8)"}, {"run_0": 1, "def_0": 1.0}]
+  [llm ] score  0.9815 small 1.000000 deep 0.9691 bits   0.0 proved False  Lend + record lookahead blend            [{"L0": 0.5, "run_0": "0.5*log2(9/8)", "maxLend_3": 0.5}, {"argmaxLend_3": 1}, {"run_0": 1}]
+  [gp  ] score  0.8534 small 0.750000 deep 0.8668 bits   2.0 proved False  gp(logv2_tight (window c in (log2(9/8)/3 [{"v2_0_5_-36": 1}, {"L0": 1, "v2_0_1_0": 0.057}]
+  [llm ] score  0.7735 small 0.996096 deep 0.4029 bits   8.0 proved False  upcoming-101 counter within horizon      [{"L0": 1, "m_0_8_0": 0.17, "m_1_8_0": 0.17, "m_2_8_0": 0.17, "m_3_8_0": 0.17}]
+  [gp  ] score  0.6674 small 0.500000 deep 0.7791 bits  -0.0 proved False  gp(logv2_tight (window c in (log2(9/8)/3 [{"run_0": 1}]
+  [llm ] score  0.4994 small 0.511104 deep 0.4916 bits   0.0 proved False  base-6 valuation potential               [{"L0": 1, "v6_0": 0.1, "v2_0_1_0": 0.05}]
+  [gp  ] score  0.3492 small 0.500000 deep 0.2209 bits   1.0 proved False  gp(log with weight 0.9 + run:del)        [{"L0": 0.9, "one": 0}, {"run_0": 1}]
+  [gp  ] score  0.3492 small 0.500000 deep 0.2209 bits   1.0 proved False  gp(logv2_tight (window c in (log2(9/8)/3 [{"Ls_0_1_12": 1}, {"L0": 1, "v2_0_1_0": 0.057}]
+  [gp  ] score  0.3395 small 0.500000 deep 0.2047 bits   1.0 proved False  gp(logv2_tight (window c in (log2(9/8)/3 [{"L0": 1, "v2_0_1_0": 0.04937648850628282}]
+  [llm ] score  0.3322 small 0.500000 deep 0.2204 bits   0.0 proved False  record potential J=3 + tiny log weight   [{"maxLend_3": 1, "L0": 0.01}, {"argmaxLend_3": 1}, {"run_0": 1}]
+  elite: logv2_tight (window c in (log2 1.4226 | Lend: log of value at end of c 1.4226 | log with weight 0.9 + run 1.4226 | gp(logv2_tight (window c in (l 1.4226 | Lend - closeness to contractin 1.4226 | gp(Lend: log of value at end o 1.4226
+  best sym: {"proved_frac": 0.9999999850988388, "n_unres": 1, "unres": [[1073741812, 30, "undecided"]], "n_failed": 0, "failed": [], "nclass": 84}
+  best failures (small): {"nfail": 0}
+  best failures (deep):  {"nfail": 211, "frac": 0.017901077458216678, "mod8": [[4, 211, 0.081]], "mod64": [[52, 211, 0.1364]], "mod9": {"0": 205, "1": 2, "4": 1, "6": 2, "8": 1}, "v2_next_hist": {"27": 2, "28": 4, "29": 14, "31": 1, "32": 12, "33": 6, "35": 15, "36": 6, "37": 3, "38": 6, "39": 3, "40": 1, "41": 18, "42": 3, "43": 1, "44": 4, "45": 2, "46": 1, "47": 11, "48": 2, "49": 2, "50": 6, "51": 4, "52": 5, "53": 8, "56": 10, "57": 1, "59": 6, "61": 1, "62": 9, "65": 4, "67": 1, "68": 3, "69": 1, "71": 1, "74": 2,
+=== G_llm generation 5: 18 candidates (8 llm, 10 gp, 0 seed)
+  [gp  ] score  1.4226 small 1.000000 deep 0.9821 bits  26.0 proved False  gp(log with weight 0.9 + run:cross)      [{"L0": 0.9, "run_0": "0.9*log2(9/8)", "one": 0}, {"run_0": 1}]
+  [gp  ] score  1.4226 small 1.000000 deep 0.9821 bits  26.0 proved False  gp(Lend: log of value at end of current  [{"L0": 1, "run_0": "log2(9/8)"}, {"run_0": 1.025610793595927}]
+  [gp  ] score  1.4226 small 1.000000 deep 0.9821 bits  26.0 proved False  gp(Lend: log of value at end of current  [{"L0": 1, "run_0": "log2(9/8)"}, {"run_0": 1}, {"v2_1_5_-36": 1}]
+  [gp  ] score  1.3711 small 1.000000 deep 0.9796 bits  23.0 proved False  gp(Lend: log of value at end of current  [{"L0": 0.9269960269725991, "run_0": "log2(9/8)"}, {"run_0": 1}]
+  [llm ] score  1.3314 small 1.000000 deep 0.9386 bits  22.1 proved False  mixture of horizons: (L0+L1+L2+L3)/4 + v [{"L0": 0.25, "L1": 0.25, "L2": 0.25, "L3": 0.25, "v2_0_1_0": 0.0142, "v2_1_1_0": 0.0142, "v2_2_1_0": 0.0142, "v2_3_1_0": 0.0142}]
+  [llm ] score  1.2324 small 1.000000 deep 0.9833 bits  14.5 proved False  L2 + v2(P^2) tuned (window edge)         [{"L2": 1, "v2_2_1_0": 0.0567}]
+  [llm ] score  1.2130 small 1.000000 deep 0.9826 bits  13.4 proved False  L1 + v2(P^1)                             [{"L1": 1, "v2_1_1_0": 0.0567}]
+  [llm ] score  0.9921 small 1.000000 deep 0.9868 bits   0.0 proved False  record J=3, tie-break distance, then 3-a [{"maxLend_3": 1}, {"argmaxLend_3": 1}, {"run_0": 1, "v3_0_1_0": -0.01}]
+  [llm ] score  0.9892 small 1.000000 deep 0.9820 bits   0.0 proved False  Lend - 0.001 v3 (tiny past)              [{"L0": 1, "run_0": "log2(9/8)", "v3_0_1_0": -0.001}, {"run_0": 1}]
+  [gp  ] score  0.9861 small 0.964832 deep 0.8661 bits   4.8 proved False  gp(logv2_tight (window c in (log2(9/8)/3 [{"L0": 1, "v2_0_1_0": 0.057, "v2_1_1_12": 0.1}]
+  [llm ] score  0.9792 small 1.000000 deep 0.9654 bits  -0.0 proved False  Lend with lookahead-2 v2 telescoping, ex [{"L2": 1, "run_2": "log2(9/8)"}, {"L0": 1, "run_0": "log2(9/8)"}, {"run_0": 1}]
+  [gp  ] score  0.8546 small 0.750000 deep 0.8688 bits   2.0 proved False  gp(Lend: log of value at end of current  [{"run_0": 1}, {"L0": 1, "run_0": "log2(9/8)"}]
+  [llm ] score  0.8427 small 0.750000 deep 0.8489 bits   2.0 proved False  Lend with 100-run anticipation via v2(5u [{"L0": 1, "run_0": "log2(9/8)", "v2_0_5_-36": 0.01}, {"run_0": 1}]
+  [llm ] score  0.8247 small 0.249984 deep 0.9600 bits   8.9 proved False  L3 + v2(P^3)                             [{"L3": 1, "v2_3_1_0": 0.0567}]
+  [gp  ] score  0.7068 small 0.750000 deep 0.3362 bits  12.3 proved False  gp(gp(logv2_tight (window c in (log2(9/8 [{"L0": 1, "v2_0_1_0": "log2(9/8)/3", "v2_0_5_-36": -0.01}]
+  [gp  ] score  0.6654 small 0.866808 deep 0.5311 bits   0.0 proved False  gp(logv2_tight (window c in (log2(9/8)/3 [{"L0": 1, "v2_0_1_0": 0.057, "ds_0_6": 0.3}]
+  [gp  ] score  0.6531 small 0.937504 deep 0.3524 bits   4.0 proved False  gp(logv2_tight (window c in (log2(9/8)/3 [{"L0": 1, "v2_0_1_0": 0.057, "L2": 0.03}]
+  [gp  ] score  0.3492 small 0.500000 deep 0.2209 bits   1.0 proved False  gp(log with weight 0.9 + run:del)        [{"L0": 0.9, "one": 0}, {"run_0": 1}]
+  elite: logv2_tight (window c in (log2 1.4226 | Lend: log of value at end of c 1.4226 | log with weight 0.9 + run 1.4226 | gp(logv2_tight (window c in (l 1.4226 | Lend - closeness to contractin 1.4226 | gp(Lend: log of value at end o 1.4226
+  best sym: {"proved_frac": 0.9999999850988388, "n_unres": 1, "unres": [[1073741812, 30, "undecided"]], "n_failed": 0, "failed": [], "nclass": 84}
+  best failures (small): {"nfail": 0}
+  best failures (deep):  {"nfail": 211, "frac": 0.017901077458216678, "mod8": [[4, 211, 0.081]], "mod64": [[52, 211, 0.1364]], "mod9": {"0": 205, "1": 2, "4": 1, "6": 2, "8": 1}, "v2_next_hist": {"27": 2, "28": 4, "29": 14, "31": 1, "32": 12, "33": 6, "35": 15, "36": 6, "37": 3, "38": 6, "39": 3, "40": 1, "41": 18, "42": 3, "43": 1, "44": 4, "45": 2, "46": 1, "47": 11, "48": 2, "49": 2, "50": 6, "51": 4, "52": 5, "53": 8, "56": 10, "57": 1, "59": 6, "61": 1, "62": 9, "65": 4, "67": 1, "68": 3, "69": 1, "71": 1, "74": 2,
+=== G_llm generation 6: 18 candidates (4 llm, 14 gp, 0 seed)
+  [gp  ] score  1.4226 small 1.000000 deep 0.9821 bits  26.0 proved False  gp(gp(logv2_tight (window c in (log2(9/8 [{"L0": 0.9977296328679638, "v2_0_1_0": 0.057}]
+  [gp  ] score  1.4226 small 1.000000 deep 0.9821 bits  26.0 proved False  gp(Lend: log of value at end of current  [{"L0": 1, "run_0": "log2(9/8)"}, {"run_0": 1}, {"m_0_8_0": 1}]
+  [gp  ] score  1.4226 small 1.000000 deep 0.9821 bits  26.0 proved False  gp(log with weight 0.9 + run:coef)       [{"L0": 0.869436233282767, "run_0": "0.9*log2(9/8)", "one": 0}, {"run_0": 1}]
+  [gp  ] score  1.4047 small 1.000000 deep 0.9801 bits  25.0 proved False  gp(logv2_tight (window c in (log2(9/8)/3 [{"L0": 0.9511582693570868, "v2_0_1_0": 0.057}]
+  [gp  ] score  1.3711 small 1.000000 deep 0.9796 bits  23.0 proved False  gp(Lend: log of value at end of current  [{"L0": 1, "run_0": "log2(9/8)", "m_0_8_0": 0.06}, {"run_0": 1}]
+  [gp  ] score  1.3711 small 1.000000 deep 0.9796 bits  23.0 proved False  gp(Lend: log of value at end of current  [{"L0": 1, "run_0": 0.18217517954041312}, {"run_0": 1}]
+  [gp  ] score  1.0100 small 0.968752 deep 0.8985 bits   5.0 proved False  gp(logv2_tight (window c in (log2(9/8)/3 [{"L0": 1, "v2_0_1_0": 0.057, "v2_1_1_0": 0.1}]
+  [gp  ] score  0.9893 small 1.000000 deep 0.9821 bits   0.0 proved False  gp(Lend: log of value at end of current  [{"L0": 1, "run_0": "log2(9/8)"}, {"run_0": 1}, {"m_0_9_0": 1}]
+  [gp  ] score  0.9893 small 1.000000 deep 0.9821 bits   0.0 proved False  gp(logv2_tight (window c in (log2(9/8)/3 [{"L0": 1, "v2_0_1_0": 0.057, "m_2_9_0": 0.03}]
+  [llm ] score  0.9642 small 0.944440 deep 0.9774 bits   0.0 proved False  wild: 3-adic valuation of u+12 (100-step [{"L0": 1, "run_0": "log2(9/8)", "v3_0_1_12": -0.02}, {"run_0": 1}]
+  [gp  ] score  0.8427 small 0.750000 deep 0.8489 bits   2.0 proved False  gp(log with weight 0.9 + run:comp)       [{"L0": 0.9, "run_0": "0.9*log2(9/8)", "one": 0}, {"v2_0_5_-36": 1}, {"run_0": 1}]
+  [llm ] score  0.7668 small 0.897352 deep 0.6798 bits   0.0 proved False  wild: ternary digit-sum deviation (Mahle [{"L0": 1, "run_0": "log2(9/8)", "ds_0_3": 0.01, "nd_0_3": -0.01}, {"run_0": 1}]
+  [llm ] score  0.7185 small 0.894936 deep 0.6009 bits   0.0 proved False  wild: base-6 digit sum + Lend            [{"L0": 1, "run_0": "log2(9/8)", "ds_0_6": 0.005}, {"run_0": 1}]
+  [gp  ] score  0.6841 small 0.500000 deep 0.7791 bits   1.0 proved False  gp(Lend - closeness to contracting cycle [{"v2_0_1_0": "log2(9/8)/3", "v2_0_5_-36": -0.01}, {"run_0": 1}]
+  [gp  ] score  0.6674 small 0.500000 deep 0.7791 bits  -0.0 proved False  gp(logv2_tight (window c in (log2(9/8)/3 [{"v2_0_1_0": 0.057}]
+  [gp  ] score  0.6674 small 0.500000 deep 0.7791 bits  -0.0 proved False  gp(logv2_tight (window c in (log2(9/8)/3 [{"run_0": 1}]
+  [llm ] score  0.5882 small 0.672736 deep 0.5318 bits   0.0 proved False  wild: binary popcount deviation          [{"L0": 0.995, "run_0": "log2(9/8)", "ds_0_2": 0.01}, {"run_0": 1}]
+  [gp  ] score  0.3492 small 0.500000 deep 0.2209 bits   1.0 proved False  gp(log with weight 0.9 + run:del)        [{"L0": 0.9, "one": 0}, {"run_0": 1}]
+  elite: logv2_tight (window c in (log2 1.4226 | Lend: log of value at end of c 1.4226 | log with weight 0.9 + run 1.4226 | gp(logv2_tight (window c in (l 1.4226 | Lend - closeness to contractin 1.4226 | gp(Lend: log of value at end o 1.4226
+  best sym: {"proved_frac": 0.9999999850988388, "n_unres": 1, "unres": [[1073741812, 30, "undecided"]], "n_failed": 0, "failed": [], "nclass": 84}
+  best failures (small): {"nfail": 0}
+  best failures (deep):  {"nfail": 211, "frac": 0.017901077458216678, "mod8": [[4, 211, 0.081]], "mod64": [[52, 211, 0.1364]], "mod9": {"0": 205, "1": 2, "4": 1, "6": 2, "8": 1}, "v2_next_hist": {"27": 2, "28": 4, "29": 14, "31": 1, "32": 12, "33": 6, "35": 15, "36": 6, "37": 3, "38": 6, "39": 3, "40": 1, "41": 18, "42": 3, "43": 1, "44": 4, "45": 2, "46": 1, "47": 11, "48": 2, "49": 2, "50": 6, "51": 4, "52": 5, "53": 8, "56": 10, "57": 1, "59": 6, "61": 1, "62": 9, "65": 4, "67": 1, "68": 3, "69": 1, "71": 1, "74": 2,

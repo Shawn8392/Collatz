@@ -1,0 +1,7 @@
+== TOY mod16 avoid{1,7,13} (h+=0.157): T mod 16 avoiding odd classes [1, 7, 13]; 6 top rules, 9 weak rules
+    stage 1: unsat after 1.6s (d=1 win=7 wres=63); remaining top rules [('da', 'd'), ('dbbaa', 'dbabe'), ('dbaba', 'daaaf'), ('dbaab', 'dabbf'), ('dbbab', 'dbaag'), ('dbbbb', 'dbbbg')]
+  d=1 win=7 wres=63 -> no proof (unsat or timeout at a stage) (0 stages, 1.6s)
+    stage 1: unknown after 201.1s (d=2 win=7 wres=63); remaining top rules [('da', 'd'), ('dbbaa', 'dbabe'), ('dbaba', 'daaaf'), ('dbaab', 'dabbf'), ('dbbab', 'dbaag'), ('dbbbb', 'dbbbg')]
+  d=2 win=7 wres=63 -> no proof (unsat or timeout at a stage) (0 stages, 201.2s)
+    stage 1: unknown after 209.4s (d=3 win=7 wres=63); remaining top rules [('da', 'd'), ('dbbaa', 'dbabe'), ('dbaba', 'daaaf'), ('dbaab', 'dabbf'), ('dbbab', 'dbaag'), ('dbbbb', 'dbbbg')]
+  d=3 win=7 wres=63 -> no proof (unsat or timeout at a stage) (0 stages, 209.5s)

@@ -1,0 +1,10 @@
+[
+ {"name": "log + odd correction", "comps": [{"L0": 1, "m_0_2_1": 0.8}]},
+ {"name": "log + v2(n+1) (1-runs)", "comps": [{"L0": 1, "v2_0_1_1": 0.7}]},
+ {"name": "log + v2(n+7) (-5 cycle anticipation: 101-runs)", "comps": [{"L0": 1, "v2_0_1_7": "log2(9/8)/3"}]},
+ {"name": "log + v2(n+7) + odd", "comps": [{"L0": 1, "v2_0_1_7": 0.06, "m_0_2_1": 0.5}]},
+ {"name": "phase(1-run) then log + v2(n+7)", "comps": [{"m_0_4_3": -1}, {"L0": 1, "v2_0_1_7": 0.06, "v2_0_1_1": 1}]},
+ {"name": "log + v2(n+7)/3*log2(9/8) + 0.3 odd + v2(n+1)", "comps": [{"L0": 1, "v2_0_1_7": "log2(9/8)/3", "m_0_2_1": 0.3, "v2_0_1_1": 0.6}]},
+ {"name": "lookahead average + v2(n+7)", "comps": [{"L0": 0.5, "L1": 0.5, "v2_0_1_7": 0.06}]},
+ {"name": "L3 + v2 at P^3 of n+7", "comps": [{"L3": 1, "v2_3_1_7": 0.06}]}
+]

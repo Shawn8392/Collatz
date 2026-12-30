@@ -1,0 +1,41 @@
+2-adic precision NB = 4096 bits
+
+* Thue-Morse, 8-blocks of weight 7 (excluded by Lemma B too): A=2, k=2, block length L=8, weight w=7, alpha = 2^8/3^7 (|alpha|_inf = 2^-3.09, |alpha|_2 = 2^-8)
+   (a) Phi(s) == sum phi(x_q) alpha^q mod 2^4096: True;  Mahler relation g(alpha) = M(alpha) g(alpha^k): True
+   (b) det M(alpha^(k^l)) != 0 mod a prime for l = 0..0: [True]; for l > 0: L k^l > A log2 k = 2 >= v2(u(0)) => nonzero.  alpha REGULAR: True
+   (c) log2(shortest vector)/N for P = Phi(s) Q mod 2^N: N=512: 0.4991, N=1024: 0.4995, N=2048: 0.4997, N=4096: 0.4995   (0.5 = generic; rational of height H gives <= log2(H)/N)
+
+* primitive 2-uniform morphism, 4 letters (NOT excluded by Lemma B, see excluded.txt): A=4, k=2, block length L=8, weight w=7, alpha = 2^8/3^7 (|alpha|_inf = 2^-3.09, |alpha|_2 = 2^-8)
+   (a) Phi(s) == sum phi(x_q) alpha^q mod 2^4096: True;  Mahler relation g(alpha) = M(alpha) g(alpha^k): True
+   (b) det M(alpha^(k^l)) != 0 mod a prime for l = 0..0: [True]; for l > 0: L k^l > A log2 k = 4 >= v2(u(0)) => nonzero.  alpha REGULAR: True
+   (c) log2(shortest vector)/N for P = Phi(s) Q mod 2^N: N=512: 0.4963, N=1024: 0.4997, N=2048: 0.4994, N=4096: 0.4998   (0.5 = generic; rational of height H gives <= log2(H)/N)
+
+* primitive 2-uniform morphism, 64 letters (NOT excluded by Lemma B, see excluded.txt): A=64, k=2, block length L=12, weight w=10, alpha = 2^12/3^10 (|alpha|_inf = 2^-3.85, |alpha|_2 = 2^-12)
+   (a) Phi(s) == sum phi(x_q) alpha^q mod 2^4096: True;  Mahler relation g(alpha) = M(alpha) g(alpha^k): True
+   (b) det M(alpha^(k^l)) != 0 mod a prime for l = 0..3: [True, True, True, True]; for l > 3: L k^l > A log2 k = 64 >= v2(u(0)) => nonzero.  alpha REGULAR: True
+   (c) log2(shortest vector)/N for P = Phi(s) Q mod 2^N: N=512: 0.4957, N=1024: 0.4994, N=2048: 0.4995, N=4096: 0.4998   (0.5 = generic; rational of height H gives <= log2(H)/N)
+
+* primitive 4-uniform morphism, 64 letters (NOT excluded by Lemma B, see excluded.txt): A=64, k=4, block length L=12, weight w=10, alpha = 2^12/3^10 (|alpha|_inf = 2^-3.85, |alpha|_2 = 2^-12)
+   (a) Phi(s) == sum phi(x_q) alpha^q mod 2^4096: True;  Mahler relation g(alpha) = M(alpha) g(alpha^k): True
+   (b) det M(alpha^(k^l)) != 0 mod a prime for l = 0..2: [True, True, True]; for l > 2: L k^l > A log2 k = 128 >= v2(u(0)) => nonzero.  alpha REGULAR: True
+   (c) log2(shortest vector)/N for P = Phi(s) Q mod 2^N: N=512: 0.4994, N=1024: 0.4999, N=2048: 0.5000, N=4096: 0.4999   (0.5 = generic; rational of height H gives <= log2(H)/N)
+
+* primitive 2-uniform morphism, 256 letters (NOT excluded by Lemma B, see excluded.txt): A=256, k=2, block length L=16, weight w=13, alpha = 2^16/3^13 (|alpha|_inf = 2^-4.60, |alpha|_2 = 2^-16)
+   (a) Phi(s) == sum phi(x_q) alpha^q mod 2^4096: True;  Mahler relation g(alpha) = M(alpha) g(alpha^k): True
+   (b) det M(alpha^(k^l)) != 0 mod a prime for l = 0..5: [True, True, True, True, True, True]; for l > 5: L k^l > A log2 k = 256 >= v2(u(0)) => nonzero.  alpha REGULAR: True
+   (c) log2(shortest vector)/N for P = Phi(s) Q mod 2^N: N=512: 0.4997, N=1024: 0.4992, N=2048: 0.4996, N=4096: 0.5000   (0.5 = generic; rational of height H gives <= log2(H)/N)
+
+(d) real vs 2-adic value of the partial sums S_t = sum_{d_i<t} 2^d_i 3^-(i+1) along integer orbits
+   n = 2^400 - 1 (orbit grows for 400 steps, parity 1^400): exact identity n + S_t = 2^t u_t / 3^a_t holds for every t: True
+      t=   10  G(t)=     5.8  log2 u_t= 406  real S_t = 0.982658   S_t == -n (mod 2^t): True
+      t=  100  G(t)=    58.5  log2 u_t= 459  real S_t = 1   S_t == -n (mod 2^t): True
+      t=  200  G(t)=   117.0  log2 u_t= 517  real S_t = 1   S_t == -n (mod 2^t): True
+      t=  400  G(t)=   234.0  log2 u_t= 634  real S_t = 1   S_t == -n (mod 2^t): True
+   n = random 400-bit integer (orbit decays to 1): exact identity n + S_t = 2^t u_t / 3^a_t holds for every t: True
+      t=   50  G(t)=   -12.0  log2 u_t= 388  real S_t = 8745.57   S_t == -n (mod 2^t): True
+      t=  400  G(t)=   -89.3  log2 u_t= 310  real S_t = 4.82927e+26   S_t == -n (mod 2^t): True
+      t= 1600  G(t)=  -370.1  log2 u_t=  30  real S_t = 1.85828e+112   S_t == -n (mod 2^t): True
+      t= 1772  G(t)=  -399.4  log2 u_t=   1  real S_t = 2.89482e+119   S_t == -n (mod 2^t): True
+   => along a growing stretch the real partial sums converge (here to kappa - n = 1, kappa = lim 2^-G(t) u_t),
+      while the 2-adic ones converge to -n. The two completions of one series of rationals are unrelated, so
+      irrationality of the real limit (Lopez-Stoll 2021) says nothing about the 2-adic value Phi(s).

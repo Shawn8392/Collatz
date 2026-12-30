@@ -1,0 +1,143 @@
+Lemma B test, N=8192 (all pairs t1<t2<N, lambda computed in a prefix of length 16384)
+
+* Sturmian slope golden = 0.6180, intercept 0
+   f = 0.6180, gamma = -0.0205, gamma+ est = -0.0204, c* est = 1.6178, rep est = 1.619 (Lemma B needs rep < 1+1/gamma+ = inf)
+   margins M(N')-(1/3)log2(eN'):   605.5    1592.2    2578.9    4175.5    9614.2   witness (t1,t2)=(1,6766)
+   p(n)/n (factors starting before 8192): n=25: 1.04, n=50: 1.02, n=100: 1.01, n=200: 1.00
+   -> EXCLUDED (frequency of 1s < log_3 2: no growth possible)   [0.4s]
+
+* Sturmian slope (sqrt5+1)/5 = 0.6472, intercept 0
+   f = 0.6472, gamma = +0.0257, gamma+ est = +0.0258, c* est = 3.4492, rep est = 1.045 (Lemma B needs rep < 1+1/gamma+ = 39.746)
+   margins M(N')-(1/3)log2(eN'):  1887.8    1887.5    2224.8    4116.7   12090.3   witness (t1,t2)=(0,4181)
+   p(n)/n (factors starting before 8192): n=25: 1.04, n=50: 1.02, n=100: 1.01, n=200: 1.00
+   -> EXCLUDED by Lemma B (c* > gamma+, margin large/growing)   [0.4s]
+
+* Sturmian slope 1/sqrt2 = 0.7071, intercept 0
+   f = 0.7071, gamma = +0.1207, gamma+ est = +0.1207, c* est = 2.4139, rep est = 1.415 (Lemma B needs rep < 1+1/gamma+ = 9.282)
+   margins M(N')-(1/3)log2(eN'):   543.7    1318.5    3189.7    7707.5    7707.1   witness (t1,t2)=(0,3363)
+   p(n)/n (factors starting before 8192): n=25: 1.04, n=50: 1.02, n=100: 1.01, n=200: 1.00
+   -> EXCLUDED by Lemma B (c* > gamma+, margin large/growing)   [0.5s]
+
+* Sturmian slope pi/4 = 0.7854, intercept 0
+   f = 0.7853, gamma = +0.2447, gamma+ est = +0.2448, c* est = 31.0000, rep est = 1.069 (Lemma B needs rep < 1+1/gamma+ = 5.085)
+   margins M(N')-(1/3)log2(eN'): 15817.9   15817.5   15817.2   15816.9   15816.5   witness (t1,t2)=(1,453)
+   p(n)/n (factors starting before 8192): n=25: 1.04, n=50: 1.02, n=100: 1.01, n=200: 1.00
+   -> EXCLUDED by Lemma B (c* > gamma+, margin large/growing)   [0.5s]
+
+* Sturmian slope sqrt3/2 = 0.8660, intercept 0
+   f = 0.8660, gamma = +0.3725, gamma+ est = +0.3726, c* est = 4.6264, rep est = 1.156 (Lemma B needs rep < 1+1/gamma+ = 3.684)
+   margins M(N')-(1/3)log2(eN'):  1268.6    1268.3    2402.4   12383.8   12383.5   witness (t1,t2)=(1,2912)
+   p(n)/n (factors starting before 8192): n=25: 1.04, n=50: 1.02, n=100: 1.01, n=200: 1.00
+   -> EXCLUDED by Lemma B (c* > gamma+, margin large/growing)   [0.4s]
+
+* Sturmian slope sqrt2-1/2 = 0.9142, intercept 0
+   f = 0.9142, gamma = +0.4489, gamma+ est = +0.4490, c* est = 10.6462, rep est = 1.097 (Lemma B needs rep < 1+1/gamma+ = 3.227)
+   margins M(N')-(1/3)log2(eN'):   593.3     833.5   12132.0   12131.7   12131.3   witness (t1,t2)=(1,1190)
+   p(n)/n (factors starting before 8192): n=25: 1.04, n=50: 1.02, n=100: 1.01, n=200: 1.00
+   -> EXCLUDED by Lemma B (c* > gamma+, margin large/growing)   [0.4s]
+
+* Sturmian slope pi/4, intercept 0.3142
+   f = 0.7854, gamma = +0.2448, gamma+ est = +0.2458, c* est = 31.0000, rep est = 1.221 (Lemma B needs rep < 1+1/gamma+ = 5.069)
+   margins M(N')-(1/3)log2(eN'): 15817.9   15817.5   15817.2   15816.9   15816.5   witness (t1,t2)=(0,452)
+   p(n)/n (factors starting before 8192): n=25: 1.04, n=50: 1.02, n=100: 1.01, n=200: 1.00
+   -> EXCLUDED by Lemma B (c* > gamma+, margin large/growing)   [0.5s]
+
+* Thue-Morse itself (f=1/2)
+   f = 0.5000, gamma = -0.2075, gamma+ est = -0.2060, c* est = 0.6667, rep est = 2.500 (Lemma B needs rep < 1+1/gamma+ = inf)
+   margins M(N')-(1/3)log2(eN'):   252.5     508.2    1019.9    2043.5    4091.2   witness (t1,t2)=(0,6144)
+   p(n)/n (factors starting before 8192): n=25: 3.20, n=50: 3.24, n=100: 3.26, n=200: 3.27
+   -> EXCLUDED (frequency of 1s < log_3 2: no growth possible)   [0.5s]
+
+* TM coded 0->11101111, 1->11111011 (const weight 7/8)
+   f = 0.8750, gamma = +0.3868, gamma+ est = +0.3888, c* est = 0.6706, rep est = 2.466 (Lemma B needs rep < 1+1/gamma+ = 3.572)
+   margins M(N')-(1/3)log2(eN'):   107.0     214.1     428.7     858.1    1717.4   witness (t1,t2)=(0,6144)
+   p(n)/n (factors starting before 8192): n=25: 2.40, n=50: 2.88, n=100: 3.12, n=200: 3.22
+   -> EXCLUDED by Lemma B (c* > gamma+, margin large/growing)   [0.5s]
+
+* TM coded 0->1111, 1->1101 (weights 4,3)
+   f = 0.8750, gamma = +0.3868, gamma+ est = +0.3891, c* est = 0.6693, rep est = 2.477 (Lemma B needs rep < 1+1/gamma+ = 3.570)
+   margins M(N')-(1/3)log2(eN'):   106.0     213.1     427.7     857.1    1716.4   witness (t1,t2)=(0,6144)
+   p(n)/n (factors starting before 8192): n=25: 2.72, n=50: 3.04, n=100: 3.20, n=200: 3.24
+   -> EXCLUDED by Lemma B (c* > gamma+, margin large/growing)   [0.5s]
+
+* TM coded 0->11, 1->10 (f=3/4)
+   f = 0.7500, gamma = +0.1887, gamma+ est = +0.1910, c* est = 0.6680, rep est = 2.488 (Lemma B needs rep < 1+1/gamma+ = 6.235)
+   margins M(N')-(1/3)log2(eN'):   181.0     364.2     731.0    1464.8    2932.7   witness (t1,t2)=(0,6144)
+   p(n)/n (factors starting before 8192): n=25: 3.04, n=50: 3.20, n=100: 3.24, n=200: 3.26
+   -> EXCLUDED by Lemma B (c* > gamma+, margin large/growing)   [0.5s]
+
+* period-doubling coded by the same 8-blocks
+   f = 0.8750, gamma = +0.3868, gamma+ est = +0.3887, c* est = 0.9998, rep est = 2.001 (Lemma B needs rep < 1+1/gamma+ = 3.572)
+   margins M(N')-(1/3)log2(eN'):   230.1     465.3     935.8    1877.3    3760.6   witness (t1,t2)=(4094,6142)
+   p(n)/n (factors starting before 8192): n=25: 1.72, n=50: 1.68, n=100: 1.66, n=200: 1.65
+   -> EXCLUDED by Lemma B (c* > gamma+, margin large/growing)   [0.4s]
+
+* Rudin-Shapiro coded by the same 8-blocks
+   f = 0.8750, gamma = +0.3868, gamma+ est = +0.3887, c* est = 0.5059, rep est = 2.954 (Lemma B needs rep < 1+1/gamma+ = 3.573)
+   margins M(N')-(1/3)log2(eN'):    30.3      57.1     114.7     230.3     461.7   witness (t1,t2)=(0,4096)
+   p(n)/n (factors starting before 8192): n=25: 3.20, n=50: 6.56, n=100: 7.52, n=200: 7.76
+   -> EXCLUDED by Lemma B (c* > gamma+, margin large/growing)   [0.5s]
+
+* primitive 2-uniform morphism, 4 letters, distinct 8-blocks of weight 7
+   f = 0.8750, gamma = +0.3868, gamma+ est = +0.3889, c* est = 0.3594, rep est = 3.776 (Lemma B needs rep < 1+1/gamma+ = 3.571)
+   margins M(N')-(1/3)log2(eN'):     5.8       5.4       5.1       4.8       4.4   witness (t1,t2)=(3,4)
+   p(n)/n (factors starting before 8192): n=25: 6.16, n=50: 8.32, n=100: 8.74, n=200: 8.75
+   -> NOT excluded by Lemma B (c* < gamma+, margin bounded)   [0.5s]
+
+* primitive 2-uniform morphism, 16 letters, distinct 8-blocks of weight 6
+   f = 0.7500, gamma = +0.1887, gamma+ est = +0.1920, c* est = 0.2016, rep est = 5.961 (Lemma B needs rep < 1+1/gamma+ = 6.208)
+   margins M(N')-(1/3)log2(eN'):     4.5       4.4      12.3      27.4      56.5   witness (t1,t2)=(4095,5119)
+   p(n)/n (factors starting before 8192): n=25: 46.36, n=50: 43.76, n=100: 35.34, n=200: 25.48
+   -> unclear at this N   [0.6s]
+
+* primitive 2-uniform morphism, 64 letters, distinct 12-blocks of weight 10
+   f = 0.8334, gamma = +0.3209, gamma+ est = +0.3244, c* est = 0.1134, rep est = 9.816 (Lemma B needs rep < 1+1/gamma+ = 4.082)
+   margins M(N')-(1/3)log2(eN'):    12.8      12.4      12.1      11.8      11.4   witness (t1,t2)=(4,5)
+   p(n)/n (factors starting before 8192): n=25: 125.80, n=50: 106.80, n=100: 67.43, n=200: 37.09
+   -> NOT excluded by Lemma B (c* < gamma+, margin bounded)   [0.5s]
+
+* primitive 4-uniform morphism, 64 letters, distinct 12-blocks of weight 10
+   f = 0.8333, gamma = +0.3207, gamma+ est = +0.3243, c* est = 0.0852, rep est = 12.735 (Lemma B needs rep < 1+1/gamma+ = 4.083)
+   margins M(N')-(1/3)log2(eN'):    10.9      10.6      10.2       9.9       9.6   witness (t1,t2)=(9,16)
+   p(n)/n (factors starting before 8192): n=25: 158.48, n=50: 126.40, n=100: 72.18, n=200: 40.95
+   -> NOT excluded by Lemma B (c* < gamma+, margin bounded)   [0.4s]
+
+* primitive 2-uniform morphism, 256 letters, distinct 16-blocks of weight 13
+   f = 0.8125, gamma = +0.2878, gamma+ est = +0.2918, c* est = 0.0646, rep est = 17.860 (Lemma B needs rep < 1+1/gamma+ = 4.427)
+   margins M(N')-(1/3)log2(eN'):     5.8       5.5       5.1       4.8       4.5   witness (t1,t2)=(0,41)
+   p(n)/n (factors starting before 8192): n=25: 223.24, n=50: 143.16, n=100: 78.30, n=200: 40.67
+   -> NOT excluded by Lemma B (c* < gamma+, margin bounded)   [0.5s]
+
+* Tribonacci (Arnoux-Rauzy) coded by distinct 4-blocks of weight 3
+   f = 0.7500, gamma = +0.1887, gamma+ est = +0.1910, c* est = 1.1909, rep est = 1.842 (Lemma B needs rep < 1+1/gamma+ = 6.235)
+   margins M(N')-(1/3)log2(eN'):   316.4     588.7    2012.4    3708.7    6830.1   witness (t1,t2)=(0,6820)
+   p(n)/n (factors starting before 8192): n=25: 2.24, n=50: 2.12, n=100: 2.06, n=200: 2.03
+   -> EXCLUDED by Lemma B (c* > gamma+, margin large/growing)   [0.5s]
+
+* control: Bernoulli(0.75) random word (positive entropy)
+   f = 0.7499, gamma = +0.1885, gamma+ est = +0.2263, c* est = 0.0383, rep est = nan (Lemma B needs rep < 1+1/gamma+ = 5.418)
+   margins M(N')-(1/3)log2(eN'):     6.4       6.1       5.7       5.4       5.1   witness (t1,t2)=(0,27)
+   p(n)/n (factors starting before 8192): n=25: 319.72, n=50: 163.84, n=100: 81.92, n=200: 40.96
+   -> NOT excluded by Lemma B (c* < gamma+, margin bounded)   [0.6s]
+
+SUMMARY  (gamma, gamma+ est, c* est, rep est, margin growth 1024->8192, verdict)
+  Sturmian slope golden = 0.6180, intercept 0                        g=-0.021 g+=-0.020 c*=1.618 rep=  1.62 dM=  8022.0  EXCLUDED
+  Sturmian slope (sqrt5+1)/5 = 0.6472, intercept 0                   g=+0.026 g+=+0.026 c*=3.449 rep=  1.05 dM= 10202.8  EXCLUDED by Lemma B
+  Sturmian slope 1/sqrt2 = 0.7071, intercept 0                       g=+0.121 g+=+0.121 c*=2.414 rep=  1.41 dM=  6388.6  EXCLUDED by Lemma B
+  Sturmian slope pi/4 = 0.7854, intercept 0                          g=+0.245 g+=+0.245 c*=31.000 rep=  1.07 dM=    -1.0  EXCLUDED by Lemma B
+  Sturmian slope sqrt3/2 = 0.8660, intercept 0                       g=+0.373 g+=+0.373 c*=4.626 rep=  1.16 dM= 11115.2  EXCLUDED by Lemma B
+  Sturmian slope sqrt2-1/2 = 0.9142, intercept 0                     g=+0.449 g+=+0.449 c*=10.646 rep=  1.10 dM= 11297.8  EXCLUDED by Lemma B
+  Sturmian slope pi/4, intercept 0.3142                              g=+0.245 g+=+0.246 c*=31.000 rep=  1.22 dM=    -1.0  EXCLUDED by Lemma B
+  Thue-Morse itself (f=1/2)                                          g=-0.208 g+=-0.206 c*=0.667 rep=  2.50 dM=  3583.0  EXCLUDED
+  TM coded 0->11101111, 1->11111011 (const weight 7/8)               g=+0.387 g+=+0.389 c*=0.671 rep=  2.47 dM=  1503.3  EXCLUDED by Lemma B
+  TM coded 0->1111, 1->1101 (weights 4,3)                            g=+0.387 g+=+0.389 c*=0.669 rep=  2.48 dM=  1503.3  EXCLUDED by Lemma B
+  TM coded 0->11, 1->10 (f=3/4)                                      g=+0.189 g+=+0.191 c*=0.668 rep=  2.49 dM=  2568.4  EXCLUDED by Lemma B
+  period-doubling coded by the same 8-blocks                         g=+0.387 g+=+0.389 c*=1.000 rep=  2.00 dM=  3295.3  EXCLUDED by Lemma B
+  Rudin-Shapiro coded by the same 8-blocks                           g=+0.387 g+=+0.389 c*=0.506 rep=  2.95 dM=   404.6  EXCLUDED by Lemma B
+  primitive 2-uniform morphism, 4 letters, distinct 8-blocks of weig g=+0.387 g+=+0.389 c*=0.359 rep=  3.78 dM=    -1.0  NOT excluded by Lemma B
+  primitive 2-uniform morphism, 16 letters, distinct 8-blocks of wei g=+0.189 g+=+0.192 c*=0.202 rep=  5.96 dM=    52.1  unclear at this N
+  primitive 2-uniform morphism, 64 letters, distinct 12-blocks of we g=+0.321 g+=+0.324 c*=0.113 rep=  9.82 dM=    -1.0  NOT excluded by Lemma B
+  primitive 4-uniform morphism, 64 letters, distinct 12-blocks of we g=+0.321 g+=+0.324 c*=0.085 rep= 12.73 dM=    -1.0  NOT excluded by Lemma B
+  primitive 2-uniform morphism, 256 letters, distinct 16-blocks of w g=+0.288 g+=+0.292 c*=0.065 rep= 17.86 dM=    -1.0  NOT excluded by Lemma B
+  Tribonacci (Arnoux-Rauzy) coded by distinct 4-blocks of weight 3   g=+0.189 g+=+0.191 c*=1.191 rep=  1.84 dM=  6241.4  EXCLUDED by Lemma B
+  control: Bernoulli(0.75) random word (positive entropy)            g=+0.189 g+=+0.226 c*=0.038 rep=   nan dM=    -1.0  NOT excluded by Lemma B

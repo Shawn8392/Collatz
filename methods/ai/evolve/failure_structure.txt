@@ -1,0 +1,18 @@
+1. symbolic verifier, depth A = 60 (programs in the symbolic fragment)
+   logv2_tight                  proved fraction 0.999999985099 (bits 26.0); 1 unresolved, 30 failed classes: (u = 1152921504606846964 mod 2^60, undecided; near G-preimage of 0 via 100); (u = 576460752303423476 mod 2^60, failed; near G-preimage of 0 via NONE); (u = 288230376151711732 mod 2^59, failed; near G-preimage of 0 via NONE); (u = 144115188075855860 mod 2^58, failed; near G-preimage of 0 via NONE)
+   Lend                         proved fraction 0.999999985099 (bits 26.0); 1 unresolved, 30 failed classes: (u = 1152921504606846964 mod 2^60, undecided; near G-preimage of 0 via 100); (u = 576460752303423476 mod 2^60, failed; near G-preimage of 0 via NONE); (u = 288230376151711732 mod 2^59, failed; near G-preimage of 0 via NONE); (u = 144115188075855860 mod 2^58, failed; near G-preimage of 0 via NONE)
+   L2 + v2 at P^2               proved fraction 0.999999999069 (bits 30.0); 4 unresolved, 96 failed classes: (u = 512409557603043060 mod 2^60, undecided; near G-preimage of 0 via 100101100); (u = 384307168202282196 mod 2^60, undecided; near G-preimage of 0 via 100100100); (u = 128102389400760736 mod 2^60, undecided; near G-preimage of 0 via 101100100); (u = 170803185867681024 mod 2^60, undecided; near G-preimage of 0 via 101101100)
+2. chains of 6 segments with expanding segments (all m_i in [9, 14]), 200 integers each
+   logv2_tight                  failing steps  1000 of 14902 (0.0671); steps matching rule '100-step into run >= 9': 1000; agreement with rule 1.0000
+   Lend                         failing steps  1000 of 14902 (0.0671); steps matching rule '100-step into run >= 9': 1000; agreement with rule 1.0000
+   record J=1                   failing steps  1000 of 14902 (0.0671); steps matching rule '100-step into run >= 9': 1000; agreement with rule 0.8658
+   record J=3                   failing steps  1000 of 14902 (0.0671); steps matching rule '100-step into run >= 9': 1000; agreement with rule 0.8658
+   L2 + v2 at P^2               failing steps  1000 of 14902 (0.0671); steps matching rule '100-step into run >= 9': 1000; agreement with rule 0.8658
+   2-adic future/3-adic past    failing steps  1000 of 14902 (0.0671); steps matching rule '100-step into run >= 9': 1000; agreement with rule 1.0000
+2. chains of 6 segments with contracting segments (all m_i in [0, 8]), 200 integers each
+   logv2_tight                  failing steps     0 of 6029 (0.0000); steps matching rule '100-step into run >= 9': 0; agreement with rule 1.0000
+   Lend                         failing steps     0 of 6029 (0.0000); steps matching rule '100-step into run >= 9': 0; agreement with rule 1.0000
+   record J=1                   failing steps     0 of 6029 (0.0000); steps matching rule '100-step into run >= 9': 0; agreement with rule 1.0000
+   record J=3                   failing steps     0 of 6029 (0.0000); steps matching rule '100-step into run >= 9': 0; agreement with rule 1.0000
+   L2 + v2 at P^2               failing steps     0 of 6029 (0.0000); steps matching rule '100-step into run >= 9': 0; agreement with rule 1.0000
+   2-adic future/3-adic past    failing steps     0 of 6029 (0.0000); steps matching rule '100-step into run >= 9': 0; agreement with rule 1.0000

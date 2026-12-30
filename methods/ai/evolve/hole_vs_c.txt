@@ -1,0 +1,9 @@
+3x+1: median Z_3m (m=10..34) = 2.26, mean log2 Z = +1.18, frac Z<0.69 = 0.08
+3x+5: median Z_3m (m=10..34) = 0.00, mean log2 Z = -44.00, frac Z<0.69 = 1.00
+3x+7: median Z_3m (m=10..34) = 1.81, mean log2 Z = +0.19, frac Z<0.69 = 0.24
+3x+11: median Z_3m (m=10..34) = 0.92, mean log2 Z = -0.94, frac Z<0.69 = 0.48
+3x+13: median Z_3m (m=10..34) = 0.79, mean log2 Z = -0.38, frac Z<0.69 = 0.44
+3x+17: median Z_3m (m=10..34) = 1.52, mean log2 Z = +0.51, frac Z<0.69 = 0.20
+3x+19: median Z_3m (m=10..34) = 1.14, mean log2 Z = +0.09, frac Z<0.69 = 0.28
+3x+23: median Z_3m (m=10..34) = 1.19, mean log2 Z = -0.17, frac Z<0.69 = 0.32
+(Exp(1): median 0.69, mean log2 = -0.83, frac<0.69 = 0.5)

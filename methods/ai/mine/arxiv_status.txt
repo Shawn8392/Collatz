@@ -1,0 +1,280 @@
+# Live arXiv status (curl of arxiv.org/abs/ID, 24 Dec 2026). Run: python3 -I arxiv_status.py OUTDIR IDs
+== 2310.12703
+   title: Totally real cubic numbers are well approximable
+   authors: Alan Haynes
+   history: From: Alan Haynes [ view email ] [v1] Thu, 19 Oct 2023 12:55:21 UTC (7 KB) [v2] Sat, 21 Oct 2023 22:21:28 UTC (1 KB) (withdrawn)
+   comments: Nikolay Moshchevitin pointed out an error in the last displayed equation: the claim that it is a subset of A_uR_T is not true. u_1 can fluctuate by a multiplicative factor of up to kappa. This forces the last part of the argument to sample a geometric subsequence of the unipotent flow. We acknowledge this is a non-trivial gap, and withdraw our claim of having solved this problem
+   WITHDRAWN: True
+== 2601.22401
+   title: Semi-Autonomous Mathematics Discovery with Gemini: A Case Study on the Erdős Problems
+   authors: Tony Feng , Trieu Trinh , Garrett Bingham , Jiwon Kang , Shengtong Zhang , Sang-hyun Kim , Kevin Barreto , Carl Schildkraut , Junehyuk Jung , Jaehyeon Seo , Carlo Pagano , Yuri Chervonyi , Dawsen Hwan
+   history: From: Tony Feng [ view email ] [v1] Thu, 29 Jan 2026 23:15:36 UTC (128 KB) [v2] Mon, 2 Feb 2026 15:48:46 UTC (128 KB) [v3] Thu, 5 Feb 2026 17:48:07 UTC (129 KB)
+   comments: Reclassify Erdos-935 as Independent Rediscovery, bringing the number of autonomous solutions down to 5. (Explanation in Addendum 4.1) Elaborate on Footnote 3. Slightly reword various phrases in the Introduction in response to feedback
+   WITHDRAWN: False
+== 2603.11066
+   title: Exploring Collatz Dynamics with Human-LLM Collaboration
+   authors: Edward Y. Chang
+   history: From: Edward Chang [ view email ] [v1] Tue, 10 Mar 2026 02:07:00 UTC (33 KB) [v2] Tue, 17 Mar 2026 17:21:23 UTC (4,125 KB) [v3] Tue, 24 Mar 2026 23:01:19 UTC (4,141 KB) [v4] Mon, 30 Mar 2026 04:44:40 UTC (4,147 KB) [v5] Mon, 6 Apr 2026 00:48:11 UTC (4,184 KB) [v6] Wed, 22 Apr 2026 21:59:48 UTC (4,279 KB) [v7] Mon, 14 Dec 2026 06:49:35 UTC (4,280 KB)
+   comments: 233 pages, 11 figures, 52 tables
+   WITHDRAWN: False
+== 2511.10811
+   title: Transformers know more than they can tell -- Learning the Collatz sequence
+   authors: François Charton , Ashvni Narayanan
+   history: From: François Charton [ view email ] [v1] Thu, 13 Nov 2025 21:23:24 UTC (1,648 KB)
+   WITHDRAWN: False
+== 2105.14697
+   title: An Automated Approach to the Collatz Conjecture
+   authors: Emre Yolcu , Scott Aaronson , Marijn J.H. Heule
+   history: From: Emre Yolcu [ view email ] [v1] Mon, 31 May 2021 04:28:48 UTC (45 KB) [v2] Sat, 20 Aug 2022 14:15:29 UTC (90 KB) [v3] Sat, 31 Dec 2022 19:28:00 UTC (91 KB)
+   WITHDRAWN: False
+== 2101.12747
+   title: The 3x+1 Periodicity Conjeture in $\mathbb{R}$
+   authors: Josefina López , Peter Stoll
+   history: From: Josefina López [ view email ] [v1] Fri, 29 Jan 2021 18:58:24 UTC (1,430 KB)
+   comments: 51 pages, 18 figures
+   WITHDRAWN: False
+== 2603.16794
+   title: Fractional parts of powers of negative rationals
+   authors: Qing Lu , Weizhe Zheng
+   history: From: Weizhe Zheng [ view email ] [v1] Tue, 17 Mar 2026 17:03:45 UTC (8 KB) [v2] Tue, 24 Mar 2026 05:18:13 UTC (8 KB) [v3] Wed, 17 Jun 2026 06:25:00 UTC (8 KB) [v4] Fri, 4 Sep 2026 01:07:18 UTC (8 KB)
+   comments: 9 pages. v4: fixed typos
+   WITHDRAWN: False
+== math/0611622
+   title: About the fractional parts of the powers of the rational numbers
+   authors: Bakir Farhi
+   history: From: Bakir Farhi [ view email ] [v1] Mon, 20 Nov 2006 22:58:02 UTC (5 KB)
+   comments: 5 pages
+   WITHDRAWN: False
+== 1408.6884
+   title: $3x+1$ inverse orbit generating functions almost always have natural boundaries
+   authors: Jason P. Bell , Jeffrey C. Lagarias
+   history: From: Jeffrey C. Lagarias [ view email ] [v1] Thu, 28 Aug 2014 23:34:00 UTC (18 KB)
+   comments: 15 pages
+   WITHDRAWN: False
+== math/0511674
+   title: On the complexity of algebraic number I. Expansions in integer bases
+   authors: Boris Adamczewski (ICJ), Yann Bugeaud (IRMA)
+   history: From: Boris Adamczewski [ view email ] [via CCSD proxy] [v1] Mon, 28 Nov 2005 12:48:53 UTC (17 KB)
+   WITHDRAWN: False
+== 1510.00279
+   title: A new complexity function, repetitions in Sturmian words, and irrationality exponents of Sturmian numbers
+   authors: Yann Bugeaud , Dong Han Kim
+   history: From: Dong Han Kim [ view email ] [v1] Thu, 1 Oct 2015 15:15:26 UTC (30 KB) [v2] Sat, 7 Jan 2017 06:21:47 UTC (29 KB) [v3] Wed, 23 Aug 2017 10:58:34 UTC (28 KB)
+   comments: 38 pages
+   WITHDRAWN: False
+== 2408.15403
+   title: The linear independence of $1$, $ζ(2)$, and $L(2,χ_{-3})$
+   authors: Frank Calegari , Vesselin Dimitrov , Yunqing Tang
+   history: From: Frank Calegari [ view email ] [v1] Tue, 27 Aug 2024 20:54:15 UTC (3,752 KB) [v2] Mon, 16 Sep 2024 18:04:56 UTC (3,753 KB)
+   comments: 218 pages, comments welcome, minor expository changes, this is the submitted version of the paper
+   WITHDRAWN: False
+== 2607.11648
+   title: Superlinear complexity of the $(3/2)^n$ steering word
+   authors: Ralf Stephan
+   history: From: Ralf Stephan [ view email ] [v1] Mon, 13 Jul 2026 15:02:04 UTC (12 KB) [v2] Tue, 14 Jul 2026 15:47:02 UTC (14 KB) [v3] Mon, 3 Aug 2026 08:59:20 UTC (53 KB) [v4] Sun, 18 Oct 2026 10:46:33 UTC (47 KB)
+   comments: simplified proof; general improvements; added specific MSC classes
+   WITHDRAWN: False
+== math/0205002
+   title: Bounds for the 3x+1 Problem using Difference Inequalities
+   authors: Ilia Krasikov , Jeffrey C. Lagarias
+   history: From: Jeffrey C. Lagarias [ view email ] [v1] Tue, 30 Apr 2002 21:57:00 UTC (26 KB)
+   comments: 21 pages latex, 3 figures
+   WITHDRAWN: False
+== 1909.03562
+   title: Almost all orbits of the Collatz map attain almost bounded values
+   authors: Terence Tao
+   history: From: Terence C. Tao [ view email ] [v1] Sun, 8 Sep 2019 23:15:50 UTC (151 KB) [v2] Fri, 13 Sep 2019 15:57:16 UTC (152 KB) [v3] Sun, 7 Jun 2020 00:21:12 UTC (153 KB) [v4] Sat, 18 Sep 2021 02:36:43 UTC (1,084 KB) [v5] Tue, 15 Feb 2022 21:02:29 UTC (1,198 KB) [v6] Mon, 6 Jul 2026 23:05:43 UTC (1,198 KB) [v7] Thu, 16 Jul 2026 05:37:32 UTC (1,198 KB)
+   comments: 58 pages, 4 figures. Two more minor typos corrected, and one medium typo (affecting the statement of Lemma 7.9) corrected
+   WITHDRAWN: False
+== math/0608208
+   title: The 3x+1 Problem: An Annotated Bibliography, II (2000-2009)
+   authors: Jeffrey C. Lagarias
+   history: From: Jeffrey C. Lagarias [ view email ] [v1] Wed, 9 Aug 2006 01:48:09 UTC (25 KB) [v2] Mon, 16 Apr 2007 03:58:46 UTC (27 KB) [v3] Tue, 22 Apr 2008 01:23:56 UTC (30 KB) [v4] Tue, 29 Jul 2008 17:23:22 UTC (45 KB) [v5] Thu, 27 Aug 2009 22:47:29 UTC (48 KB) [v6] Sun, 12 Feb 2012 05:53:58 UTC (51 KB)
+   comments: 42 pages; will be periodically updated, cover papers till 2009+ later papers preprints by 2009; sequel to arXiv:math.NT/0309224 ; v4 now runs from 2000 rather than 2001, 121 entries; v5 40 pages, 126 entries, v6 42 pages, 134 enries
+   WITHDRAWN: False
+== 2603.22045
+   title: Alternating geometric progressions modulo one and Sturmian words
+   authors: Qing Lu , Weizhe Zheng
+   history: From: Weizhe Zheng [ view email ] [v1] Mon, 23 Mar 2026 14:46:59 UTC (13 KB) [v2] Thu, 2 Apr 2026 08:33:34 UTC (13 KB) [v3] Thu, 23 Jul 2026 13:53:34 UTC (13 KB)
+   comments: 13 pages. v3: fixed typos
+   WITHDRAWN: False
+== 2604.14036
+   title: Distribution modulo one of linear recurrent sequences
+   authors: Zhangchi Chen , Zihao Ye , Weizhe Zheng
+   history: From: Weizhe Zheng [ view email ] [v1] Wed, 15 Apr 2026 16:15:33 UTC (16 KB) [v2] Mon, 31 Aug 2026 08:25:57 UTC (16 KB) [v3] Mon, 21 Dec 2026 15:14:03 UTC (16 KB)
+   comments: 12 pages. Corollary 1.5 improved. This is an expanded version of Section 4 of arXiv:2511.21324v3
+   WITHDRAWN: False
+== 0907.2430
+   title: Extremal properties of (epi)Sturmian sequences and distribution modulo 1
+   authors: Jean-Paul Allouche , Amy Glen
+   history: From: Jean-Paul Allouche [ view email ] [v1] Tue, 14 Jul 2009 19:36:52 UTC (31 KB)
+   WITHDRAWN: False
+== math/0512006
+   title: Ternary expansions of powers of 2
+   authors: Jeffrey C. Lagarias
+   history: From: Jeffrey C. Lagarias [ view email ] [v1] Thu, 1 Dec 2005 05:06:13 UTC (20 KB) [v2] Thu, 1 Mar 2007 00:10:06 UTC (20 KB) [v3] Thu, 10 May 2007 22:25:17 UTC (21 KB) [v4] Fri, 11 Jul 2008 20:54:18 UTC (32 KB)
+   comments: 28 pages latex; v4 major revision, much more detail to proofs, added material on intersections of Cantor sets
+   WITHDRAWN: False
+== 2105.06440
+   title: Powers of 3 with few nonzero bits and a conjecture of Erdős
+   authors: Vassil S. Dimitrov , Everett W. Howe
+   history: From: Everett W. Howe [ view email ] [v1] Thu, 13 May 2021 17:33:11 UTC (22 KB) [v2] Sun, 4 Jul 2021 22:21:12 UTC (26 KB) [v3] Tue, 16 May 2023 15:19:45 UTC (29 KB) [v4] Mon, 3 Jul 2023 13:49:55 UTC (37 KB)
+   comments: Corrected typos. Final version, 18 pages. To appear in the Rocky Mountain Journal of Mathematics
+   WITHDRAWN: False
+== 1605.02839
+   title: The growth of digital sums of powers of 2
+   authors: David G. Radcliffe
+   history: From: David G. Radcliffe [ view email ] [v1] Tue, 10 May 2016 04:14:52 UTC (2 KB)
+   comments: 3 pages
+   WITHDRAWN: False
+== 2506.13131
+   title: AlphaEvolve: A coding agent for scientific and algorithmic discovery
+   authors: Alexander Novikov , Ngân Vũ , Marvin Eisenberger , Emilien Dupont , Po-Sen Huang , Adam Zsolt Wagner , Sergey Shirobokov , Borislav Kozlovskii , Francisco J. R. Ruiz , Abbas Mehrabian , M. Pawan Kumar
+   history: From: Matej Balog [ view email ] [v1] Mon, 16 Jun 2025 06:37:18 UTC (2,574 KB)
+   WITHDRAWN: False
+== 2511.02864
+   title: Mathematical exploration and discovery at scale
+   authors: Bogdan Georgiev , Javier Gómez-Serrano , Terence Tao , Adam Zsolt Wagner
+   history: From: Adam Zsolt Wagner [ view email ] [v1] Mon, 3 Nov 2025 16:04:07 UTC (11,286 KB) [v2] Mon, 15 Dec 2025 02:15:40 UTC (11,286 KB) [v3] Mon, 22 Dec 2025 12:49:01 UTC (11,286 KB)
+   comments: 81 pages, 35 figures
+   WITHDRAWN: False
+== 2411.00566
+   title: PatternBoost: Constructions in Mathematics with a Little Help from AI
+   authors: François Charton , Jordan S. Ellenberg , Adam Zsolt Wagner , Geordie Williamson
+   history: From: Jordan S. Ellenberg [ view email ] [v1] Fri, 1 Nov 2024 13:23:58 UTC (2,528 KB)
+   comments: 32 pages
+   WITHDRAWN: False
+== 2104.14516
+   title: Constructions in combinatorics via neural networks
+   authors: Adam Zsolt Wagner
+   history: From: Adam Zsolt Wagner [ view email ] [v1] Thu, 29 Apr 2021 17:32:56 UTC (1,415 KB)
+   comments: 23 pages, 13 figures
+   WITHDRAWN: False
+== 1402.2184
+   title: A SAT Attack on the Erdos Discrepancy Conjecture
+   authors: Boris Konev , Alexei Lisitsa
+   history: From: Boris Konev [ view email ] [v1] Mon, 10 Feb 2014 15:33:07 UTC (9 KB) [v2] Mon, 17 Feb 2014 09:06:41 UTC (9 KB)
+   comments: 8 pages. The description of the automata is clarified
+   WITHDRAWN: False
+== 1509.05363
+   title: The Erdos discrepancy problem
+   authors: Terence Tao
+   history: From: Terence C. Tao [ view email ] [v1] Thu, 17 Sep 2015 18:32:53 UTC (15 KB) [v2] Fri, 25 Sep 2015 19:45:17 UTC (17 KB) [v3] Wed, 7 Oct 2015 05:59:48 UTC (20 KB) [v4] Wed, 4 Nov 2015 18:47:41 UTC (21 KB) [v5] Tue, 10 Nov 2015 17:33:38 UTC (21 KB) [v6] Fri, 13 Jan 2017 20:51:56 UTC (53 KB)
+   comments: 29 pages, no figures. Formatted using the Discrete Analysis style file
+   WITHDRAWN: False
+== 2403.00737
+   title: Happy Ending: An Empty Hexagon in Every Set of 30 Points
+   authors: Marijn J.H. Heule , Manfred Scheucher
+   history: From: Marijn Heule [ view email ] [v1] Fri, 1 Mar 2024 18:35:12 UTC (134 KB)
+   WITHDRAWN: False
+== 2605.22763
+   title: Advancing Mathematics Research with AI-Driven Formal Proof Search
+   authors: George Tsoukalas , Anton Kovsharov , Sergey Shirobokov , Anja Surina , Moritz Firsching , Gergely Bérczi , Francisco J. R. Ruiz , Arun Suggala , Adam Zsolt Wagner , Eric Wieser , Lei Yu , Aja Huang , 
+   history: From: Swarat Chaudhuri [ view email ] [v1] Thu, 21 May 2026 17:24:57 UTC (1,291 KB) [v2] Mon, 8 Jun 2026 12:23:48 UTC (1,301 KB)
+   WITHDRAWN: False
+== 2601.07421
+   title: Resolution of Erdős Problem #728: a writeup of Aristotle's Lean proof
+   authors: Nat Sothanaphan
+   history: From: Nat Sothanaphan [ view email ] [v1] Mon, 12 Jan 2026 11:05:22 UTC (12 KB) [v2] Tue, 13 Jan 2026 11:31:57 UTC (181 KB) [v3] Thu, 15 Jan 2026 17:21:08 UTC (183 KB) [v4] Tue, 20 Jan 2026 15:06:22 UTC (187 KB) [v5] Mon, 26 Jan 2026 17:28:49 UTC (187 KB)
+   comments: 20 pages, 1 figure
+   WITHDRAWN: False
+== 2602.10177
+   title: Towards Autonomous Mathematics Research
+   authors: Tony Feng , Trieu H. Trinh , Garrett Bingham , Dawsen Hwang , Yuri Chervonyi , Junehyuk Jung , Joonkyung Lee , Carlo Pagano , Sang-hyun Kim , Federico Pasqualotto , Sergei Gukov , Jonathan N. Lee , Ju
+   history: From: Tony Feng [ view email ] [v1] Tue, 10 Feb 2026 18:50:15 UTC (2,611 KB) [v2] Thu, 12 Feb 2026 18:27:29 UTC (2,612 KB) [v3] Fri, 6 Mar 2026 15:41:44 UTC (2,643 KB)
+   comments: 42 pages, updated with summary of FirstProof results. Accompanied blog post this https URL
+   WITHDRAWN: False
+== math/0403522
+   title: On the rational approximations to the powers of an algebraic number
+   authors: Pietro Corvaja , Umberto Zannier
+   history: From: Pietro Corvaja [ view email ] [v1] Tue, 30 Mar 2004 16:24:16 UTC (14 KB)
+   comments: 12 pages, plain Tex
+   WITHDRAWN: False
+== math/0411140
+   title: The 3x+1 Semigroup
+   authors: David Applegate , Jeffrey C. Lagarias
+   history: From: Jeffrey C. Lagarias [ view email ] [v1] Sun, 7 Nov 2004 01:32:22 UTC (14 KB) [v2] Wed, 4 May 2005 18:03:33 UTC (14 KB)
+   comments: 16 pages, latex; minor changes
+   WITHDRAWN: False
+== 2601.12753
+   title: Non-Wieferich property of prime ideals and a conjecture of Erdös
+   authors: Ruofan Li , Jiuzhou Zhao
+   history: From: Jiuzhou Zhao [ view email ] [v1] Mon, 19 Jan 2026 06:19:52 UTC (11 KB)
+   WITHDRAWN: False
+== 2610.03789
+   title: Repunit Coordinates for the Erdős Ternary-Digit Problem
+   authors: Michael A. Idowu
+   history: From: Michael Idowu [ view email ] [v1] Wed, 30 Sep 2026 20:41:49 UTC (21 KB)
+   comments: 26 pages, 2 figures, 5 tables. Includes reproducible finite-depth computations and an explicit search protocol. No proof of the Erdos conjecture is claimed
+   WITHDRAWN: False
+== 2501.00850
+   title: The joint distribution of binary and ternary digits sums
+   authors: Michael Drmota , Lukas Spiegelhofer
+   history: From: Lukas Spiegelhofer [ view email ] [v1] Wed, 1 Jan 2025 14:19:28 UTC (35 KB)
+   comments: 24 pages
+   WITHDRAWN: False
+== 1811.11073
+   title: An improvement on Furstenberg's intersection problem
+   authors: Han Yu
+   history: From: Han Yu [ view email ] [v1] Tue, 27 Nov 2018 16:16:16 UTC (314 KB) [v2] Fri, 26 Feb 2021 19:22:37 UTC (29 KB) [v3] Fri, 11 Jun 2021 20:57:47 UTC (29 KB)
+   comments: Accepted in Transactions of the american mathematical society
+   WITHDRAWN: False
+== 1609.08053
+   title: A proof of Furstenberg's conjecture on the intersections of $\times p$ and $\times q$-invariant sets
+   authors: Meng Wu
+   history: From: Meng Wu [ view email ] [v1] Mon, 26 Sep 2016 16:34:57 UTC (38 KB) [v2] Mon, 17 Oct 2016 16:11:09 UTC (39 KB) [v3] Thu, 7 Feb 2019 15:10:14 UTC (39 KB)
+   comments: 37 pages, v2: Typos fixed, Other small changes; v3: incorporates referee's suggestions, many small fixes, main results unchanged, To appear in Annals of Math
+   WITHDRAWN: False
+== 1609.07802
+   title: On Furstenberg's intersection conjecture, self-similar measures, and the $L^q$ norms of convolutions
+   authors: Pablo Shmerkin
+   history: From: Pablo Shmerkin [ view email ] [v1] Sun, 25 Sep 2016 21:16:54 UTC (58 KB) [v2] Wed, 18 Oct 2017 17:34:07 UTC (59 KB) [v3] Wed, 21 Nov 2018 15:05:31 UTC (61 KB)
+   comments: 68 pages. v2: many small fixes, main results unchanged. v3: incorporates referees' suggestions, added further details to some proofs. To appear in Annals of Math
+   WITHDRAWN: False
+== 1302.5792
+   title: Equidistribution from Fractals
+   authors: Michael Hochman , Pablo Shmerkin
+   history: From: Michael Hochman [ view email ] [v1] Sat, 23 Feb 2013 12:42:35 UTC (45 KB) [v2] Wed, 7 Aug 2013 11:09:03 UTC (45 KB) [v3] Mon, 8 Dec 2014 07:20:27 UTC (47 KB)
+   comments: 46 pages. v3: minor corrections and elaborations
+   WITHDRAWN: False
+== math/0312440
+   title: Open Diophantine Problems
+   authors: Michel Waldschmidt
+   history: From: Waldschmidt [ view email ] [v1] Wed, 24 Dec 2003 06:58:45 UTC (67 KB) [v2] Sat, 24 Jan 2004 23:28:12 UTC (71 KB)
+   comments: 58 pages. to appear in the Moscow Mathematical Journal vo. 4 N.1 (2004) dedicated to Pierre Cartier
+   WITHDRAWN: False
+== 2311.16596
+   title: Continued fractions of cubic irrationalities
+   authors: Wadim Zudilin
+   history: From: Wadim Zudilin [ view email ] [v1] Tue, 28 Nov 2023 08:31:47 UTC (6 KB)
+   comments: 3! pages
+   WITHDRAWN: False
+== 2610.07471
+   title: Gaps theorems for linear forms with cubic coefficients
+   authors: Alan Haynes
+   history: From: Alan Haynes [ view email ] [v1] Mon, 5 Oct 2026 22:37:20 UTC (16 KB)
+   comments: 15 pages
+   WITHDRAWN: False
+== 1204.3904
+   title: Strongly sufficient sets and the distribution of arithmetic sequences in the 3x+1 graph
+   authors: Keenan Monks , Kenneth G. Monks , Kenneth M. Monks , Maria Monks
+   history: From: Ken Monks [ view email ] [v1] Tue, 17 Apr 2012 20:05:03 UTC (64 KB) [v2] Fri, 20 Apr 2012 04:41:58 UTC (64 KB)
+   WITHDRAWN: False
+== 1209.3495
+   title: The Collatz conjecture and De Bruijn graphs
+   authors: Thijs Laarhoven , Benne de Weger
+   history: From: Thijs Laarhoven [ view email ] [v1] Sun, 16 Sep 2012 15:37:48 UTC (15 KB)
+   comments: 9 pages, 8 figures
+   WITHDRAWN: False
+== 1912.10386
+   title: On the co-factors of degree 6 Salem number beta expansions
+   authors: Jacob J. Stockton
+   history: From: Jacob Stockton [ view email ] [v1] Sun, 22 Dec 2019 04:58:29 UTC (24 KB)
+   comments: 28 pages
+   WITHDRAWN: False
+== math/0110089
+   title: Algebraic Generalized Power Series and Automata
+   authors: Kiran S. Kedlaya
+   history: From: Kiran S. Kedlaya [ view email ] [v1] Mon, 8 Oct 2001 21:17:30 UTC (7 KB)
+   comments: 6 pages
+   WITHDRAWN: False

@@ -1,0 +1,105 @@
+ok   T1 LN2_LO <= ln 2 <= LN2_HI
+ok   T1 ln(3/2) enclosure
+ok   T1 D_LO <= delta <= D_HI
+ok   T1 DH / 2^128 >= delta
+ok   T1 (DH - 2^128) / 2^128 >= delta - 1
+ok   T1 EPS = 2^-60 and ONE = 1 in units of 2^-64
+ok   T1 log2(1 + 1/(2^71+1)) = 6.110e-22 < 2^-60
+ok   T2 log2_up(H) and X0 >= log2 H (and within 1/1024) for 362 values of H
+ok   T3 GEOM[n] >= sum_{i<n} delta^i (and tight) for n <= 400
+ok   T4 candidates(U=100000, c=1.00e-03): 96 found, brute force 96
+ok   T4 candidates(U=200000, c=3.33e-05): 7 found, brute force 7
+ok   T4 candidates(U=300000, c=7.00e-05): 21 found, brute force 21
+ok   T4 candidates(U=1000000, c=1.00e-06): 5 found, brute force 5
+ok   T4 candidates(U=987654, c=1.29e-05): 15 found, brute force 15
+ok   T4 candidates(U=1000000, c=1.00e-04): 102 found, brute force 102
+ok   T4 candidates(U=3000000, c=3.00e-05): 94 found, brute force 94
+ok   T4 candidates(U=2000000, c=5.00e-07): 5 found, brute force 5
+ok   T4b m=100: 1139 candidates, 0 < eta_lo <= eta < c for all
+ok   T4b m=110: 124817 candidates, 0 < eta_lo <= eta < c for all
+   m=104 K=4640282259296926456 sum/K=1.1732 rule_out=('n0', 0.015836241371438804, 0)
+ok   T5 chain >= exact-rational chain, max excess 1.14e-06 (m=104 K=4640282259296926456)
+ok   T6 tail_sum(G[J]) == sum(G[J:]) for all J, m=104 K=4640282259296926456
+ok   T7 tail_sum(y) nondecreasing in integer y <= 200, all J, m=104 K=4640282259296926456
+   m=104 K=27444133206411171953 sum/K=0.3126 rule_out=('sum', 0.3125850682448875, 0)
+ok   T5 chain >= exact-rational chain, max excess 1.75e-06 (m=104 K=27444133206411171953)
+ok   T6 tail_sum(G[J]) == sum(G[J:]) for all J, m=104 K=27444133206411171953
+   m=104 K=32084415465708098409 sum/K=0.1697 rule_out=('sum', 0.16968216132972982, 0)
+ok   T5 chain >= exact-rational chain, max excess 1.10e-06 (m=104 K=32084415465708098409)
+ok   T6 tail_sum(G[J]) == sum(G[J:]) for all J, m=104 K=32084415465708098409
+   m=104 K=77692117359936589403 sum/K=0.1108 rule_out=('sum', 0.1107624602758646, 0)
+ok   T5 chain >= exact-rational chain, max excess 1.88e-06 (m=104 K=77692117359936589403)
+ok   T6 tail_sum(G[J]) == sum(G[J:]) for all J, m=104 K=77692117359936589403
+   m=104 K=54888266412822343906 sum/K=0.0992 rule_out=('sum', 0.09918621226464, 0)
+ok   T5 chain >= exact-rational chain, max excess 1.18e-06 (m=104 K=54888266412822343906)
+ok   T6 tail_sum(G[J]) == sum(G[J:]) for all J, m=104 K=54888266412822343906
+   m=104 K=105136250566347761356 sum/K=0.0816 rule_out=('sum', 0.0815952792068147, 0)
+ok   T5 chain >= exact-rational chain, max excess 1.88e-06 (m=104 K=105136250566347761356)
+ok   T6 tail_sum(G[J]) == sum(G[J:]) for all J, m=104 K=105136250566347761356
+   m=107 K=4640282259296926456 sum/K=4.6714 rule_out=('n0', 0.11085368960007162, 0)
+ok   T5 chain >= exact-rational chain, max excess 4.41e-06 (m=107 K=4640282259296926456)
+ok   T6 tail_sum(G[J]) == sum(G[J:]) for all J, m=107 K=4640282259296926456
+ok   T7 tail_sum(y) nondecreasing in integer y <= 200, all J, m=107 K=4640282259296926456
+   m=107 K=27444133206411171953 sum/K=1.2446 rule_out=('n0', 0.04188639485117308, 0)
+ok   T5 chain >= exact-rational chain, max excess 7.18e-06 (m=107 K=27444133206411171953)
+ok   T6 tail_sum(G[J]) == sum(G[J:]) for all J, m=107 K=27444133206411171953
+ok   T7 tail_sum(y) nondecreasing in integer y <= 200, all J, m=107 K=27444133206411171953
+   m=107 K=32084415465708098409 sum/K=0.6756 rule_out=('sum', 0.6756054993769754, 0)
+ok   T5 chain >= exact-rational chain, max excess 4.49e-06 (m=107 K=32084415465708098409)
+ok   T6 tail_sum(G[J]) == sum(G[J:]) for all J, m=107 K=32084415465708098409
+   m=107 K=77692117359936589403 sum/K=0.4410 rule_out=('sum', 0.44101117130365547, 0)
+ok   T5 chain >= exact-rational chain, max excess 7.71e-06 (m=107 K=77692117359936589403)
+ok   T6 tail_sum(G[J]) == sum(G[J:]) for all J, m=107 K=77692117359936589403
+   m=107 K=54888266412822343906 sum/K=0.3949 rule_out=('sum', 0.39491924161752917, 0)
+ok   T5 chain >= exact-rational chain, max excess 4.61e-06 (m=107 K=54888266412822343906)
+ok   T6 tail_sum(G[J]) == sum(G[J:]) for all J, m=107 K=54888266412822343906
+   m=107 K=105136250566347761356 sum/K=0.3249 rule_out=('sum', 0.32487929188289993, 0)
+ok   T5 chain >= exact-rational chain, max excess 7.28e-06 (m=107 K=105136250566347761356)
+ok   T6 tail_sum(G[J]) == sum(G[J:]) for all J, m=107 K=105136250566347761356
+   m=109 K=4640282259296926456 sum/K=11.7349 rule_out=('n0', 0.17419865508582683, 0)
+ok   T5 chain >= exact-rational chain, max excess 1.11e-05 (m=109 K=4640282259296926456)
+ok   T6 tail_sum(G[J]) == sum(G[J:]) for all J, m=109 K=4640282259296926456
+ok   T7 tail_sum(y) nondecreasing in integer y <= 200, all J, m=109 K=4640282259296926456
+   m=109 K=27444133206411171953 sum/K=3.1265 rule_out=('n0', 0.17112957998364756, 0)
+ok   T5 chain >= exact-rational chain, max excess 1.79e-05 (m=109 K=27444133206411171953)
+ok   T6 tail_sum(G[J]) == sum(G[J:]) for all J, m=109 K=27444133206411171953
+ok   T7 tail_sum(y) nondecreasing in integer y <= 200, all J, m=109 K=27444133206411171953
+   m=109 K=32084415465708098409 sum/K=1.6972 rule_out=('n0', 0.03444993924396197, 0)
+ok   T5 chain >= exact-rational chain, max excess 1.14e-05 (m=109 K=32084415465708098409)
+ok   T6 tail_sum(G[J]) == sum(G[J:]) for all J, m=109 K=32084415465708098409
+ok   T7 tail_sum(y) nondecreasing in integer y <= 200, all J, m=109 K=32084415465708098409
+   m=109 K=77692117359936589403 sum/K=1.1109 rule_out=('n0', 0.12488675043360031, 0)
+ok   T5 chain >= exact-rational chain, max excess 1.74e-05 (m=109 K=77692117359936589403)
+ok   T6 tail_sum(G[J]) == sum(G[J:]) for all J, m=109 K=77692117359936589403
+ok   T7 tail_sum(y) nondecreasing in integer y <= 200, all J, m=109 K=77692117359936589403
+   m=109 K=54888266412822343906 sum/K=0.9921 rule_out=('sum', 0.9920790678942888, 0)
+ok   T5 chain >= exact-rational chain, max excess 1.19e-05 (m=109 K=54888266412822343906)
+ok   T6 tail_sum(G[J]) == sum(G[J:]) for all J, m=109 K=54888266412822343906
+   m=109 K=105136250566347761356 sum/K=0.8161 rule_out=('sum', 0.8161312883618564, 0)
+ok   T5 chain >= exact-rational chain, max excess 1.82e-05 (m=109 K=105136250566347761356)
+ok   T6 tail_sum(G[J]) == sum(G[J:]) for all J, m=109 K=105136250566347761356
+   m=110 K=4640282259296926456 sum/K=18.5994 rule_out=('n0', 0.20587113782870445, 0)
+ok   T5 chain >= exact-rational chain, max excess 1.78e-05 (m=110 K=4640282259296926456)
+ok   T6 tail_sum(G[J]) == sum(G[J:]) for all J, m=110 K=4640282259296926456
+ok   T7 tail_sum(y) nondecreasing in integer y <= 200, all J, m=110 K=4640282259296926456
+   m=110 K=27444133206411171953 sum/K=4.9554 rule_out=('n0', 0.2566943699754713, 0)
+ok   T5 chain >= exact-rational chain, max excess 2.97e-05 (m=110 K=27444133206411171953)
+ok   T6 tail_sum(G[J]) == sum(G[J:]) for all J, m=110 K=27444133206411171953
+ok   T7 tail_sum(y) nondecreasing in integer y <= 200, all J, m=110 K=27444133206411171953
+   m=110 K=32084415465708098409 sum/K=2.6900 rule_out=('n0', 0.05741656540660328, 0)
+ok   T5 chain >= exact-rational chain, max excess 1.73e-05 (m=110 K=32084415465708098409)
+ok   T6 tail_sum(G[J]) == sum(G[J:]) for all J, m=110 K=32084415465708098409
+ok   T7 tail_sum(y) nondecreasing in integer y <= 200, all J, m=110 K=32084415465708098409
+   m=110 K=77692117359936589403 sum/K=1.7607 rule_out=('n0', 0.26640897655110496, 0)
+ok   T5 chain >= exact-rational chain, max excess 2.95e-05 (m=110 K=77692117359936589403)
+ok   T6 tail_sum(G[J]) == sum(G[J:]) for all J, m=110 K=77692117359936589403
+ok   T7 tail_sum(y) nondecreasing in integer y <= 200, all J, m=110 K=77692117359936589403
+   m=110 K=54888266412822343906 sum/K=1.5724 rule_out=('n0', 0.021150837818784362, 0)
+ok   T5 chain >= exact-rational chain, max excess 1.81e-05 (m=110 K=54888266412822343906)
+ok   T6 tail_sum(G[J]) == sum(G[J:]) for all J, m=110 K=54888266412822343906
+ok   T7 tail_sum(y) nondecreasing in integer y <= 200, all J, m=110 K=54888266412822343906
+   m=110 K=105136250566347761356 sum/K=1.2935 rule_out=('n0', 0.03133558036985852, 0)
+ok   T5 chain >= exact-rational chain, max excess 2.92e-05 (m=110 K=105136250566347761356)
+ok   T6 tail_sum(G[J]) == sum(G[J:]) for all J, m=110 K=105136250566347761356
+ok   T7 tail_sum(y) nondecreasing in integer y <= 200, all J, m=110 K=105136250566347761356
+FAILURES: none

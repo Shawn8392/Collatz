@@ -1,0 +1,11 @@
+prediction (frontier.md): for strictly increasing m_i the binding Liouville test is the 'two-run' alignment
+  t = start of run i, p = |c^(m_(i+1)) d|:  needs r_i + r_(i+1) <~ l_i + 0.057 r_(i+1)  (r = 3m)  =>  passes iff eps >~ 1/2
+l0=300 eps=+0.50: T=60000, l_T=3318 bits, blocks=104, min(m_(i+1)-m_i)=0, max_i(r_i+r_(i+1)-l_i)=+40, time inside c-runs=0.9914; Liouville test, all t, p<=3358: 27 violations [(0, 155, 462, 460.1), (1, 155, 461, 460.7)]
+l0=300 eps=+0.20: T=60000, l_T=3473 bits, blocks=62, min(m_(i+1)-m_i)=2, max_i(r_i+r_(i+1)-l_i)=+1982, time inside c-runs=0.9949; Liouville test, all t, p<=3513: 78265 violations [(0, 251, 744, 561.5), (1, 251, 743, 562.1)]
+l0=300 eps=-0.05: T=60000, l_T=3529 bits, blocks=47, min(m_(i+1)-m_i)=5, max_i(r_i+r_(i+1)-l_i)=+3625, time inside c-runs=0.9962; Liouville test, all t, p<=3745: 129517 violations [(0, 3, 317, 303.2), (1, 3, 316, 303.8)]
+l0=2000 eps=+0.40: T=60000, l_T=5288 bits, blocks=31, min(m_(i+1)-m_i)=12, max_i(r_i+r_(i+1)-l_i)=+1084, time inside c-runs=0.9975; Liouville test, all t, p<=5327: 29161 violations [(0, 1241, 3684, 3307.6), (1, 1241, 3683, 3308.2)]
+l0=2000 eps=+0.45: T=60000, l_T=5280 bits, blocks=33, min(m_(i+1)-m_i)=11, max_i(r_i+r_(i+1)-l_i)=+565, time inside c-runs=0.9973; Liouville test, all t, p<=5319: 13299 violations [(0, 1136, 3372, 3196.6), (1, 1136, 3371, 3197.2)]
+l0=2000 eps=+0.55: T=60000, l_T=5251 bits, blocks=41, min(m_(i+1)-m_i)=7, max_i(r_i+r_(i+1)-l_i)=-182, time inside c-runs=0.9967; Liouville test, all t, p<=5291: 0 violations []
+l0=2000 eps=+0.60: T=60000, l_T=5232 bits, blocks=46, min(m_(i+1)-m_i)=5, max_i(r_i+r_(i+1)-l_i)=-386, time inside c-runs=0.9962; Liouville test, all t, p<=5272: 0 violations []
+l0=2000 eps=+0.70: T=60000, l_T=5177 bits, blocks=61, min(m_(i+1)-m_i)=3, max_i(r_i+r_(i+1)-l_i)=-791, time inside c-runs=0.9950; Liouville test, all t, p<=5216: 0 violations []
+l0=2000 eps=+0.80: T=60000, l_T=5062 bits, blocks=92, min(m_(i+1)-m_i)=1, max_i(r_i+r_(i+1)-l_i)=-1199, time inside c-runs=0.9924; Liouville test, all t, p<=5102: 0 violations []

@@ -1,0 +1,3 @@
+== control mod16 avoid{1,3,7} (h+=0): T mod 16 avoiding odd classes [1, 3, 7]; 6 top rules, 9 weak rules; bitvector width 12
+    stage 1: unknown after 540.3s (d=2 win=7 wres=63); remaining top rules [('da', 'd'), ('dbaba', 'daaaf'), ('dbaab', 'dabbf'), ('dbbab', 'dbaag'), ('dbabb', 'daabg'), ('dbbbb', 'dbbbg')]
+  d=2 win=7 wres=63 -> no proof (unsat or timeout at a stage) (0 stages, 540.3s)

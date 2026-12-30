@@ -1,0 +1,15 @@
+table: N = 192994..797738 (9 points): ok (7.7 s)
+table: 9 points in [131073, 800000] compared, 0 mismatches, 8 s
+PASS
+thread 0: k0 in [1, 270986]: 9.2 s (init 0.1 s); window evals 2151, exact 263650, bitmap hits 2406272, key hits 7400853, scan hits 3276096, probes 701094740
+thread 1: k0 in [270987, 797738]: 9.1 s (init 0.3 s); window evals 141, exact 915719, bitmap hits 1704527, key hits 1550843, scan hits 0, probes 542088880
+pass: E=15 GS=4 W=320 LS=304 S0=512 PL=12497 threads=2 exact=0, 9 N up to 797738: 9.22 s; hp recomputations 0; periodicity rule 3278112
+192994 193010 16 certified E=15 9.22s
+200346 200362 16 certified E=15 9.22s
+305896 305914 18 certified E=15 9.22s
+317549 317568 19 certified E=15 9.22s
+495960 495978 18 certified E=15 9.22s
+503312 503328 16 certified E=15 9.22s
+771027 771046 19 certified E=15 9.22s
+786087 786106 19 certified E=15 9.22s
+797738 797756 18 certified E=15 9.22s

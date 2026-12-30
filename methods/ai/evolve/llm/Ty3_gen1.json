@@ -1,0 +1,12 @@
+[
+ {"name": "log + odd correction (finite-state potential)", "comps": [{"L0": 1, "m_0_2_1": 0.8}]},
+ {"name": "log + v2(n+1) (1-run anticipation)", "comps": [{"L0": 1, "v2_0_1_1": 0.7}]},
+ {"name": "phase(3 mod 4) then log+odd", "comps": [{"m_0_4_3": -1}, {"L0": 1, "m_0_2_1": 0.8}]},
+ {"name": "phase then log + v2(n+1) - 0.2 odd", "comps": [{"m_0_4_3": -1}, {"L0": 1, "v2_0_1_1": 1, "m_0_2_1": -0.2}]},
+ {"name": "lookahead average", "comps": [{"L0": 0.5, "L1": 0.5}]},
+ {"name": "log + 0.6 v2(n+1) + 0.2 odd", "comps": [{"L0": 1, "v2_0_1_1": 0.6, "m_0_2_1": 0.2}]},
+ {"name": "run first then log", "comps": [{"v2_0_1_1": 1}, {"L0": 1}]},
+ {"name": "phase then gated run", "comps": [{"m_0_4_3": -1}, {"L0": 1, "m_0_2_1": 0.7, "gate_0_4_3*v2_0_1_1": 1}]},
+ {"name": "log + lookahead + odd", "comps": [{"L0": 1, "L1": 0.3, "m_0_2_1": 0.5}]},
+ {"name": "L1 + odd at P", "comps": [{"L1": 1, "m_1_2_1": 0.8}]}
+]

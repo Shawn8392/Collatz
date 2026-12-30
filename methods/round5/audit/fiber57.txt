@@ -1,0 +1,24 @@
+== (2) h+ calibration (bits per T-step)
+full map, no constraint          h+ = 0.9500   (brief: 0.95)
+P({1,7,9})  mod 16, zero-entropy  h+ = 0.0000   (brief: 0)
+P({1,7,11}) mod 16, zero-entropy  h+ = 0.0000   (brief: 0)
+P({1,7,13}) mod 16, toy           h+ = 0.1566   (brief: 0.157)
+(a) 3n+1 hits 4,7,13 mod 16 (T-states 2,7,13 or C-states; see note) skipped
+T-parity word of 57 mod 64: 101101
+avoid fiber 57 (odd state = 57 mod 64)  h+ = 0.9208
+avoid {57, 25} mod 64                    h+ = 0.9003
+
+== (1) negative-side control: Syracuse orbits of the negative cycles
+cycle   -1: states [-1, -1, -1, -1, -1, -1, -1]  v=[1, 1, 1, 1, 1, 1, 1]  mod64=[63, 63, 63, 63, 63, 63, 63]  fiber-57 visits=0  q mod 64 in I2: []
+cycle   -5: states [-5, -7, -5, -7, -5, -7, -5]  v=[1, 2, 1, 2, 1, 2, 1]  mod64=[59, 57, 59, 57, 59, 57, 59]  fiber-57 visits=7  q mod 64 in I2: [True, True, True]
+cycle  -17: states [-17, -25, -37, -55, -41, -61, -91]  v=[1, 1, 1, 2, 1, 1, 4]  mod64=[47, 39, 27, 9, 23, 3, 37]  fiber-57 visits=0  q mod 64 in I2: []
+cycle   -1: odd steps 1, halvings 1, multiplier 3^a/2^L = 1.5000 (>1 means non-contracting)
+cycle   -5: odd steps 2, halvings 3, multiplier 3^a/2^L = 1.1250 (>1 means non-contracting)
+cycle  -17: odd steps 7, halvings 11, multiplier 3^a/2^L = 1.0679 (>1 means non-contracting)
+
+== (3) Hausdorff dimension
+Chang's 3x3 safe-class matrix: rho(T(s)) = 1 at s = 0.6942 (paper: 0.6942)
+{x in Z2: 3^a_k > 2^k for all k} (never below start): dim = H2(log_3 2) = 0.9500
+
+== (4) raw fiber-57 statistics on positive orbits (n ~ 2^64, 20000 orbits)
+fiber-57 visits 94478, with q mod 64 in I2: 6656, raw ratio / baseline(5/64) = 0.902

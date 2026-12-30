@@ -1,0 +1,85 @@
+K=0 M=1 J= 1 L=  1: least positive x with J aligned TM blocks: log2 x =     2.81 (3L = 3); Z_J = 1.750
+K=0 M=1 J= 2 L=  2: least positive x with J aligned TM blocks: log2 x =     2.81 (3L = 6); Z_J = 0.438
+K=0 M=1 J= 3 L=  3: least positive x with J aligned TM blocks: log2 x =     5.81 (3L = 9); Z_J = 0.875
+K=0 M=1 J= 4 L=  4: least positive x with J aligned TM blocks: log2 x =     5.81 (3L = 12); Z_J = 0.219
+K=0 M=1 J= 5 L=  5: least positive x with J aligned TM blocks: log2 x =    10.91 (3L = 15); Z_J = 1.882
+K=0 M=1 J= 6 L=  6: least positive x with J aligned TM blocks: log2 x =    11.83 (3L = 18); Z_J = 0.889
+K=0 M=1 J= 7 L=  7: least positive x with J aligned TM blocks: log2 x =    13.24 (3L = 21); Z_J = 0.590
+K=0 M=1 J= 8 L=  8: least positive x with J aligned TM blocks: log2 x =    15.96 (3L = 24); Z_J = 0.971
+K=0 M=1 J= 9 L=  9: least positive x with J aligned TM blocks: log2 x =    17.60 (3L = 27); Z_J = 0.757
+K=0 M=1 J=10 L= 10: least positive x with J aligned TM blocks: log2 x =    21.13 (3L = 30); Z_J = 2.189
+K=0 M=1 J=11 L= 11: least positive x with J aligned TM blocks: log2 x =    22.40 (3L = 33); Z_J = 1.322
+K=0 M=1 J=12 L= 12: least positive x with J aligned TM blocks: log2 x =    22.40 (3L = 36); Z_J = 0.331
+K=0 M=1 J=13 L= 13: least positive x with J aligned TM blocks: log2 x =    22.40 (3L = 39); Z_J = 0.083
+K=0 M=1 J=14 L= 14: least positive x with J aligned TM blocks: log2 x =    22.40 (3L = 42); Z_J = 0.021
+K=0 M=1 J=15 L= 15: least positive x with J aligned TM blocks: log2 x =    29.73 (3L = 45); Z_J = 0.830
+K=0 M=1 J=16 L= 16: least positive x with J aligned TM blocks: log2 x =    29.73 (3L = 48); Z_J = 0.208
+K=0 M=1 J=17 L= 17: least positive x with J aligned TM blocks: log2 x =    29.73 (3L = 51); Z_J = 0.052
+K=0 M=1 J=18 L= 18: least positive x with J aligned TM blocks: log2 x =    29.73 (3L = 54); Z_J = 0.013
+K=0 M=1 J=19 L= 19: least positive x with J aligned TM blocks: log2 x =    37.60 (3L = 57); Z_J = 0.759
+K=0 M=1 J=20 L= 20: least positive x with J aligned TM blocks: log2 x =    39.18 (3L = 60); Z_J = 0.565
+K=1 M=2 J= 1 L=  2: least positive x with J aligned TM blocks: log2 x =     2.81 (3L = 6); Z_J = 0.219
+K=1 M=2 J= 2 L=  4: least positive x with J aligned TM blocks: log2 x =     5.81 (3L = 12); Z_J = 0.055
+K=1 M=2 J= 3 L=  6: least positive x with J aligned TM blocks: log2 x =    14.91 (3L = 18); Z_J = 0.941
+K=1 M=2 J= 4 L=  8: least positive x with J aligned TM blocks: log2 x =    19.34 (3L = 24); Z_J = 0.633
+K=1 M=2 J= 5 L= 10: least positive x with J aligned TM blocks: log2 x =    22.57 (3L = 30); Z_J = 0.186
+K=1 M=2 J= 6 L= 12: least positive x with J aligned TM blocks: log2 x =    29.67 (3L = 36); Z_J = 0.795
+K=1 M=2 J= 7 L= 14: least positive x with J aligned TM blocks: log2 x =    32.93 (3L = 42); Z_J = 0.239
+K=1 M=2 J= 8 L= 16: least positive x with J aligned TM blocks: log2 x =    40.14 (3L = 48); Z_J = 1.103
+K=1 M=2 J= 9 L= 18: least positive x with J aligned TM blocks: log2 x =    44.40 (3L = 54); Z_J = 0.658
+K=1 M=2 J=10 L= 20: least positive x with J aligned TM blocks: log2 x =    46.36 (3L = 60); Z_J = 0.080
+K=1 M=2 J=11 L= 22: least positive x with J aligned TM blocks: log2 x =    56.80 (3L = 66); Z_J = 3.473
+K=1 M=2 J=12 L= 24: least positive x with J aligned TM blocks: log2 x =    59.10 (3L = 72); Z_J = 0.536
+K=1 M=2 J=13 L= 26: least positive x with J aligned TM blocks: log2 x =    66.62 (3L = 78); Z_J = 3.080
+K=1 M=2 J=14 L= 28: least positive x with J aligned TM blocks: log2 x =    70.11 (3L = 84); Z_J = 1.083
+K=1 M=2 J=15 L= 30: least positive x with J aligned TM blocks: log2 x =    73.83 (3L = 90); Z_J = 0.444
+K=1 M=2 J=16 L= 32: least positive x with J aligned TM blocks: log2 x =    79.98 (3L = 96); Z_J = 0.990
+K=1 M=2 J=17 L= 34: least positive x with J aligned TM blocks: log2 x =    82.65 (3L = 102); Z_J = 0.197
+K=1 M=2 J=18 L= 36: least positive x with J aligned TM blocks: log2 x =    90.87 (3L = 108); Z_J = 1.823
+K=1 M=2 J=19 L= 38: least positive x with J aligned TM blocks: log2 x =    96.34 (3L = 114); Z_J = 2.525
+K=1 M=2 J=20 L= 40: least positive x with J aligned TM blocks: log2 x =   100.62 (3L = 120); Z_J = 1.541
+K=2 M=4 J= 1 L=  4: least positive x with J aligned TM blocks: log2 x =     5.81 (3L = 12); Z_J = 0.027
+K=2 M=4 J= 2 L=  8: least positive x with J aligned TM blocks: log2 x =    19.82 (3L = 24); Z_J = 0.221
+K=2 M=4 J= 3 L= 12: least positive x with J aligned TM blocks: log2 x =    33.82 (3L = 36); Z_J = 1.766
+K=2 M=4 J= 4 L= 16: least positive x with J aligned TM blocks: log2 x =    43.78 (3L = 48); Z_J = 0.857
+K=2 M=4 J= 5 L= 20: least positive x with J aligned TM blocks: log2 x =    51.08 (3L = 60); Z_J = 0.066
+K=2 M=4 J= 6 L= 24: least positive x with J aligned TM blocks: log2 x =    65.65 (3L = 72); Z_J = 0.783
+K=2 M=4 J= 7 L= 28: least positive x with J aligned TM blocks: log2 x =    75.08 (3L = 84); Z_J = 0.264
+K=2 M=4 J= 8 L= 32: least positive x with J aligned TM blocks: log2 x =    88.44 (3L = 96); Z_J = 1.360
+K=2 M=4 J= 9 L= 36: least positive x with J aligned TM blocks: log2 x =    95.71 (3L = 108); Z_J = 0.102
+K=2 M=4 J=10 L= 40: least positive x with J aligned TM blocks: log2 x =   108.67 (3L = 120); Z_J = 0.397
+K=2 M=4 J=11 L= 44: least positive x with J aligned TM blocks: log2 x =   117.07 (3L = 132); Z_J = 0.066
+K=2 M=4 J=12 L= 48: least positive x with J aligned TM blocks: log2 x =   133.75 (3L = 144); Z_J = 3.354
+K=2 M=4 J=13 L= 52: least positive x with J aligned TM blocks: log2 x =   141.57 (3L = 156); Z_J = 0.370
+K=2 M=4 J=14 L= 56: least positive x with J aligned TM blocks: log2 x =   152.92 (3L = 168); Z_J = 0.473
+K=2 M=4 J=15 L= 60: least positive x with J aligned TM blocks: log2 x =   162.14 (3L = 180); Z_J = 0.138
+K=2 M=4 J=16 L= 64: least positive x with J aligned TM blocks: log2 x =   176.16 (3L = 192); Z_J = 1.114
+K=2 M=4 J=17 L= 68: least positive x with J aligned TM blocks: log2 x =   188.43 (3L = 204); Z_J = 2.700
+K=3 M=8 J= 1 L=  8: least positive x with J aligned TM blocks: log2 x =    22.51 (3L = 24); Z_J = 0.712
+K=3 M=8 J= 2 L= 16: least positive x with J aligned TM blocks: log2 x =    45.87 (3L = 48); Z_J = 0.914
+K=3 M=8 J= 3 L= 24: least positive x with J aligned TM blocks: log2 x =    70.08 (3L = 72); Z_J = 2.114
+K=3 M=8 J= 4 L= 32: least positive x with J aligned TM blocks: log2 x =    92.47 (3L = 96); Z_J = 1.385
+K=3 M=8 J= 5 L= 40: least positive x with J aligned TM blocks: log2 x =   114.85 (3L = 120); Z_J = 0.901
+K=3 M=8 J= 6 L= 48: least positive x with J aligned TM blocks: log2 x =   134.58 (3L = 144); Z_J = 0.093
+K=3 M=8 J= 7 L= 56: least positive x with J aligned TM blocks: log2 x =   159.39 (3L = 168); Z_J = 0.327
+K=3 M=8 J= 8 L= 64: least positive x with J aligned TM blocks: log2 x =   182.32 (3L = 192); Z_J = 0.312
+K=3 M=8 J= 9 L= 72: least positive x with J aligned TM blocks: log2 x =   206.59 (3L = 216); Z_J = 0.750
+K=3 M=8 J=10 L= 80: least positive x with J aligned TM blocks: log2 x =   227.68 (3L = 240); Z_J = 0.200
+K=3 M=8 J=11 L= 88: least positive x with J aligned TM blocks: log2 x =   252.66 (3L = 264); Z_J = 0.788
+K=3 M=8 J=12 L= 96: least positive x with J aligned TM blocks: log2 x =   277.87 (3L = 288); Z_J = 3.650
+K=3 M=8 J=13 L=104: least positive x with J aligned TM blocks: log2 x =   298.27 (3L = 312); Z_J = 0.604
+K=3 M=8 J=14 L=112: least positive x with J aligned TM blocks: log2 x =   321.34 (3L = 336); Z_J = 0.632
+K=3 M=8 J=15 L=120: least positive x with J aligned TM blocks: log2 x =   346.92 (3L = 360); Z_J = 3.787
+K=4 M=16 J= 1 L= 16: least positive x with J aligned TM blocks: log2 x =    45.87 (3L = 48); Z_J = 0.457
+K=4 M=16 J= 2 L= 32: least positive x with J aligned TM blocks: log2 x =    93.10 (3L = 96); Z_J = 0.536
+K=4 M=16 J= 3 L= 48: least positive x with J aligned TM blocks: log2 x =   140.65 (3L = 144); Z_J = 0.787
+K=4 M=16 J= 4 L= 64: least positive x with J aligned TM blocks: log2 x =   185.57 (3L = 192); Z_J = 0.185
+K=4 M=16 J= 5 L= 80: least positive x with J aligned TM blocks: log2 x =   230.61 (3L = 240); Z_J = 0.048
+K=4 M=16 J= 6 L= 96: least positive x with J aligned TM blocks: log2 x =   281.66 (3L = 288); Z_J = 0.792
+K=4 M=16 J= 7 L=112: least positive x with J aligned TM blocks: log2 x =   329.89 (3L = 336); Z_J = 1.852
+K=4 M=16 J= 8 L=128: least positive x with J aligned TM blocks: log2 x =   373.79 (3L = 384); Z_J = 0.216
+K=4 M=16 J= 9 L=144: least positive x with J aligned TM blocks: log2 x =   416.37 (3L = 432); Z_J = 0.010
+K=4 M=16 J=10 L=160: least positive x with J aligned TM blocks: log2 x =   472.47 (3L = 480); Z_J = 5.544
+K=4 M=16 J=11 L=176: least positive x with J aligned TM blocks: log2 x =   518.34 (3L = 528); Z_J = 2.524
+K=4 M=16 J=12 L=192: least positive x with J aligned TM blocks: log2 x =   564.14 (3L = 576); Z_J = 1.098
+K=4 M=16 J=13 L=208: least positive x with J aligned TM blocks: log2 x =   612.77 (3L = 624); Z_J = 3.413

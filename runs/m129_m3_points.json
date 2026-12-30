@@ -1,0 +1,94 @@
+{
+ "21553": {
+  "A": 21579,
+  "A_sec": 1023.92,
+  "A_witness": [
+   7642,
+   4,
+   8116,
+   1,
+   5821
+  ],
+  "A_witness_ok": true,
+  "B": 21579,
+  "B_sec": 1561.2,
+  "B_witness": [
+   7642,
+   4,
+   8116,
+   1,
+   5821
+  ],
+  "B_witness_ok": true,
+  "agree": true
+ },
+ "21748": {
+  "A": 21777,
+  "A_sec": 856.34,
+  "A_witness": [
+   19448,
+   2,
+   1662,
+   1,
+   667
+  ],
+  "A_witness_ok": true,
+  "B": 21777,
+  "B_sec": 1593.36,
+  "B_witness": [
+   19447,
+   1,
+   1663,
+   1,
+   667
+  ],
+  "B_witness_ok": true,
+  "agree": true
+ },
+ "22117": {
+  "A": 22143,
+  "A_sec": 745.37,
+  "A_witness": [
+   4332,
+   7,
+   4385,
+   3,
+   13426
+  ],
+  "A_witness_ok": true,
+  "B": 22143,
+  "B_sec": 1669.31,
+  "B_witness": [
+   4332,
+   7,
+   4385,
+   3,
+   13426
+  ],
+  "B_witness_ok": true,
+  "agree": true
+ },
+ "34172": {
+  "A": 34200,
+  "A_sec": 2840.02,
+  "A_witness": [
+   2170,
+   1,
+   11036,
+   2,
+   20994
+  ],
+  "A_witness_ok": true,
+  "B": 34200,
+  "B_sec": 8445.96,
+  "B_witness": [
+   2170,
+   1,
+   11036,
+   2,
+   20994
+  ],
+  "B_witness_ok": true,
+  "agree": true
+ }
+}

@@ -1,0 +1,15 @@
+[
+ {
+  "m": 124,
+  "U": 1218106401952391895851319923,
+  "qcut_exp": 31,
+  "candidates": 92289391,
+  "chain_sum": 92289376,
+  "smallest_member": 15,
+  "after_lowering": 0,
+  "max_sum_over_K": 0.9340703397742909,
+  "max_bound_over_2^71": 0.3765308992312165,
+  "not_ruled_out": [],
+  "distinct_X0": 17448
+ }
+]

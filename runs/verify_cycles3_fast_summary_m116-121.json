@@ -1,0 +1,80 @@
+[
+ {
+  "m": 116,
+  "U": 29460779606753643678960165,
+  "qcut_exp": 30,
+  "candidates": 2088077,
+  "chain_sum": 2088076,
+  "smallest_member": 1,
+  "after_lowering": 0,
+  "max_sum_over_K": 0.2817670465923343,
+  "max_bound_over_2^71": 0.015828897516700993,
+  "not_ruled_out": [],
+  "distinct_X0": 10047
+ },
+ {
+  "m": 117,
+  "U": 46699288877327727139189635,
+  "qcut_exp": 30,
+  "candidates": 3338427,
+  "chain_sum": 3338426,
+  "smallest_member": 1,
+  "after_lowering": 0,
+  "max_sum_over_K": 0.446590203580245,
+  "max_bound_over_2^71": 0.047486692550102974,
+  "not_ruled_out": [],
+  "distinct_X0": 10832
+ },
+ {
+  "m": 118,
+  "U": 74025306411867851405945222,
+  "qcut_exp": 30,
+  "candidates": 5337127,
+  "chain_sum": 5337126,
+  "smallest_member": 1,
+  "after_lowering": 0,
+  "max_sum_over_K": 0.7159783178016869,
+  "max_bound_over_2^71": 0.07914448758350497,
+  "not_ruled_out": [],
+  "distinct_X0": 11847
+ },
+ {
+  "m": 119,
+  "U": 117340040896033371002543786,
+  "qcut_exp": 30,
+  "candidates": 8531745,
+  "chain_sum": 8531743,
+  "smallest_member": 2,
+  "after_lowering": 0,
+  "max_sum_over_K": 0.6124507493181274,
+  "max_bound_over_2^71": 0.11080228261690694,
+  "not_ruled_out": [],
+  "distinct_X0": 13404
+ },
+ {
+  "m": 120,
+  "U": 186001381619167489876231948,
+  "qcut_exp": 30,
+  "candidates": 13637735,
+  "chain_sum": 13637733,
+  "smallest_member": 2,
+  "after_lowering": 0,
+  "max_sum_over_K": 0.9707114722821991,
+  "max_bound_over_2^71": 0.14246007765030894,
+  "not_ruled_out": [],
+  "distinct_X0": 14938
+ },
+ {
+  "m": 121,
+  "U": 294837134092810249392747586,
+  "qcut_exp": 30,
+  "candidates": 21797784,
+  "chain_sum": 21797779,
+  "smallest_member": 5,
+  "after_lowering": 0,
+  "max_sum_over_K": 0.8205100695325128,
+  "max_bound_over_2^71": 0.1741178726837109,
+  "not_ruled_out": [],
+  "distinct_X0": 15549
+ }
+]

@@ -1,0 +1,71 @@
+ok   R6 without --m3: chain, tail_sum and rule_out identical to verify_cycles (21 cases)
+   M_3 table: 429 points, N = 70..3490
+ok   R1 (DH - 2^128)/2^128 >= delta - 1
+ok   R1 step3(g) >= g + 2^64((delta-1)M_3 - 3 + 3eps), rounding < 1 unit (4287 values of g)
+ok   R2 step3 uses the first M_3 point >= ceil(g/2^64) and returns None beyond the table
+ok   R3 m=113 K=205632218873398596256: chain >= exact 3-step chain, max excess 4.6e-08; sum/K 0.0106 (M_2 only 0.6499); rule_out sum
+ok   R7 m=113 K=205632218873398596256: G_j(M_3) <= G_j(M_2 only) for all j
+ok   R4 m=113 K=205632218873398596256: tail_sum(G[J]) == sum(G[J:]) for all J
+ok   R3 m=114 K=205632218873398596256: chain >= exact 3-step chain, max excess 7.7e-08; sum/K 0.0168 (M_2 only 1.0301); rule_out sum
+ok   R7 m=114 K=205632218873398596256: G_j(M_3) <= G_j(M_2 only) for all j
+ok   R4 m=114 K=205632218873398596256: tail_sum(G[J]) == sum(G[J:]) for all J
+ok   R3 m=115 K=205632218873398596256: chain >= exact 3-step chain, max excess 1.1e-07; sum/K 0.0267 (M_2 only 1.6327); rule_out sum
+ok   R7 m=115 K=205632218873398596256: G_j(M_3) <= G_j(M_2 only) for all j
+ok   R4 m=115 K=205632218873398596256: tail_sum(G[J]) == sum(G[J:]) for all J
+ok   R3 m=116 K=205632218873398596256: chain >= exact 3-step chain, max excess 1.8e-07; sum/K 0.0422 (M_2 only 2.5878); rule_out sum
+ok   R7 m=116 K=205632218873398596256: G_j(M_3) <= G_j(M_2 only) for all j
+ok   R4 m=116 K=205632218873398596256: tail_sum(G[J]) == sum(G[J:]) for all J
+ok   R5 m=116 K=q43: tail_sum(y) nondecreasing in integer y <= 200, all J
+ok   R3 m=117 K=205632218873398596256: chain >= exact 3-step chain, max excess 2.9e-07; sum/K 0.0670 (M_2 only 4.1015); rule_out sum
+ok   R7 m=117 K=205632218873398596256: G_j(M_3) <= G_j(M_2 only) for all j
+ok   R4 m=117 K=205632218873398596256: tail_sum(G[J]) == sum(G[J:]) for all J
+ok   R3 m=118 K=205632218873398596256: chain >= exact 3-step chain, max excess 4.9e-07; sum/K 0.1061 (M_2 only 6.6957); rule_out sum
+ok   R7 m=118 K=205632218873398596256: G_j(M_3) <= G_j(M_2 only) for all j
+ok   R4 m=118 K=205632218873398596256: tail_sum(G[J]) == sum(G[J:]) for all J
+ok   R3 m=119 K=205632218873398596256: chain >= exact 3-step chain, max excess 7.7e-07; sum/K 0.1682 (M_2 only 10.6124); rule_out sum
+ok   R7 m=119 K=205632218873398596256: G_j(M_3) <= G_j(M_2 only) for all j
+ok   R4 m=119 K=205632218873398596256: tail_sum(G[J]) == sum(G[J:]) for all J
+ok   R3 m=120 K=205632218873398596256: chain >= exact 3-step chain, max excess 1.2e-06; sum/K 0.2666 (M_2 only 16.8203); rule_out sum
+ok   R7 m=120 K=205632218873398596256: G_j(M_3) <= G_j(M_2 only) for all j
+ok   R4 m=120 K=205632218873398596256: tail_sum(G[J]) == sum(G[J:]) for all J
+ok   R5 m=120 K=q43: tail_sum(y) nondecreasing in integer y <= 200, all J
+ok   R3 m=121 K=205632218873398596256: chain >= exact 3-step chain, max excess 1.9e-06; sum/K 0.4226 (M_2 only 26.6595); rule_out sum
+ok   R7 m=121 K=205632218873398596256: G_j(M_3) <= G_j(M_2 only) for all j
+ok   R4 m=121 K=205632218873398596256: tail_sum(G[J]) == sum(G[J:]) for all J
+ok   R3 m=110 K=1752190149218482586763461: chain >= exact 3-step chain, max excess 3.1e-08; sum/K 0.0000 (M_2 only 0.0000); rule_out sum
+ok   R7 m=110 K=1752190149218482586763461: G_j(M_3) <= G_j(M_2 only) for all j
+ok   R4 m=110 K=1752190149218482586763461: tail_sum(G[J]) == sum(G[J:]) for all J
+ok   R3 m=110 K=31150961018190238869556: chain >= exact 3-step chain, max excess 2.7e-08; sum/K 0.0000 (M_2 only 0.0011); rule_out sum
+ok   R7 m=110 K=31150961018190238869556: G_j(M_3) <= G_j(M_2 only) for all j
+ok   R4 m=110 K=31150961018190238869556: tail_sum(G[J]) == sum(G[J:]) for all J
+ok   R3 m=110 K=1783341110236672825633017: chain >= exact 3-step chain, max excess 3.0e-08; sum/K 0.0000 (M_2 only 0.0000); rule_out sum
+ok   R7 m=110 K=1783341110236672825633017: G_j(M_3) <= G_j(M_2 only) for all j
+ok   R4 m=110 K=1783341110236672825633017: tail_sum(G[J]) == sum(G[J:]) for all J
+ok   R3 m=110 K=1748753930046306929897471: chain >= exact 3-step chain, max excess 7.6e-09; sum/K 0.0000 (M_2 only 0.0000); rule_out sum
+ok   R7 m=110 K=1748753930046306929897471: G_j(M_3) <= G_j(M_2 only) for all j
+ok   R4 m=110 K=1748753930046306929897471: tail_sum(G[J]) == sum(G[J:]) for all J
+ok   R3 m=110 K=67214291438394929803759: chain >= exact 3-step chain, max excess 1.4e-08; sum/K 0.0000 (M_2 only 0.0003); rule_out sum
+ok   R7 m=110 K=67214291438394929803759: G_j(M_3) <= G_j(M_2 only) for all j
+ok   R4 m=110 K=67214291438394929803759: tail_sum(G[J]) == sum(G[J:]) for all J
+ok   R3 m=110 K=35295689811123918893085: chain >= exact 3-step chain, max excess 7.8e-09; sum/K 0.0000 (M_2 only 0.0005); rule_out sum
+ok   R7 m=110 K=35295689811123918893085: G_j(M_3) <= G_j(M_2 only) for all j
+ok   R4 m=110 K=35295689811123918893085: tail_sum(G[J]) == sum(G[J:]) for all J
+ok   R3 m=113 K=5225419486637257521420827: chain >= exact 3-step chain, max excess 1.2e-07; sum/K 0.0000 (M_2 only 0.0000); rule_out sum
+ok   R7 m=113 K=5225419486637257521420827: G_j(M_3) <= G_j(M_2 only) for all j
+ok   R4 m=113 K=5225419486637257521420827: tail_sum(G[J]) == sum(G[J:]) for all J
+ok   R3 m=113 K=1752190149218482586763461: chain >= exact 3-step chain, max excess 1.2e-07; sum/K 0.0000 (M_2 only 0.0001); rule_out sum
+ok   R7 m=113 K=1752190149218482586763461: G_j(M_3) <= G_j(M_2 only) for all j
+ok   R4 m=113 K=1752190149218482586763461: tail_sum(G[J]) == sum(G[J:]) for all J
+ok   R3 m=113 K=6977609635855740108184288: chain >= exact 3-step chain, max excess 1.0e-07; sum/K 0.0000 (M_2 only 0.0000); rule_out sum
+ok   R7 m=113 K=6977609635855740108184288: G_j(M_3) <= G_j(M_2 only) for all j
+ok   R4 m=113 K=6977609635855740108184288: tail_sum(G[J]) == sum(G[J:]) for all J
+ok   R3 m=113 K=5953123669976310001625292: chain >= exact 3-step chain, max excess 5.3e-08; sum/K 0.0000 (M_2 only 0.0000); rule_out sum
+ok   R7 m=113 K=5953123669976310001625292: G_j(M_3) <= G_j(M_2 only) for all j
+ok   R4 m=113 K=5953123669976310001625292: tail_sum(G[J]) == sum(G[J:]) for all J
+ok   R3 m=113 K=4738935419323130115017235: chain >= exact 3-step chain, max excess 3.1e-08; sum/K 0.0000 (M_2 only 0.0000); rule_out sum
+ok   R7 m=113 K=4738935419323130115017235: G_j(M_3) <= G_j(M_2 only) for all j
+ok   R4 m=113 K=4738935419323130115017235: tail_sum(G[J]) == sum(G[J:]) for all J
+ok   R3 m=113 K=2948707949895328084872870: chain >= exact 3-step chain, max excess 3.1e-08; sum/K 0.0000 (M_2 only 0.0000); rule_out sum
+ok   R7 m=113 K=2948707949895328084872870: G_j(M_3) <= G_j(M_2 only) for all j
+ok   R4 m=113 K=2948707949895328084872870: tail_sum(G[J]) == sum(G[J:]) for all J
+FAILURES: none

@@ -1,0 +1,5 @@
+verify_part.py m = 129, part 1 of 8 (b = 1 mod 8); extra table: two_rise_extra_m125.json; M_3 table: two_rise3_table_m129.json
+M(N) table: 1390 grid points, N <= 8354550; M_3(N) table: 461 points, N = 70..34172
+m = 129: Part 1 of the ceiling with QCUT = 10^32 (no m-cycle has K >= 10^32)
+m = 129: K < 1.252e+28, 123353332 candidates: 123353330 by the chain sum (largest sum/K 0.807), 2 by the sharper least-member bound (largest bound/2^71 0.094); 0 after lowering the bound for n_0
+PASS: part 1 of 8 of m = 129 ruled out (123353332 candidates; 2218 s; 0 exact H**1024 fallbacks)

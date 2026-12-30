@@ -1,0 +1,52 @@
+(1) exact identity S_{a_k} = 2^k x_k / q^{a_k} - x0 at every step
+   q=3 x0=   27 steps= 111 odd=  62  identity holds: True
+   q=3 x0=   97 steps= 118 odd=  65  identity holds: True
+   q=3 x0=  871 steps= 178 odd=  98  identity holds: True
+   q=3 x0=   -5 steps= 300 odd= 200  identity holds: True
+   q=3 x0=  -17 steps= 300 odd= 192  identity holds: True
+   q=3 x0=   -1 steps=  50 odd=  50  identity holds: True
+   q=5 x0=    7 steps= 400 odd= 194  identity holds: True
+   q=5 x0=    3 steps= 400 odd= 160  identity holds: True
+   q=5 x0=   13 steps= 300 odd= 129  identity holds: True
+   q=3 x0=   -3 steps= 300 odd= 298  identity holds: True
+
+(2) real partial sums at t=1/q versus x0*(prod-1); 2-adic distance of S to -x0
+   q=5 x0=7
+      after   50 steps: real S = 0.515819285   x0*(prod-1) = 0.515819285   v2(S + x0) = 52
+      after  100 steps: real S = 0.5158501548   x0*(prod-1) = 0.5158501548   v2(S + x0) = 100
+      after  200 steps: real S = 0.515850448   x0*(prod-1) = 0.515850448   v2(S + x0) = 203
+      after  400 steps: real S = 0.5158504481   x0*(prod-1) = 0.5158504481   v2(S + x0) = 400
+      after  800 steps: real S = 0.5158504481   x0*(prod-1) = 0.5158504481   v2(S + x0) = 801
+      after 1600 steps: real S = 0.5158504481   x0*(prod-1) = 0.5158504481   v2(S + x0) = 1601
+   q=3 x0=-5
+      after   50 steps: real S = 4.324885987   x0*(prod-1) = 4.324885987   v2(S + x0) = 51
+      after  100 steps: real S = 4.904286424   x0*(prod-1) = 4.904286424   v2(S + x0) = 100
+      after  200 steps: real S = 4.99813039   x0*(prod-1) = 4.99813039   v2(S + x0) = 201
+      after  400 steps: real S = 4.999999266   x0*(prod-1) = 4.999999266   v2(S + x0) = 400
+      after  800 steps: real S = 5   x0*(prod-1) = 5   v2(S + x0) = 801
+      after 1600 steps: real S = 5   x0*(prod-1) = 5   v2(S + x0) = 1600
+   q=3 x0=-17
+      after   50 steps: real S = 4.645413556   x0*(prod-1) = 4.645413556   v2(S + x0) = 50
+      after  100 steps: real S = 7.770476647   x0*(prod-1) = 7.770476647   v2(S + x0) = 100
+      after  200 steps: real S = 11.9571012   x0*(prod-1) = 11.9571012   v2(S + x0) = 200
+      after  400 steps: real S = 15.47675097   x0*(prod-1) = 15.47675097   v2(S + x0) = 401
+      after  800 steps: real S = 16.8592092   x0*(prod-1) = 16.8592092   v2(S + x0) = 803
+      after 1600 steps: real S = 16.99881363   x0*(prod-1) = 16.99881363   v2(S + x0) = 1600
+   q=3 x0=27
+      after   50 steps: real S = 2.232436778   x0*(prod-1) = 2.232436778   v2(S + x0) = 50
+      after  100 steps: real S = 2395.196109   x0*(prod-1) = 2395.196109   v2(S + x0) = 100
+      after  200 steps: real S = 4277067751   x0*(prod-1) = 4277067751   v2(S + x0) = 200
+   (for q=5, x0=7 the real sum converges to a POSITIVE number while the 2-adic sum -> -7;
+    for the negative 3x+1 cycles the real sum converges to -x0 = 5, 17 because prod -> 0;
+    for 27 the real sum diverges: the orbit sits on the cycle {1,2}.)
+
+(3) the mismatch does not use positivity: for ANY nonzero integers x_j with sum 1/|x_j| < oo,
+    prod (1 + 1/(q x_j)) is an absolutely convergent product of NONZERO factors (x_j != -1/q), so prod != 0
+    and the real value x0*(prod-1) differs from the 2-adic value -x0.  Example: factors for a
+    hypothetical negative divergent orbit x_j = -(2^j+1): prod = 0.767361 (nonzero)
+
+(4) rational continuation of F_x to t = 1/3 for orbits reaching 1 (value must be -x0)
+   x0=   27: k=70, a=41, rational F_x(1/3) = -27
+   x0=   97: k=75, a=43, rational F_x(1/3) = -97
+   x0=  871: k=113, a=65, rational F_x(1/3) = -871
+   x0= 6171: k=165, a=96, rational F_x(1/3) = -6171

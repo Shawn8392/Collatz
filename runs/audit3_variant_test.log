@@ -1,0 +1,15 @@
+N=200 gb1 (all windows recomputed exactly) identical
+N=400 gb1 (all windows recomputed exactly) identical
+N=700 gb1 (all windows recomputed exactly) identical
+N=1000 gb3 identical
+N=1000 k8 identical
+N=1000 k32 identical
+N=1000 indepM3_clang identical
+N=1500 gb3 identical
+N=1500 k8 identical
+N=1500 k32 identical
+N=1500 indepM3_clang identical
+N=2000 gb3 identical
+N=2000 k8 identical
+N=2000 k32 identical
+N=2000 indepM3_clang identical

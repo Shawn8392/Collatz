@@ -1,0 +1,5 @@
+data: 150000 n in [2^28, 2^29); mean Ya 2.69, Yb 0.33, Yc 2.60; P(Yp=k) = [0.124, 0.125, 0.126, 0.125, 0.126, 0.124, 0.125, 0.124] (0.3s)
+CALIBRATION (base 2, d lowest bits; R^2 on held-out data):
+PROBE across bases (features: lowest d digits, d = round(22/log2 b)); prediction = base-2 curve at the 2-adic content
+    b   d 2-adic bits    R2 Ya    R2 Yb    R2 Yc | acc past 3-adic trits
+  past target from 22 bits of x (base 2): acc 0.1541; majority baseline 0.1277

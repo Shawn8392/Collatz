@@ -1,0 +1,51 @@
+=== F_llm generation 0: 12 candidates (0 llm, 0 gp, 12 seed)
+  [seed] score  0.8491 small 0.833333 deep 0.8596 bits   0.0 proved False  seed_L0L1                                [{"L0": 1, "L1": 1}]
+  [seed] score  0.6968 small 0.667353 deep 0.7165 bits   0.0 proved False  seed_log_v3                              [{"L0": 1, "v3_0_1_0": 0.1}]
+  [seed] score  0.6964 small 0.666667 deep 0.7162 bits   0.0 proved False  seed_log                                 [{"L0": 1}]
+  [seed] score  0.6964 small 0.666662 deep 0.7162 bits   0.0 proved False  seed_log_v2                              [{"L0": 1, "v2_0_1_0": 0.1}]
+  [seed] score  0.6890 small 0.638888 deep 0.7225 bits   0.0 proved False  seed_L1                                  [{"L1": 1}]
+  [seed] score  0.6627 small 0.591917 deep 0.7099 bits   0.0 proved False  seed_ds3                                 [{"ds_0_3": 1}]
+  [seed] score  0.5816 small 0.533800 deep 0.6135 bits   0.0 proved False  seed_nd3                                 [{"nd_0_3": 1}]
+  [seed] score  0.5143 small 0.517197 deep 0.5123 bits   0.0 proved False  seed_ds6                                 [{"ds_0_6": 1}]
+  [seed] score  0.4984 small 0.500000 deep 0.4973 bits   0.0 proved False  seed_v2                                  [{"v2_0_1_0": 1}]
+  [seed] score  0.3555 small 0.344828 deep 0.3626 bits   0.0 proved False  seed_ds2                                 [{"ds_0_2": 1}]
+  [seed] score  0.3507 small 0.333333 deep 0.3623 bits   0.0 proved False  seed_lex_v2_log                          [{"v2_0_1_0": -1}, {"L0": 1}]
+  [seed] score  0.3036 small 0.333333 deep 0.2838 bits   0.0 proved False  seed_neglog                              [{"L0": -1}]
+  elite: seed_L0L1 0.8491 | seed_log_v3 0.6968 | seed_log 0.6964 | seed_log_v2 0.6964 | seed_L1 0.6890 | seed_ds3 0.6627
+  best sym: null
+  best failures (small): {"nfail": 333333, "frac": 0.16666658333329168, "mod8": [[3, 166667, 0.6667], [7, 166666, 0.6667]], "mod64": [[59, 20834, 0.6667], [47, 20834, 0.6667], [35, 20834, 0.6667], [23, 20834, 0.6667]], "mod9": {"0": 55555, "2": 55556, "3": 55556, "5": 55555, "6": 55556, "8": 55555}, "v2(n+1)_hist": {"2": 10000, "3": 5000, "4": 2500, "5": 1250, "6": 626, "7": 312, "8": 156, "9": 78, "10": 40, "11": 19, "12": 10, "13": 4, "14": 3, "15": 1, "16": 1}}
+  best failures (deep):  {"nfail": 2570, "frac": 0.14043715846994537, "mod8": [[7, 1298, 0.5743], [3, 1272, 0.5816]], "mod64": [[63, 178, 0.5953], [23, 173, 0.6223], [7, 170, 0.6204], [3, 170, 0.6204]], "mod9": {"0": 249, "2": 170, "3": 247, "5": 571, "6": 249, "8": 1084}, "v2(n+1)_hist": {"2": 1272, "3": 642, "4": 313, "5": 165, "6": 93, "7": 45, "8": 23, "9": 9, "10": 5, "11": 1, "12": 1, "13": 1}}
+=== F_llm generation 1: 14 candidates (6 llm, 8 gp, 0 seed)
+  [llm ] score  0.8803 small 0.874997 deep 0.8839 bits   0.0 proved False  log(n+1/2) + v2(n+1) penalty             [{"Ls_0_2_1": 1, "v2_0_1_1": 0.6}]
+  [llm ] score  0.8530 small 0.865377 deep 0.8448 bits   0.0 proved False  log(n+1/2) + B-run anticipation 3-adic   [{"Ls_0_2_1": 1, "v2_0_1_1": 0.6, "v3_0_1_1": -0.3}]
+  [gp  ] score  0.8491 small 0.833333 deep 0.8596 bits   0.0 proved False  gp(seed_L0L1:add)                        [{"L0": 1, "L1": 1, "m_1_6_3": 0.2}]
+  [llm ] score  0.8162 small 0.833333 deep 0.8048 bits   0.0 proved False  phase-gated block invariant (end-of-bloc [{"gate_0_6_3*Ls_0_1_1": 1, "gate_0_6_3*v2_0_1_1": -1, "gate_0_6_3*v3_0_1_1": "-log2(3)", "gate_0_6_5*Ls_0_1_1": 1, "gate_0_6_5*v2_0_1_1": -1, "gate_0
+  [gp  ] score  0.6978 small 0.668724 deep 0.7171 bits   0.0 proved False  gp(seed_log_v3:coef)                     [{"L0": 1, "v3_0_1_0": 0.12627810260485928}]
+  [gp  ] score  0.6964 small 0.666743 deep 0.7162 bits   0.0 proved False  gp(seed_log_v3:coef)                     [{"L0": 1.200923347339454, "v3_0_1_0": 0.1}]
+  [llm ] score  0.6964 small 0.666667 deep 0.7162 bits   0.0 proved False  log2(2n+1)                               [{"Ls_0_2_1": 1}]
+  [gp  ] score  0.6964 small 0.666667 deep 0.7162 bits   0.0 proved False  gp(seed_log:coef)                        [{"L0": 0.6268176258274403}]
+  [gp  ] score  0.6964 small 0.666662 deep 0.7162 bits   0.0 proved False  gp(seed_L0L1:cross)                      [{"L0": 1, "v2_0_1_0": 0.1}]
+  [gp  ] score  0.6963 small 0.666626 deep 0.7161 bits   0.0 proved False  gp(seed_log_v2:coef)                     [{"L0": 1, "v2_0_1_0": 0.13020159236303952}]
+  [gp  ] score  0.6890 small 0.638888 deep 0.7225 bits   0.0 proved False  gp(seed_L0L1:del)                        [{"L1": 1}]
+  [gp  ] score  0.6890 small 0.638888 deep 0.7225 bits   0.0 proved False  gp(seed_log_v3:cross)                    [{"L1": 1}]
+  [llm ] score  0.4918 small 0.500000 deep 0.4863 bits   0.0 proved False  B-invariant log2(n+1) - v2(n+1) - log2(3 [{"Ls_0_1_1": 1, "v2_0_1_1": -1, "v3_0_1_1": "-log2(3)"}]
+  [llm ] score  0.3001 small 0.333334 deep 0.2780 bits   0.0 proved False  A-invariant log2(2n+1) - log2(3) v3(2n+1 [{"Ls_0_2_1": 1, "v3_0_2_1": "-log2(3)"}]
+  elite: log(n+1/2) + v2(n+1) penalty 0.8803 | log(n+1/2) + B-run anticipatio 0.8530 | seed_L0L1 0.8491 | gp(seed_L0L1:add) 0.8491 | phase-gated block invariant (e 0.8162 | gp(seed_log_v3:coef) 0.6978
+  best sym: null
+  best failures (small): {"nfail": 250005, "frac": 0.12500256250128125, "mod8": [[6, 250000, 1.0], [3, 2, 0.0], [7, 1, 0.0], [5, 1, 0.0]], "mod64": [[62, 31250, 1.0], [54, 31250, 1.0], [46, 31250, 1.0], [38, 31250, 1.0]], "mod9": {"0": 27779, "1": 27778, "2": 27779, "3": 27779, "4": 27778, "5": 27779, "6": 27779, "7": 27777, "8": 27777}, "v2(n+1)_hist": {"0": 19995, "1": 2, "2": 2, "4": 1}}
+  best failures (deep):  {"nfail": 2125, "frac": 0.11612021857923498, "mod8": [[6, 2125, 1.0]], "mod64": [[62, 277, 1.0], [30, 277, 1.0], [46, 276, 1.0], [6, 268, 1.0]], "mod9": {"0": 114, "1": 188, "2": 80, "3": 113, "4": 521, "5": 264, "6": 121, "7": 239, "8": 485}, "v2(n+1)_hist": {"0": 2125}}
+=== F_llm generation 2: 10 candidates (4 llm, 6 gp, 0 seed)
+  [llm ] score  1.0000 small 1.000000 deep 1.0000 bits   0.0 proved False  run-cancellation certificate: (end-of-bl [{"gate_0_6_3*Ls_0_1_1": 1, "gate_0_6_3*v2_0_1_1": -1, "gate_0_6_3*v3_0_1_1": "-log2(3)", "gate_0_6_5*Ls_0_1_1": 1, "gate_0_6_5*v2_0_1_1": -1, "gate_0
+  [gp  ] score  0.8803 small 0.874997 deep 0.8839 bits   0.0 proved False  gp(log(n+1/2) + v2(n+1) penalty:comp)    [{"Ls_0_2_1": 1, "v2_0_1_1": 0.6}, {"gate_0_3_1*v3_0_2_1": -1}]
+  [gp  ] score  0.8530 small 0.865377 deep 0.8448 bits   0.0 proved False  gp(log(n+1/2) + B-run anticipation 3-adi [{"Ls_0_2_1": 1, "v2_0_1_1": 0.6, "v3_0_1_1": -0.2994413727103396}]
+  [llm ] score  0.8162 small 0.833333 deep 0.8048 bits   0.0 proved False  same, steps-left without the H-phase v3  [{"gate_0_6_3*Ls_0_1_1": 1, "gate_0_6_3*v2_0_1_1": -1, "gate_0_6_3*v3_0_1_1": "-log2(3)", "gate_0_6_5*Ls_0_1_1": 1, "gate_0_6_5*v2_0_1_1": -1, "gate_0
+  [gp  ] score  0.7277 small 0.708332 deep 0.7405 bits   0.0 proved False  gp(log(n+1/2) + v2(n+1) penalty:swap)    [{"Ls_0_2_1": 1, "v2_0_1_1": 0.6, "v2_0_1_0": 0.03}]
+  [gp  ] score  0.6964 small 0.666667 deep 0.7162 bits   0.0 proved False  gp(seed_L0L1:swap)                       [{"L0": 1, "L1": 0.3}]
+  [gp  ] score  0.6964 small 0.666667 deep 0.7162 bits   0.0 proved False  gp(log(n+1/2) + B-run anticipation 3-adi [{"L0": 1}, {"Ls_0_2_1": 1, "v2_0_1_1": 0.6, "v3_0_1_1": -0.3}]
+  [gp  ] score  0.5016 small 0.500000 deep 0.5027 bits   0.0 proved False  gp(log(n+1/2) + v2(n+1) penalty:del)     [{"v2_0_1_1": 0.6}]
+  [llm ] score  0.4171 small 0.444444 deep 0.3989 bits   0.0 proved False  end-of-block value, then v2+v3 tie-break [{"gate_0_6_3*Ls_0_1_1": 1, "gate_0_6_3*v2_0_1_1": -1, "gate_0_6_3*v3_0_1_1": "-log2(3)", "gate_0_6_5*Ls_0_1_1": 1, "gate_0_6_5*v2_0_1_1": -1, "gate_0
+  [llm ] score  0.3215 small 0.388889 deep 0.2766 bits   0.0 proved False  end-of-block value only                  [{"gate_0_6_3*Ls_0_1_1": 1, "gate_0_6_3*v2_0_1_1": -1, "gate_0_6_3*v3_0_1_1": "-log2(3)", "gate_0_6_5*Ls_0_1_1": 1, "gate_0_6_5*v2_0_1_1": -1, "gate_0
+  elite: run-cancellation certificate:  1.0000 | log(n+1/2) + v2(n+1) penalty 0.8803 | gp(log(n+1/2) + v2(n+1) penalt 0.8803 | log(n+1/2) + B-run anticipatio 0.8530 | gp(log(n+1/2) + B-run anticipa 0.8530 | seed_L0L1 0.8491
+  best sym: null
+  best failures (small): {"nfail": 0}
+  best failures (deep):  {"nfail": 0}

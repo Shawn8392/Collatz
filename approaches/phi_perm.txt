@@ -1,0 +1,14 @@
+n= 4: permutation ok, order=2 (2^(n-4)=1), cycles=13, odd fixed points=4
+n= 5: permutation ok, order=4 (2^(n-4)=2), cycles=23, odd fixed points=6
+n= 6: permutation ok, order=4 (2^(n-4)=4), cycles=39, odd fixed points=6
+n= 7: permutation ok, order=8 (2^(n-4)=8), cycles=63, odd fixed points=8
+n= 8: permutation ok, order=16 (2^(n-4)=16), cycles=105, odd fixed points=14
+n= 9: permutation ok, order=32 (2^(n-4)=32), cycles=165, odd fixed points=14
+n=10: permutation ok, order=64 (2^(n-4)=64), cycles=253, odd fixed points=10
+n=11: permutation ok, order=128 (2^(n-4)=128), cycles=377, odd fixed points=12
+n=12: permutation ok, order=256 (2^(n-4)=256), cycles=565, odd fixed points=16
+n=13: permutation ok, order=512 (2^(n-4)=512), cycles=833, odd fixed points=26
+n=14: permutation ok, order=1024 (2^(n-4)=1024), cycles=1217, odd fixed points=22
+n=15: permutation ok, order=2048 (2^(n-4)=2048), cycles=1759, odd fixed points=18
+n=16: permutation ok, order=4096 (2^(n-4)=4096), cycles=2523, odd fixed points=20
+conjugacy check mismatches (mod 2^(n-1)), n=12: 0

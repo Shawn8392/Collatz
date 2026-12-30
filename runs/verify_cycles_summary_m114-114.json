@@ -1,0 +1,13 @@
+[
+ {
+  "m": 114,
+  "U": 11724769494310466606091280,
+  "candidates": 816695,
+  "chain_sum": 816687,
+  "smallest_member": 8,
+  "after_lowering": 1,
+  "max_sum_over_K": 0.9806717588552414,
+  "max_bound_over_2^71": 0.29320476395821155,
+  "not_ruled_out": []
+ }
+]

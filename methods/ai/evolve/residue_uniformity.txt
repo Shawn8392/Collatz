@@ -1,0 +1,60 @@
+(b) 101/100, 12 blocks: N = 4096, k = 36
+   residues below 0.000244*2^k:      0   (uniform:      1.0)
+   residues below 0.000977*2^k:      2   (uniform:      4.0)
+   residues below 0.003906*2^k:     14   (uniform:     16.0)
+   residues below 0.015625*2^k:     59   (uniform:     64.0)
+   residues below 0.062500*2^k:    233   (uniform:    256.0)
+   residues below 0.250000*2^k:    996   (uniform:   1024.0)
+   residues below 0.500000*2^k:   2048   (uniform:   2048.0)
+   octile histogram: [489, 507, 505, 547, 489, 507, 505, 547]
+   mean log2(scaled spacing) = -0.708 (Poisson: -0.833); min scaled = 2.809
+(b) 101/100, 16 blocks: N = 65536, k = 48
+   residues below 0.000244*2^k:     10   (uniform:     16.0)
+   residues below 0.000977*2^k:     53   (uniform:     64.0)
+   residues below 0.003906*2^k:    254   (uniform:    256.0)
+   residues below 0.015625*2^k:    978   (uniform:   1024.0)
+   residues below 0.062500*2^k:   3972   (uniform:   4096.0)
+   residues below 0.250000*2^k:  16103   (uniform:  16384.0)
+   residues below 0.500000*2^k:  32768   (uniform:  32768.0)
+   octile histogram: [8056, 8047, 8456, 8209, 8056, 8047, 8456, 8209]
+   mean log2(scaled spacing) = -0.809 (Poisson: -0.833); min scaled = 8.822
+(b) 101/100, 18 blocks: N = 262144, k = 54
+   residues below 0.000244*2^k:     67   (uniform:     64.0)
+   residues below 0.000977*2^k:    213   (uniform:    256.0)
+   residues below 0.003906*2^k:    883   (uniform:   1024.0)
+   residues below 0.015625*2^k:   3896   (uniform:   4096.0)
+   residues below 0.062500*2^k:  16335   (uniform:  16384.0)
+   residues below 0.250000*2^k:  65628   (uniform:  65536.0)
+   residues below 0.500000*2^k: 131072   (uniform: 131072.0)
+   octile histogram: [32834, 32794, 32698, 32746, 32834, 32794, 32698, 32746]
+   mean log2(scaled spacing) = -0.841 (Poisson: -0.833); min scaled = 1.470
+(c) 101/1000, length 40: N = 2567, k = 40
+   residues below 0.000244*2^k:      0   (uniform:      0.6)
+   residues below 0.000977*2^k:      3   (uniform:      2.5)
+   residues below 0.003906*2^k:     12   (uniform:     10.0)
+   residues below 0.015625*2^k:     48   (uniform:     40.1)
+   residues below 0.062500*2^k:    163   (uniform:    160.4)
+   residues below 0.250000*2^k:    646   (uniform:    641.8)
+   residues below 0.500000*2^k:   1293   (uniform:   1283.5)
+   octile histogram: [325, 321, 324, 323, 296, 331, 330, 317]
+   mean log2(scaled spacing) = -0.773 (Poisson: -0.833); min scaled = 1.003
+(c) 101/1000, length 52: N = 28158, k = 52
+   residues below 0.000244*2^k:      6   (uniform:      6.9)
+   residues below 0.000977*2^k:     20   (uniform:     27.5)
+   residues below 0.003906*2^k:    109   (uniform:    110.0)
+   residues below 0.015625*2^k:    440   (uniform:    440.0)
+   residues below 0.062500*2^k:   1722   (uniform:   1759.9)
+   residues below 0.250000*2^k:   7038   (uniform:   7039.5)
+   residues below 0.500000*2^k:  14129   (uniform:  14079.0)
+   octile histogram: [3484, 3554, 3537, 3554, 3551, 3543, 3471, 3464]
+   mean log2(scaled spacing) = -0.819 (Poisson: -0.833); min scaled = 1.083
+random words (control for the estimator), length 48: N = 65536, k = 48
+   residues below 0.000244*2^k:     18   (uniform:     16.0)
+   residues below 0.000977*2^k:     53   (uniform:     64.0)
+   residues below 0.003906*2^k:    256   (uniform:    256.0)
+   residues below 0.015625*2^k:   1028   (uniform:   1024.0)
+   residues below 0.062500*2^k:   4124   (uniform:   4096.0)
+   residues below 0.250000*2^k:  16319   (uniform:  16384.0)
+   residues below 0.500000*2^k:  32601   (uniform:  32768.0)
+   octile histogram: [8145, 8174, 8181, 8101, 8233, 8238, 8198, 8266]
+   mean log2(scaled spacing) = -0.828 (Poisson: -0.833); min scaled = 1.376

@@ -1,0 +1,7 @@
+(1) Thue-Morse lambda(0,3*2^k) == 2^(k+1) for k = 0..14: True
+(2) E3 identity Q_{t+1} = Q_t or Q_t*2x/(2x-1): 19191 steps, 0 mismatches
+(3) 4.14 language: max over L=3..60 of (max ones in a length-L window) - (2L+4)/3 = -0.667 (must be <= 0)
+(4) Sturmian: 226 (slope, scale) cases, pairs/gap structure holds: True; min best ratio = 0.6162 (needs > log2(3/2) = 0.5850); min (best - x*(beta)) = -0.0495
+    5 smallest: ratio 0.616 x* 0.623 slope 0.9900 q 99; ratio 0.647 x* 0.697 slope 0.5392 q 11; ratio 0.690 x* 0.682 slope 0.5392 q 89; ratio 0.743 x* 0.720 slope 0.5438 q 46; ratio 0.759 x* 0.633 slope 0.9666 q 29
+(5) conjugacy/reflection on |x| <= 2e5 (100000 points of D): 0 failures
+(6) sigma=1/9: max(|delta_n| - 1/9) over sampled random words = 0.00e+00 (<= 0 up to series truncation); word 0 1^inf needs f_1 = 1.0 <= 9 sigma, false for sigma < 1/9

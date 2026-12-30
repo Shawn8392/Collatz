@@ -1,0 +1,46 @@
+# averaged one-step predecessor weight lambda_q(s) = E[(Tn/n)^(s-1)] = 2^-s (1 + q^(s-1))
+s=0.5000  lambda_3=1.1154  lambda_5=1.0233
+s=0.8266  lambda_3=1.0299  lambda_5=0.9904
+s=1.0000  lambda_3=1.0000  lambda_5=1.0000
+s=1.4878  lambda_3=0.9659  lambda_5=1.1383
+s=2.0000  lambda_3=1.0000  lambda_5=1.5000
+s=2.5000  lambda_3=1.0953  lambda_5=2.1532
+## 3n+1, growing segment n0=2^64-1  s=1.4878
+|lam|=1.00 L=10 D=6  r=0.1237  (end 2.44e-02, boundary 0.1213)  nodes=140
+|lam|=1.00 L=30 D=12  r=0.0785  (end 5.64e-05, boundary 0.0785)  nodes=2293
+|lam|=1.00 L=59 D=18  r=0.0975  (end 8.77e-09, boundary 0.0975)  nodes=24644
+|lam|=1.00 L=59 D=24  r=0.0656  (end 8.55e-09, boundary 0.0656)  nodes=138837
+|lam|=1.20 L=10 D=6  r=0.1543  (end 1.46e-01, boundary 0.0497)  nodes=140
+|lam|=1.20 L=30 D=12  r=0.0163  (end 1.29e-02, boundary 0.0100)  nodes=2293
+|lam|=1.20 L=59 D=18  r=0.0039  (end 4.06e-04, boundary 0.0038)  nodes=24644
+|lam|=1.20 L=59 D=24  r=0.0010  (end 4.06e-04, boundary 0.0009)  nodes=138837
+## 3n-1 (negative side), n0=2^64+1  s=1.4878
+|lam|=1.00 L=10 D=6  r=0.3579  (end 1.91e-02, boundary 0.3574)  nodes=157
+|lam|=1.00 L=30 D=12  r=0.1944  (end 3.90e-05, boundary 0.1944)  nodes=2443
+|lam|=1.00 L=59 D=18  r=0.1123  (end 5.80e-09, boundary 0.1123)  nodes=25614
+|lam|=1.00 L=59 D=24  r=0.0664  (end 5.64e-09, boundary 0.0664)  nodes=144446
+|lam|=1.20 L=10 D=6  r=0.1842  (end 1.38e-01, boundary 0.1216)  nodes=157
+|lam|=1.20 L=30 D=12  r=0.0275  (end 1.22e-02, boundary 0.0246)  nodes=2443
+|lam|=1.20 L=59 D=18  r=0.0053  (end 3.83e-04, boundary 0.0052)  nodes=25614
+|lam|=1.20 L=59 D=24  r=0.0012  (end 3.83e-04, boundary 0.0011)  nodes=144446
+## CONTROL P({1,7,9}) mod 16 (killed system), n0=2^64-1  s=1.4878
+|lam|=1.00 L=10 D=6  r=0.0992  (end 2.47e-02, boundary 0.0961)  nodes=138
+|lam|=1.00 L=30 D=12  r=0.0322  (end 5.85e-05, boundary 0.0322)  nodes=1898
+|lam|=1.00 L=59 D=18  r=0.0095  (end 9.28e-09, boundary 0.0095)  nodes=16713
+|lam|=1.00 L=59 D=24  r=0.0027  (end 9.28e-09, boundary 0.0027)  nodes=72547
+|lam|=1.20 L=10 D=6  r=0.1508  (end 1.46e-01, boundary 0.0360)  nodes=138
+|lam|=1.20 L=30 D=12  r=0.0136  (end 1.30e-02, boundary 0.0040)  nodes=1898
+|lam|=1.20 L=59 D=18  r=0.0006  (end 4.07e-04, boundary 0.0004)  nodes=16713
+|lam|=1.20 L=59 D=24  r=0.0004  (end 4.07e-04, boundary 0.0000)  nodes=72547
+## MUST FAIL 5n+1, n0=2^64+7 (typical, grows)  s=0.8266
+|lam|=1.00 L=10 D=6  r=0.2853  (end 3.55e-02, boundary 0.2831)  nodes=87
+|lam|=1.00 L=30 D=12  r=0.1712  (end 6.26e-03, boundary 0.1710)  nodes=687
+|lam|=1.00 L=59 D=18  r=0.2040  (end 2.10e-03, boundary 0.2039)  nodes=3844
+|lam|=1.00 L=59 D=24  r=0.1366  (end 1.98e-03, boundary 0.1366)  nodes=11751
+|lam|=1.20 L=10 D=6  r=0.2809  (end 2.60e-01, boundary 0.1050)  nodes=87
+|lam|=1.20 L=30 D=12  r=0.7224  (end 7.22e-01, boundary 0.0175)  nodes=687
+|lam|=1.20 L=59 D=18  r=0.7710  (end 7.71e-01, boundary 0.0033)  nodes=3844
+|lam|=1.20 L=59 D=24  r=0.7709  (end 7.71e-01, boundary 0.0010)  nodes=11751
+## 3n+1, typical segment n0=13935500888991235141 (log2 n_59/n_0 = -16.2)
+|lam|=1.00 L=30 D=12  r=0.2434  (end 2.08e-01, boundary 0.1267)
+|lam|=1.00 L=59 D=18  r=0.2345  (end 1.97e-01, boundary 0.1265)

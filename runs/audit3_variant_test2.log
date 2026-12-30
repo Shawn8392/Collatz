@@ -1,0 +1,5 @@
+N=1000 nopre: M=1018 identical (main-path candidates simulated: 8; T after P0 = 1003)
+N=1500 nopre: M=1521 identical (main-path candidates simulated: 13; T after P0 = 1505)
+N=2000 nopre: M=2021 identical (main-path candidates simulated: 12; T after P0 = 2006)
+N=2196 nopre: M=2217 identical (main-path candidates simulated: 10; T after P0 = 2199)
+N=3172 nopre: M=3193 identical (main-path candidates simulated: 12; T after P0 = 3176)

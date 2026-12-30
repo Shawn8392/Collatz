@@ -1,0 +1,53 @@
+YAH Thm 4.9            [0]                mod 4      | Table 1 (full): - | Table 2 (divergent half): -
+YAH Thm 4.9            [1]                mod 4      | Table 1 (full): ['[1] mod 4', '[1, 5] mod 12', '[1, 5] mod 8'] | Table 2 (divergent half): ['[5, 17] mod 24', '[5] mod 12']
+YAH Thm 4.9            [2]                mod 4      | Table 1 (full): ['[2] mod 4', '[2, 10] mod 12', '[2, 6] mod 8'] | Table 2 (divergent half): ['[6] mod 8', '[14, 22] mod 24', '[6, 14] mod 16']
+YAH Thm 4.9            [3]                mod 4      | Table 1 (full): - | Table 2 (divergent half): ['[3] mod 4', '[11, 15] mod 16', '[7, 15, 19] mod 20']
+YAH Thm 4.10           [2]                mod 8      | Table 1 (full): - | Table 2 (divergent half): -
+YAH Thm 4.10           [3]                mod 8      | Table 1 (full): - | Table 2 (divergent half): ['[3] mod 8', '[11, 19] mod 24', '[3, 11] mod 16']
+YAH Thm 4.10           [4]                mod 8      | Table 1 (full): - | Table 2 (divergent half): -
+YAH Thm 4.10           [6]                mod 8      | Table 1 (full): - | Table 2 (divergent half): ['[6] mod 8', '[14, 22] mod 24', '[6, 14] mod 16']
+YAH                    [1, 5]             mod 8      | Table 1 (full): ['[1] mod 4', '[1, 5] mod 12', '[1, 5] mod 8'] | Table 2 (divergent half): ['[5, 17] mod 24', '[5] mod 12']
+YAH                    [1, 7]             mod 8      | Table 1 (full): - | Table 2 (divergent half): ['[1, 7] mod 8', '[17, 23] mod 24', '[7, 9] mod 16']
+Perdume                [6]                mod 16     | Table 1 (full): - | Table 2 (divergent half): -
+Perdume                [12]               mod 16     | Table 1 (full): - | Table 2 (divergent half): -
+Perdume                [0, 1]             mod 8      | Table 1 (full): - | Table 2 (divergent half): -
+Perdume pair mod 16    [2, 3]             mod 16     | Table 1 (full): - | Table 2 (divergent half): -
+Perdume pair mod 16    [2, 7]             mod 16     | Table 1 (full): - | Table 2 (divergent half): -
+Perdume pair mod 16    [2, 8]             mod 16     | Table 1 (full): - | Table 2 (divergent half): -
+Perdume pair mod 16    [2, 14]            mod 16     | Table 1 (full): - | Table 2 (divergent half): -
+Perdume pair mod 16    [2, 15]            mod 16     | Table 1 (full): - | Table 2 (divergent half): -
+Perdume pair mod 16    [7, 9]             mod 16     | Table 1 (full): - | Table 2 (divergent half): ['[7, 9] mod 16']
+Perdume pair mod 16    [7, 11]            mod 16     | Table 1 (full): - | Table 2 (divergent half): ['[7, 11] mod 16']
+Perdume pair mod 16    [8, 9]             mod 16     | Table 1 (full): - | Table 2 (divergent half): -
+Perdume pair mod 16    [8, 11]            mod 16     | Table 1 (full): - | Table 2 (divergent half): -
+Perdume pair mod 16    [9, 10]            mod 16     | Table 1 (full): - | Table 2 (divergent half): -
+Perdume pair mod 16    [9, 14]            mod 16     | Table 1 (full): - | Table 2 (divergent half): ['[9, 14] mod 16']
+Perdume pair mod 16    [9, 15]            mod 16     | Table 1 (full): - | Table 2 (divergent half): ['[9, 15] mod 16']
+Perdume pair mod 16    [10, 11]           mod 16     | Table 1 (full): - | Table 2 (divergent half): -
+Perdume pair mod 16    [11, 14]           mod 16     | Table 1 (full): - | Table 2 (divergent half): ['[11, 14] mod 16']
+Perdume pair mod 16    [11, 15]           mod 16     | Table 1 (full): - | Table 2 (divergent half): ['[11, 15] mod 16']
+Perdume pair mod 32    [12, 14]           mod 32     | Table 1 (full): - | Table 2 (divergent half): -
+Perdume pair mod 32    [14, 18]           mod 32     | Table 1 (full): - | Table 2 (divergent half): -
+Perdume pair mod 32    [14, 22]           mod 32     | Table 1 (full): - | Table 2 (divergent half): -
+Perdume pair mod 32    [14, 25]           mod 32     | Table 1 (full): - | Table 2 (divergent half): -
+Perdume pair mod 32    [14, 27]           mod 32     | Table 1 (full): - | Table 2 (divergent half): -
+Perdume pair mod 32    [15, 18]           mod 32     | Table 1 (full): - | Table 2 (divergent half): -
+Perdume pair mod 32    [15, 22]           mod 32     | Table 1 (full): - | Table 2 (divergent half): -
+Perdume pair mod 32    [18, 24]           mod 32     | Table 1 (full): - | Table 2 (divergent half): -
+Perdume pair mod 32    [18, 28]           mod 32     | Table 1 (full): - | Table 2 (divergent half): -
+Perdume pair mod 32    [18, 30]           mod 32     | Table 1 (full): - | Table 2 (divergent half): -
+Perdume pair mod 32    [22, 23]           mod 32     | Table 1 (full): - | Table 2 (divergent half): -
+Perdume pair mod 32    [22, 28]           mod 32     | Table 1 (full): - | Table 2 (divergent half): -
+Perdume pair mod 32    [22, 30]           mod 32     | Table 1 (full): - | Table 2 (divergent half): -
+Perdume pair mod 32    [25, 28]           mod 32     | Table 1 (full): - | Table 2 (divergent half): -
+Perdume pair mod 32    [27, 28]           mod 32     | Table 1 (full): - | Table 2 (divergent half): -
+fourier_wren rS32      [9, 15]            mod 16     | Table 1 (full): - | Table 2 (divergent half): ['[9, 15] mod 16']
+fourier_wren rS32      [11, 15]           mod 16     | Table 1 (full): - | Table 2 (divergent half): ['[11, 15] mod 16']
+fourier_wren rS32      [27, 28]           mod 32     | Table 1 (full): - | Table 2 (divergent half): -
+Nashida 411a           9 classes          mod 64     | Table 1 (full): - | Table 2 (divergent half): -
+Nashida 411b           9 classes          mod 64     | Table 1 (full): - | Table 2 (divergent half): -
+Nashida 412a           [5, 13, 9]         mod 16     | Table 1 (full): - | Table 2 (divergent half): -
+Nashida 412b           [5, 13, 11]        mod 16     | Table 1 (full): - | Table 2 (divergent half): -
+Nashida 413            513 classes        mod 4096   | Table 1 (full): - | Table 2 (divergent half): -
+Nashida 414a           4097 classes       mod 16384  | Table 1 (full): - | Table 2 (divergent half): -
+Nashida 414b           4097 classes       mod 16384  | Table 1 (full): - | Table 2 (divergent half): -

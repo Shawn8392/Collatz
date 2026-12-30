@@ -1,0 +1,4 @@
+(1) pairs checked: 2608915  congruence violations: 0  max(lam - bound) = -59.05 (must be < 0)
+(2) Fibonacci (Sturmian)   max lam/t2 for t2 < 256, 1024, 4096: {256: 1.609, 1024: 1.616, 4096: 1.617}   (excluded if > 0.585)
+(2) Thue-Morse             max lam/t2 for t2 < 256, 1024, 4096: {256: 0.667, 1024: 0.667, 4096: 0.667}   (excluded if > 0.585)
+(2) period-doubling        max lam/t2 for t2 < 256, 1024, 4096: {256: 0.995, 1024: 0.999, 4096: 1.0}   (excluded if > 0.585)

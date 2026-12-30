@@ -1,0 +1,21 @@
+=== Part B: block families (renewal systems) ===
+B1. Sub-statements of YAH 4.14: H-itineraries E^{m1} C^j E^{m2} C^j ... with every m_i >= M (E=101, C=10).
+    block = E^m C^j, length 3m+2j T-steps, growth m*log2(9/8) + j*log2(3/4); 4.14 itself (all words) has h+ = 0.3209
+    C-runs of length exactly j=1: h+ = M=1:0.2556, M=2:0.1968, M=3:0.1633, M=5:0.1251, M=8:0.0952, M=13:0.0702, M=21:0.0510, M=34:0.0363
+    C-runs of length exactly j=2: h+ = M=1:0.1915, M=2:0.1714, M=3:0.1476, M=5:0.1166, M=8:0.0907, M=13:0.0680, M=21:0.0499, M=34:0.0358
+    C-runs of length exactly j=3: h+ = M=1:0.1506, M=2:0.1424, M=3:0.1326, M=5:0.1094, M=8:0.0867, M=13:0.0659, M=21:0.0489, M=34:0.0354
+B2. Figure-eights X(c,d): parity sequence = free concatenation of an expanding cycle word c and an excursion d.
+    -1 cycle  c=1              (growth +0.5850 bits/step), d=0^j: h+ = j=2:0.6942, j=3:0.5515, j=4:0.4650, j=6:0.3620, j=8:0.3011, j=12:0.2301, j=16:0.1891, j=24:0.1422
+    -5 cycle  c=101            (growth +0.0566 bits/step), d=10^j: h+ = j=2:0.1638, j=3:0.1141, j=4:0.0889, j=6:0.0630, j=8:0.0494, j=12:0.0351, j=16:0.0275, j=24:0.0195
+    -17 cycle c=11110111000    (growth +0.0086 bits/step), d=10^j: h+ = j=2:0.0322, j=3:0.0216, j=4:0.0165, j=6:0.0115, j=8:0.0089, j=12:0.0062, j=16:0.0049, j=24:0.0034
+B3. Same, but c-runs must have length >= M (blocks c^m d, m >= M), c = 101, d = 100:
+    h+ = M=1:0.1576, M=2:0.1506, M=4:0.1326, M=8:0.0929, M=16:0.0604, M=32:0.0377, M=64:0.0227
+=== Part A: YAH-type residue statements (C-trajectory avoids every class in R mod 2^k) ===
+mod 8, |R| <= 8: 255 statements; no growing SCC: 188, h+ = 0: 59, h+ > 0: 8; smallest positive h+: [(0.3209, (0, 5, 7)), (0.3209, (0, 7)), (0.3209, (5, 7)), (0.3592, (7,)), (0.6942, (0,)), (0.6942, (0, 5))]
+    statements with 0 < h+ < 0.1: 0; first ones: []
+mod 16, |R| <= 4: 2516 statements; no growing SCC: 740, h+ = 0: 1197, h+ > 0: 579; smallest positive h+: [(0.1436, (1, 4, 7, 13)), (0.1436, (1, 4, 13, 14)), (0.1436, (4, 7, 13)), (0.1436, (4, 7, 13, 14)), (0.1436, (4, 7, 13, 15)), (0.1436, (4, 13, 14))]
+    statements with 0 < h+ < 0.1: 0; first ones: []
+mod 32, |R| <= 2: 528 statements; no growing SCC: 2, h+ = 0: 15, h+ > 0: 511; smallest positive h+: [(0.2411, (2, 14)), (0.2411, (2, 28)), (0.2411, (4, 14)), (0.2411, (4, 28)), (0.247, (11, 14)), (0.247, (11, 28))]
+    statements with 0 < h+ < 0.1: 0; first ones: []
+mod 64, |R| <= 1: 64 statements; no growing SCC: 0, h+ = 0: 0, h+ > 0: 64; smallest positive h+: [(0.7288, (30,)), (0.7288, (60,)), (0.8263, (14,)), (0.8263, (18,)), (0.8457, (31,)), (0.8457, (62,))]
+    statements with 0 < h+ < 0.1: 0; first ones: []
